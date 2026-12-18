@@ -1,18 +1,21 @@
 {
-  "updated_at": "2026-12-18 01:34 PM IST",
-  "bankroll": 10000.0,
+  "updated_at": "2026-12-18 03:34 PM IST",
+  "bankroll": 10138.0,
+  "locked_stake": 400.0,
+  "free_cash": 9738.0,
+  "scan_locked": true,
   "scoreboard": {
     "all": {
       "total": 2,
-      "pending": 2,
-      "won": 0,
+      "pending": 1,
+      "won": 1,
       "lost": 0,
-      "settled": 0,
-      "wr": 0.0,
-      "avg_o": 0.0,
-      "staked": 0,
-      "net": 0,
-      "roi": 0.0
+      "settled": 1,
+      "wr": 100.0,
+      "avg_o": 1.23,
+      "staked": 600.0,
+      "net": 138.0,
+      "roi": 23.0
     },
     "doubles": {
       "total": 0,
@@ -28,15 +31,15 @@
     },
     "ultra": {
       "total": 1,
-      "pending": 1,
-      "won": 0,
+      "pending": 0,
+      "won": 1,
       "lost": 0,
-      "settled": 0,
-      "wr": 0.0,
-      "avg_o": 0.0,
-      "staked": 0,
-      "net": 0,
-      "roi": 0.0
+      "settled": 1,
+      "wr": 100.0,
+      "avg_o": 1.23,
+      "staked": 600.0,
+      "net": 138.0,
+      "roi": 23.0
     },
     "sweet": {
       "total": 1,
@@ -90,7 +93,9 @@
       "result": "Pending",
       "payout": 0.0,
       "net_profit": 0.0
-    },
+    }
+  ],
+  "history": [
     {
       "id": 1,
       "created_at": "2026-12-18 13:37:04",
@@ -116,7 +121,11 @@
           "V12 %": 89.29,
           "V11.5 %": 89.8,
           "V10 %": 89.29,
-          "EV %": 10.45
+          "EV %": 10.45,
+          "Actual Score": "1:3",
+          "Leg Result": "Won",
+          "Result Time": "13:55 IST",
+          "Result ID": "780558297"
         }
       ],
       "combined_odds": 1.23,
@@ -126,11 +135,9 @@
       "v12_prob": 89.8,
       "v11_prob": 89.8,
       "v10_prob": 89.8,
-      "result": "Pending",
-      "payout": 0.0,
-      "net_profit": 0.0
+      "result": "Won",
+      "payout": 738.0,
+      "net_profit": 138.0
     }
-  ],
-  "daily": [],
-  "history": []
+  ]
 }
