@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-18 03:34 PM IST",
-  "bankroll": 10138.0,
-  "locked_stake": 400.0,
-  "free_cash": 9738.0,
+  "updated_at": "2026-12-18 06:49 PM IST",
+  "bankroll": 10270.0,
+  "locked_stake": 1027.0,
+  "free_cash": 9243.0,
   "scan_locked": true,
   "scoreboard": {
     "all": {
-      "total": 2,
-      "pending": 1,
-      "won": 1,
+      "total": 4,
+      "pending": 2,
+      "won": 2,
       "lost": 0,
-      "settled": 1,
+      "settled": 2,
       "wr": 100.0,
-      "avg_o": 1.23,
-      "staked": 600.0,
-      "net": 138.0,
-      "roi": 23.0
+      "avg_o": 1.28,
+      "staked": 1000.0,
+      "net": 270.0,
+      "roi": 27.0
     },
     "doubles": {
       "total": 0,
@@ -30,8 +30,8 @@
       "roi": 0.0
     },
     "ultra": {
-      "total": 1,
-      "pending": 0,
+      "total": 2,
+      "pending": 1,
       "won": 1,
       "lost": 0,
       "settled": 1,
@@ -42,19 +42,99 @@
       "roi": 23.0
     },
     "sweet": {
-      "total": 1,
+      "total": 2,
       "pending": 1,
-      "won": 0,
+      "won": 1,
       "lost": 0,
-      "settled": 0,
-      "wr": 0.0,
-      "avg_o": 0.0,
-      "staked": 0,
-      "net": 0,
-      "roi": 0.0
+      "settled": 1,
+      "wr": 100.0,
+      "avg_o": 1.33,
+      "staked": 400.0,
+      "net": 132.0,
+      "roi": 33.0
     }
   },
   "pending": [
+    {
+      "id": 4,
+      "created_at": "2026-12-18 18:52:08",
+      "match_date": "2026-12-18",
+      "scan_slot": "06:49 PM IST",
+      "slip_title": "\ud83d\udd25 P3 Common Sweet-Spot 70%+ Single | Away +1.5 Sets @ 1.36x",
+      "legs": [
+        {
+          "Pick Key": "C1819|91|Set Handicap | Away +1.5 Sets",
+          "Match ID": 91,
+          "Game ID": "780448170",
+          "Start TS": 1797604500,
+          "Match Date": "2026-12-18",
+          "IST Time": "20:05 IST",
+          "League": "Setka Cup. Women",
+          "Match": "Anna Gorchakova vs Viktoria Shevchuk",
+          "Market": "Set Handicap",
+          "Outcome": "Away +1.5 Sets",
+          "Bookie Odds": 1.36,
+          "Fair Odds": 1.288,
+          "V14 %": 77.12,
+          "V13 %": 77.62,
+          "V12 %": 78.4,
+          "V11.5 %": 77.62,
+          "V10 %": 78.4,
+          "EV %": 4.88
+        }
+      ],
+      "combined_odds": 1.36,
+      "stake": 411.0,
+      "v14_prob": 77.12,
+      "v13_prob": 77.62,
+      "v12_prob": 77.62,
+      "v11_prob": 77.62,
+      "v10_prob": 77.62,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    },
+    {
+      "id": 3,
+      "created_at": "2026-12-18 18:51:56",
+      "match_date": "2026-12-18",
+      "scan_slot": "06:49 PM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Away +2.5 Sets @ 1.21x",
+      "legs": [
+        {
+          "Pick Key": "C1819|80|Set Handicap | Away +2.5 Sets",
+          "Match ID": 80,
+          "Game ID": "780401633",
+          "Start TS": 1797603300,
+          "Match Date": "2026-12-18",
+          "IST Time": "19:45 IST",
+          "League": "Pro League",
+          "Match": "Ilya Konashkov vs Igor Matveev",
+          "Market": "Set Handicap",
+          "Outcome": "Away +2.5 Sets",
+          "Bookie Odds": 1.21,
+          "Fair Odds": 1.146,
+          "V14 %": 87.28,
+          "V13 %": 87.28,
+          "V12 %": 87.67,
+          "V11.5 %": 87.28,
+          "V10 %": 87.67,
+          "EV %": 5.61
+        }
+      ],
+      "combined_odds": 1.21,
+      "stake": 616.0,
+      "v14_prob": 87.28,
+      "v13_prob": 87.28,
+      "v12_prob": 87.28,
+      "v11_prob": 87.28,
+      "v10_prob": 87.28,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    }
+  ],
+  "history": [
     {
       "id": 2,
       "created_at": "2026-12-18 13:37:16",
@@ -80,7 +160,11 @@
           "V12 %": 80.58,
           "V11.5 %": 80.3,
           "V10 %": 80.58,
-          "EV %": 6.13
+          "EV %": 6.13,
+          "Actual Score": "2:3",
+          "Leg Result": "Won",
+          "Result Time": "15:15 IST",
+          "Result ID": "780572395"
         }
       ],
       "combined_odds": 1.33,
@@ -90,12 +174,10 @@
       "v12_prob": 80.3,
       "v11_prob": 80.3,
       "v10_prob": 80.3,
-      "result": "Pending",
-      "payout": 0.0,
-      "net_profit": 0.0
-    }
-  ],
-  "history": [
+      "result": "Won",
+      "payout": 532.0,
+      "net_profit": 132.0
+    },
     {
       "id": 1,
       "created_at": "2026-12-18 13:37:04",
