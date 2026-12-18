@@ -1,0 +1,136 @@
+{
+  "updated_at": "2026-12-18 01:34 PM IST",
+  "bankroll": 10000.0,
+  "scoreboard": {
+    "all": {
+      "total": 2,
+      "pending": 2,
+      "won": 0,
+      "lost": 0,
+      "settled": 0,
+      "wr": 0.0,
+      "avg_o": 0.0,
+      "staked": 0,
+      "net": 0,
+      "roi": 0.0
+    },
+    "doubles": {
+      "total": 0,
+      "pending": 0,
+      "won": 0,
+      "lost": 0,
+      "settled": 0,
+      "wr": 0.0,
+      "avg_o": 0.0,
+      "staked": 0,
+      "net": 0,
+      "roi": 0.0
+    },
+    "ultra": {
+      "total": 1,
+      "pending": 1,
+      "won": 0,
+      "lost": 0,
+      "settled": 0,
+      "wr": 0.0,
+      "avg_o": 0.0,
+      "staked": 0,
+      "net": 0,
+      "roi": 0.0
+    },
+    "sweet": {
+      "total": 1,
+      "pending": 1,
+      "won": 0,
+      "lost": 0,
+      "settled": 0,
+      "wr": 0.0,
+      "avg_o": 0.0,
+      "staked": 0,
+      "net": 0,
+      "roi": 0.0
+    }
+  },
+  "pending": [
+    {
+      "id": 2,
+      "created_at": "2026-12-18 13:37:16",
+      "match_date": "2026-12-18",
+      "scan_slot": "01:34 PM IST",
+      "slip_title": "\ud83d\udd25 P3 Common Sweet-Spot 70%+ Single | Home +2.5 Sets @ 1.33x",
+      "legs": [
+        {
+          "Pick Key": "C1819|40|Set Handicap | Home +2.5 Sets",
+          "Match ID": 40,
+          "Game ID": "780411523",
+          "Start TS": 1797587100,
+          "Match Date": "2026-12-18",
+          "IST Time": "15:15 IST",
+          "League": "Pro League",
+          "Match": "Vladimir Ippolitov vs Nikita Bespalov",
+          "Market": "Set Handicap",
+          "Outcome": "Home +2.5 Sets",
+          "Bookie Odds": 1.33,
+          "Fair Odds": 1.245,
+          "V14 %": 79.8,
+          "V13 %": 80.3,
+          "V12 %": 80.58,
+          "V11.5 %": 80.3,
+          "V10 %": 80.58,
+          "EV %": 6.13
+        }
+      ],
+      "combined_odds": 1.33,
+      "stake": 400.0,
+      "v14_prob": 79.8,
+      "v13_prob": 80.3,
+      "v12_prob": 80.3,
+      "v11_prob": 80.3,
+      "v10_prob": 80.3,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    },
+    {
+      "id": 1,
+      "created_at": "2026-12-18 13:37:04",
+      "match_date": "2026-12-18",
+      "scan_slot": "01:34 PM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Home +2.5 Sets @ 1.23x",
+      "legs": [
+        {
+          "Pick Key": "C1819|1|Set Handicap | Home +2.5 Sets",
+          "Match ID": 1,
+          "Game ID": "780509110",
+          "Start TS": 1797582300,
+          "Match Date": "2026-12-18",
+          "IST Time": "13:55 IST",
+          "League": "Setka Cup",
+          "Match": "Grigoriy Oliynik vs Mikhail Vivatenko",
+          "Market": "Set Handicap",
+          "Outcome": "Home +2.5 Sets",
+          "Bookie Odds": 1.23,
+          "Fair Odds": 1.114,
+          "V14 %": 89.8,
+          "V13 %": 89.8,
+          "V12 %": 89.29,
+          "V11.5 %": 89.8,
+          "V10 %": 89.29,
+          "EV %": 10.45
+        }
+      ],
+      "combined_odds": 1.23,
+      "stake": 600.0,
+      "v14_prob": 89.8,
+      "v13_prob": 89.8,
+      "v12_prob": 89.8,
+      "v11_prob": 89.8,
+      "v10_prob": 89.8,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    }
+  ],
+  "daily": [],
+  "history": []
+}
