@@ -15,15 +15,18 @@
     --blue: #3b82f6;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-  body { background: var(--bg); color: var(--text); padding-bottom: 40px; }
+  body { background: var(--bg); color: var(--text); padding-bottom: 50px; }
   .wrap { max-width: 720px; margin: 0 auto; padding: 14px; }
+
   .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
   .brand h1 { font-size: 18px; font-weight: 700; }
   .brand .sub { font-size: 11px; color: var(--muted); margin-top: 2px; }
   .btn-refresh { background: var(--card); border: 1px solid var(--card-border); color: var(--text); padding: 8px 12px; border-radius: 10px; font-size: 12px; font-weight: 600; cursor: pointer; }
 
-  .mode-bar { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; background: var(--card); padding: 5px; border-radius: 12px; border: 1px solid var(--card-border); margin-bottom: 10px; }
-  .mode-btn { background: transparent; border: none; color: var(--muted); padding: 9px; border-radius: 9px; font-size: 13px; font-weight: 700; cursor: pointer; }
+  /* Top 3 View Switcher: Inbox | Demo | Live */
+  .mode-bar { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; background: var(--card); padding: 5px; border-radius: 12px; border: 1px solid var(--card-border); margin-bottom: 10px; position: sticky; top: 8px; z-index: 20; }
+  .mode-btn { background: transparent; border: none; color: var(--muted); padding: 10px 4px; border-radius: 9px; font-size: 12px; font-weight: 700; cursor: pointer; }
+  .mode-btn.active-inbox { background: var(--blue); color: #fff; }
   .mode-btn.active-demo { background: var(--amber); color: #0b0f19; }
   .mode-btn.active-live { background: var(--green); color: #0b0f19; }
 
@@ -38,10 +41,9 @@
   .kpi .sub { font-size: 11px; color: var(--muted); margin-top: 2px; }
   .pos { color: var(--green); } .neg { color: var(--red); }
 
-  .tabs { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; background: var(--card); padding: 5px; border-radius: 12px; border: 1px solid var(--card-border); margin-bottom: 14px; position: sticky; top: 8px; z-index: 10; }
-  .tab { background: transparent; border: none; color: var(--muted); padding: 10px 6px; border-radius: 9px; font-size: 13px; font-weight: 600; cursor: pointer; }
-  .tab.active { background: var(--blue); color: #fff; }
-  .panel { display: none; } .panel.active { display: block; }
+  .sub-tabs { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; background: var(--card); padding: 4px; border-radius: 10px; border: 1px solid var(--card-border); margin-bottom: 12px; }
+  .sub-tab { background: transparent; border: none; color: var(--muted); padding: 8px 4px; border-radius: 8px; font-size: 12px; font-weight: 600; cursor: pointer; }
+  .sub-tab.active { background: #1e293b; color: #fff; }
 
   .bet-card { background: var(--card); border: 1px solid var(--card-border); border-radius: 14px; padding: 14px; margin-bottom: 10px; }
   .bet-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; gap: 8px; }
@@ -57,15 +59,27 @@
   .match-name { font-size: 15px; font-weight: 700; margin-bottom: 2px; }
   .league { font-size: 12px; color: var(--muted); }
   .leg-pick { font-size: 13px; font-weight: 600; color: #e2e8f0; margin-top: 4px; }
+
   .pick-box { margin-top: 10px; background: rgba(255,255,255,0.03); border: 1px solid var(--card-border); border-radius: 10px; padding: 10px 12px; display: flex; justify-content: space-between; align-items: center; }
   .stake-amt { font-size: 17px; font-weight: 800; color: var(--green); }
   .ret-amt { font-size: 11px; color: var(--muted); }
+
+  /* Action Buttons on Cards */
+  .action-row { display: grid; grid-template-columns: 1fr 1fr auto; gap: 8px; margin-top: 10px; }
+  .btn-act { border: none; border-radius: 9px; padding: 10px 8px; font-size: 12px; font-weight: 700; cursor: pointer; }
+  .btn-demo { background: var(--amber-bg); color: var(--amber); border: 1px solid rgba(245,158,11,0.35); }
+  .btn-live { background: var(--green-bg); color: var(--green); border: 1px solid rgba(16,185,129,0.35); }
+  .btn-skip { background: rgba(148,163,184,0.12); color: var(--muted); padding: 10px 12px; }
+  .mini-actions { display: flex; gap: 6px; margin-top: 8px; justify-content: flex-end; }
+  .btn-mini { background: rgba(255,255,255,0.05); border: 1px solid var(--card-border); color: var(--muted); font-size: 11px; padding: 5px 9px; border-radius: 7px; cursor: pointer; }
+
   .daily-card { background: var(--card); border: 1px solid var(--card-border); border-radius: 14px; overflow: hidden; }
   table { width: 100%; border-collapse: collapse; font-size: 13px; }
   th { text-align: left; font-size: 11px; color: var(--muted); text-transform: uppercase; padding: 10px 12px; border-bottom: 1px solid var(--card-border); }
   td { padding: 11px 12px; border-bottom: 1px solid rgba(255,255,255,0.04); }
   .num { text-align: right; font-variant-numeric: tabular-nums; }
   .empty { text-align: center; padding: 36px 16px; color: var(--muted); font-size: 14px; background: var(--card); border-radius: 14px; border: 1px dashed var(--card-border); }
+  .footer-tools { margin-top: 22px; display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
 </style>
 </head>
 <body>
@@ -73,200 +87,426 @@
   <div class="top-bar">
     <div class="brand">
       <h1>🏓 V18 + V19 TT Sniper</h1>
-      <div class="sub" id="updatedAt">Loading...</div>
+      <div class="sub" id="updatedAt">Loading live data...</div>
     </div>
-    <button class="btn-refresh" onclick="loadData()">↻ Refresh</button>
+    <button class="btn-refresh" onclick="refreshAll()">↻ Refresh</button>
   </div>
 
   <div class="mode-bar">
-    <button id="btnDemo" class="mode-btn" onclick="setMode('demo')">🧪 DEMO (₹10k Test)</button>
-    <button id="btnLive" class="mode-btn" onclick="setMode('live')">💰 LIVE (Real Money)</button>
+    <button id="btnInbox" class="mode-btn" onclick="setView('inbox')">📥 Inbox (0)</button>
+    <button id="btnDemo" class="mode-btn" onclick="setView('demo')">🧪 Demo (0)</button>
+    <button id="btnLive" class="mode-btn" onclick="setView('live')">💰 Live (0)</button>
   </div>
 
-  <div id="statusBanner" class="status-banner st-ready">✅ Ready — No pending bets</div>
+  <div id="statusBanner" class="status-banner st-ready">Loading...</div>
 
-  <div class="kpi-grid">
-    <div class="kpi">
-      <div class="lbl" id="lblBankroll">Total Bankroll</div>
-      <div class="val" id="kpiBankroll">₹10,000</div>
-      <div class="sub" id="kpiCashSplit">Free: ₹10,000 | Locked: ₹0</div>
-    </div>
-    <div class="kpi">
-      <div class="lbl">Net Profit</div>
-      <div class="val" id="kpiNet">+₹0</div>
-      <div class="sub" id="kpiRoi">ROI: +0.00%</div>
-    </div>
-    <div class="kpi">
-      <div class="lbl">Win Rate</div>
-      <div class="val" id="kpiWr">0.0%</div>
-      <div class="sub" id="kpiRec">0W - 0L</div>
-    </div>
-    <div class="kpi">
-      <div class="lbl">Next Stakes (2/6/4%)</div>
-      <div class="val" id="kpiPend">0 Open</div>
-      <div class="sub" id="kpiStakes">P1: ₹200 · P2: ₹600 · P3: ₹400</div>
-    </div>
+  <div id="mainContent"></div>
+
+  <div class="footer-tools">
+    <button class="btn-mini" onclick="editStartBankroll()">⚙️ Edit Starting ₹</button>
+    <button class="btn-mini" onclick="exportBackup()">📋 Copy Sync Code</button>
+    <button class="btn-mini" onclick="importBackup()">📥 Restore Sync Code</button>
   </div>
-
-  <div class="tabs">
-    <button class="tab active" onclick="switchTab('pending', this)">🎯 Active Bets</button>
-    <button class="tab" onclick="switchTab('daily', this)">📅 Day-by-Day</button>
-    <button class="tab" onclick="switchTab('history', this)">📜 History</button>
-  </div>
-
-  <div id="tab-pending" class="panel active"></div>
-  <div id="tab-daily" class="panel"></div>
-  <div id="tab-history" class="panel"></div>
 </div>
 
 <script>
-let currentMode = localStorage.getItem('tt_view_mode') || 'demo';
+const GH_USER = 'shivamshirsath';
+const GH_REPO = 'tt-dashboard';
+const STORE_KEY = 'tt_sniper_assignments_v1';
+const CFG_KEY = 'tt_sniper_cfg_v1';
+
+let currentView = localStorage.getItem('tt_view_v2') || 'inbox';
+let subTab = 'active';
+let rawData = null;
+
 const fmtINR = n => (n >= 0 ? '₹' : '-₹') + Math.abs(Math.round(n)).toLocaleString('en-IN');
 const fmtSigned = n => (n >= 0 ? '+₹' : '-₹') + Math.abs(Math.round(n)).toLocaleString('en-IN');
 
-function setMode(m) {
-  currentMode = m;
-  localStorage.setItem('tt_view_mode', m);
-  document.getElementById('btnDemo').className = 'mode-btn' + (m === 'demo' ? ' active-demo' : '');
-  document.getElementById('btnLive').className = 'mode-btn' + (m === 'live' ? ' active-live' : '');
-  document.getElementById('lblBankroll').textContent = m === 'live' ? 'Live Bankroll (Real)' : 'Demo Bankroll (Test)';
-  loadData();
+function getAssignments() {
+  try { return JSON.parse(localStorage.getItem(STORE_KEY) || '{}'); } catch { return {}; }
 }
-
-function switchTab(id, btn) {
-  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
-  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
-  document.getElementById('tab-' + id).classList.add('active');
-  btn.classList.add('active');
+function saveAssignments(obj) {
+  localStorage.setItem(STORE_KEY, JSON.stringify(obj));
 }
-
-function renderPending(list) {
-  const el = document.getElementById('tab-pending');
-  if (!list || !list.length) {
-    el.innerHTML = `<div class="empty">No active ${currentMode.toUpperCase()} bets.<br/>All settled — safe to run your next manual scan.</div>`;
-    return;
-  }
-  el.innerHTML = list.map(sl => {
-    const legs = sl.legs || [];
-    const title = String(sl.slip_title || '').toLowerCase();
-    const isP1 = title.includes('2-leg') || legs.length === 2;
-    const isUltra = title.includes('ultra-safe') && !isP1;
-    const badgeCls = isP1 ? 'b-p1' : (isUltra ? 'b-ultra' : 'b-sweet');
-    const badgeTxt = isP1 ? '🛡️ P1 SAFE 2-LEG (2%)' : (isUltra ? '🎯 P2 ULTRA-SAFE 85%+ (6%)' : '🔥 P3 SWEET-SPOT 70%+ (4%)');
-    const stake = Number(sl.stake || 0);
-    const odds = Number(sl.combined_odds || 1);
-    const legsHtml = legs.map(lg => `
-      <div class="leg-row">
-        <div class="match-name">${lg.Match || '-'}</div>
-        <div class="league">${lg.League || '-'} · ⏰ ${lg['IST Time'] || '-'}</div>
-        <div class="leg-pick">${lg.Outcome || '-'} @ ${lg['Bookie Odds'] || '-'}x <span style="color:var(--muted);font-weight:400;font-size:11px;">(V18: ${lg['V12 %']||'-'}% · V19: ${lg['V13 %']||'-'}% · EV: ${lg['EV %']||'-'}%)</span></div>
-      </div>`).join('');
-    return `
-      <div class="bet-card">
-        <div class="bet-top"><span class="badge ${badgeCls}">${badgeTxt}</span><span class="time">Slip #${sl.id}</span></div>
-        ${legsHtml}
-        <div class="pick-box">
-          <div><div style="font-size:14px;font-weight:700;">Total Odds: ${odds.toFixed(2)}x</div><div class="ret-amt">${sl.match_date || ''}</div></div>
-          <div style="text-align:right;"><div class="stake-amt">${fmtINR(stake)}</div><div class="ret-amt">Return ${fmtINR(stake * odds)}</div></div>
-        </div>
-      </div>`;
-  }).join('');
-}
-
-function renderDaily(daily) {
-  const el = document.getElementById('tab-daily');
-  if (!daily || !daily.length) { el.innerHTML = '<div class="empty">No settled days yet.</div>'; return; }
-  const rows = daily.map(d => `
-    <tr>
-      <td><strong>${d.date}</strong></td>
-      <td class="num">${d.won}W-${d.lost}L (${d.wr}%)</td>
-      <td class="num">${fmtINR(d.staked)}</td>
-      <td class="num ${d.net >= 0 ? 'pos' : 'neg'}"><strong>${fmtSigned(d.net)}</strong></td>
-      <td class="num ${d.roi >= 0 ? 'pos' : 'neg'}">${d.roi >= 0 ? '+' : ''}${d.roi}%</td>
-    </tr>`).join('');
-  el.innerHTML = `<div class="daily-card"><table><thead><tr><th>Date</th><th class="num">Record</th><th class="num">Staked</th><th class="num">Profit</th><th class="num">ROI</th></tr></thead><tbody>${rows}</tbody></table></div>`;
-}
-
-function renderHistory(hist) {
-  const el = document.getElementById('tab-history');
-  if (!hist || !hist.length) { el.innerHTML = '<div class="empty">No settled bets yet.</div>'; return; }
-  el.innerHTML = hist.map(sl => {
-    const legs = sl.legs || [];
-    const won = sl.result === 'Won';
-    const net = Number(sl.net_profit || 0);
-    const legsHtml = legs.map(lg => `
-      <div class="leg-row">
-        <div class="match-name">${lg.Match || '-'}</div>
-        <div class="league">${lg.Outcome || '-'} @ ${lg['Bookie Odds']||'-'}x · Score: <strong>${lg['Actual Score'] || '-'}</strong> (${lg['Leg Result'] || '-'})</div>
-      </div>`).join('');
-    return `
-      <div class="bet-card">
-        <div class="bet-top"><span class="badge ${won ? 'b-won' : 'b-lost'}">${won ? '✅ WON' : '❌ LOST'} · #${sl.id}</span><span class="time">${sl.match_date || ''} · ${Number(sl.combined_odds||1).toFixed(2)}x</span></div>
-        ${legsHtml}
-        <div class="pick-box"><div class="ret-amt">Stake: ${fmtINR(Number(sl.stake || 0))}</div><div class="stake-amt ${won ? 'pos' : 'neg'}">${fmtSigned(net)}</div></div>
-      </div>`;
-  }).join('');
-}
-
-function renderEmptyMode() {
-  document.getElementById('updatedAt').textContent = currentMode === 'live' ? 'Live mode ready at ₹10,000' : 'Waiting for first Demo scan...';
-  const banner = document.getElementById('statusBanner');
-  banner.className = 'status-banner st-ready';
-  banner.textContent = `✅ ${currentMode.toUpperCase()} Ready — 0 pending bets`;
-  document.getElementById('kpiBankroll').textContent = '₹10,000';
-  document.getElementById('kpiCashSplit').textContent = 'Free: ₹10,000 | Locked: ₹0';
-  document.getElementById('kpiNet').textContent = '+₹0';
-  document.getElementById('kpiNet').className = 'val pos';
-  document.getElementById('kpiRoi').textContent = 'ROI: +0.00%';
-  document.getElementById('kpiWr').textContent = '0.0%';
-  document.getElementById('kpiRec').textContent = '0W - 0L (0 settled)';
-  document.getElementById('kpiPend').textContent = '0 Open';
-  document.getElementById('kpiStakes').textContent = 'P1: ₹200 · P2: ₹600 · P3: ₹400';
-  renderPending([]); renderDaily([]); renderHistory([]);
-}
-
-async function loadData() {
-  const file = currentMode === 'live' ? 'live_data.json' : 'demo_data.json';
+function getCfg() {
   try {
-    const res = await fetch(file + '?t=' + Date.now());
-    if (!res.ok) { renderEmptyMode(); return; }
-    const d = await res.json();
-    document.getElementById('updatedAt').textContent = `${currentMode.toUpperCase()} Updated: ` + (d.updated_at || '-');
+    const c = JSON.parse(localStorage.getItem(CFG_KEY) || '{}');
+    return { demoStart: Number(c.demoStart) || 10000, liveStart: Number(c.liveStart) || 10000 };
+  } catch { return { demoStart: 10000, liveStart: 10000 }; }
+}
 
-    const b = Number(d.bankroll || 10000);
-    const locked = Number(d.locked_stake || 0);
-    const freeCash = Number(d.free_cash ?? Math.max(0, b - locked));
-    const st = d.stakes || { p1: b * 0.02, p2: b * 0.06, p3: b * 0.04 };
-    const all = (d.scoreboard && d.scoreboard.all) || {};
-    const pend = d.pending || [];
+function getTier(sl) {
+  const legs = sl.legs || [];
+  const t = String(sl.slip_title || '').toLowerCase();
+  if (t.includes('2-leg') || legs.length === 2) return { code: 'P1', pct: 0.02, cls: 'b-p1', label: '🛡️ P1 SAFE 2-LEG (2%)' };
+  if (t.includes('ultra-safe')) return { code: 'P2', pct: 0.06, cls: 'b-ultra', label: '🎯 P2 ULTRA-SAFE 85%+ (6%)' };
+  return { code: 'P3', pct: 0.04, cls: 'b-sweet', label: '🔥 P3 SWEET-SPOT 70%+ (4%)' };
+}
 
-    const banner = document.getElementById('statusBanner');
-    if (pend.length > 0) {
-      banner.className = 'status-banner st-locked';
-      banner.textContent = `⏳ Scan Locked — ${pend.length} active bet(s) (${fmtINR(locked)} locked). Wait until settled.`;
+function getAllSlips() {
+  if (!rawData) return [];
+  const map = new Map();
+  [...(rawData.pending || []), ...(rawData.history || [])].forEach(sl => {
+    if (sl && sl.id != null) map.set(String(sl.id), sl);
+  });
+  return Array.from(map.values()).sort((a, b) => Number(b.id) - Number(a.id));
+}
+
+function computeStats(mode) {
+  const cfg = getCfg();
+  const startB = mode === 'live' ? cfg.liveStart : cfg.demoStart;
+  const assigns = getAssignments();
+  const slips = getAllSlips().filter(sl => assigns[String(sl.id)] && assigns[String(sl.id)].mode === mode);
+
+  let won = 0, lost = 0, staked = 0, net = 0, locked = 0;
+  const pending = [], settled = [], dailyMap = {};
+
+  slips.forEach(sl => {
+    const a = assigns[String(sl.id)];
+    const st = Number(a.stake || sl.stake || 0);
+    const odds = Number(sl.combined_odds || 1);
+    const item = { ...sl, _stake: st };
+
+    if (sl.result === 'Won' || sl.result === 'Lost') {
+      const profit = sl.result === 'Won' ? st * (odds - 1) : -st;
+      item._net = profit;
+      staked += st;
+      net += profit;
+      if (sl.result === 'Won') won++; else lost++;
+      settled.push(item);
+
+      const d = String(sl.match_date || 'Unknown').slice(0, 10);
+      if (!dailyMap[d]) dailyMap[d] = { date: d, won: 0, lost: 0, staked: 0, net: 0 };
+      if (sl.result === 'Won') dailyMap[d].won++; else dailyMap[d].lost++;
+      dailyMap[d].staked += st;
+      dailyMap[d].net += profit;
     } else {
-      banner.className = 'status-banner st-ready';
-      banner.textContent = `✅ Ready for Next Scan — All bets settled (Free Cash: ${fmtINR(freeCash)})`;
+      locked += st;
+      pending.push(item);
     }
+  });
 
-    document.getElementById('kpiBankroll').textContent = fmtINR(b);
-    document.getElementById('kpiCashSplit').textContent = `Free: ${fmtINR(freeCash)} | Locked: ${fmtINR(locked)}`;
-    const netEl = document.getElementById('kpiNet');
-    netEl.textContent = fmtSigned(Number(all.net || 0));
-    netEl.className = 'val ' + (Number(all.net || 0) >= 0 ? 'pos' : 'neg');
-    document.getElementById('kpiRoi').textContent = `ROI: ${Number(all.roi || 0) >= 0 ? '+' : ''}${Number(all.roi || 0).toFixed(2)}%`;
-    document.getElementById('kpiWr').textContent = `${Number(all.wr || 0).toFixed(1)}%`;
-    document.getElementById('kpiRec').textContent = `${all.won || 0}W - ${all.lost || 0}L (${all.settled || 0} settled)`;
-    document.getElementById('kpiPend').textContent = `${pend.length} Open`;
-    document.getElementById('kpiStakes').textContent = `P1: ${fmtINR(st.p1)} · P2: ${fmtINR(st.p2)} · P3: ${fmtINR(st.p3)}`;
+  const equity = Math.max(0, startB + net);
+  const freeCash = Math.max(0, equity - locked);
+  const daily = Object.values(dailyMap).sort((a, b) => b.date.localeCompare(a.date)).map(d => ({
+    ...d,
+    wr: (d.won + d.lost) ? ((d.won / (d.won + d.lost)) * 100).toFixed(1) : '0.0',
+    roi: d.staked > 0 ? ((d.net / d.staked) * 100).toFixed(2) : '0.00'
+  }));
 
-    renderPending(pend); renderDaily(d.daily || []); renderHistory(d.history || []);
-  } catch (e) {
-    renderEmptyMode();
+  return {
+    startB, equity, locked, freeCash, won, lost, staked, net,
+    settledCount: won + lost,
+    wr: (won + lost) ? (won / (won + lost)) * 100 : 0,
+    roi: staked > 0 ? (net / staked) * 100 : 0,
+    p1: Math.max(50, Math.round(equity * 0.02)),
+    p2: Math.max(50, Math.round(equity * 0.06)),
+    p3: Math.max(50, Math.round(equity * 0.04)),
+    pending, settled, daily
+  };
+}
+
+function recStakeFor(sl, modeStats) {
+  const tier = getTier(sl);
+  const raw = Math.max(50, Math.round(modeStats.equity * tier.pct));
+  return Math.min(raw, Math.max(50, Math.round(modeStats.freeCash || raw)));
+}
+
+function assignBet(slipId, mode, defaultStake) {
+  const assigns = getAssignments();
+  if (mode === 'inbox') {
+    delete assigns[String(slipId)];
+  } else if (mode === 'skipped') {
+    assigns[String(slipId)] = { mode: 'skipped', stake: 0 };
+  } else {
+    assigns[String(slipId)] = { mode, stake: Number(defaultStake) };
+  }
+  saveAssignments(assigns);
+  render();
+}
+
+function editBetStake(slipId) {
+  const assigns = getAssignments();
+  const cur = assigns[String(slipId)];
+  if (!cur) return;
+  const val = prompt('Enter exact stake placed (₹):', String(cur.stake));
+  if (val === null) return;
+  const num = Number(val);
+  if (!isNaN(num) && num > 0) {
+    cur.stake = Math.round(num);
+    saveAssignments(assigns);
+    render();
   }
 }
 
-setMode(currentMode);
+function setView(v) {
+  currentView = v;
+  localStorage.setItem('tt_view_v2', v);
+  render();
+}
+
+function setSubTab(t) {
+  subTab = t;
+  render();
+}
+
+function renderLegsHtml(legs, showResult) {
+  return (legs || []).map(lg => `
+    <div class="leg-row">
+      <div class="match-name">${lg.Match || '-'}</div>
+      <div class="league">${lg.League || '-'} · ⏰ ${lg['IST Time'] || '-'}</div>
+      <div class="leg-pick">
+        ${lg.Outcome || '-'} @ ${lg['Bookie Odds'] || '-'}x
+        ${showResult
+          ? `· Final: <strong>${lg['Actual Score'] || '-'}</strong> (${lg['Leg Result'] || '-'})`
+          : `<span style="color:var(--muted);font-weight:400;font-size:11px;">(V18: ${lg['V12 %']||'-'}% · V19: ${lg['V13 %']||'-'}% · EV: ${lg['EV %']||'-'}%)</span>`}
+      </div>
+    </div>`).join('');
+}
+
+function renderInbox(demoSt, liveSt) {
+  const assigns = getAssignments();
+  const all = getAllSlips();
+  const unassigned = all.filter(sl => !assigns[String(sl.id)]);
+  const skipped = all.filter(sl => assigns[String(sl.id)] && assigns[String(sl.id)].mode === 'skipped');
+
+  let html = '';
+  if (!unassigned.length) {
+    html += `<div class="empty">✅ Inbox is clear!<br/>All scanned bets have been pushed to Demo or Live.<br/><span style="font-size:12px;">Switch to 🧪 Demo or 💰 Live above to track them.</span></div>`;
+  } else {
+    html += unassigned.map(sl => {
+      const tier = getTier(sl);
+      const odds = Number(sl.combined_odds || 1);
+      const sDemo = recStakeFor(sl, demoSt);
+      const sLive = recStakeFor(sl, liveSt);
+      const isSettled = sl.result === 'Won' || sl.result === 'Lost';
+      const statusBadge = isSettled
+        ? `<span class="badge ${sl.result === 'Won' ? 'b-won' : 'b-lost'}">${sl.result === 'Won' ? '✅ WON' : '❌ LOST'}</span>`
+        : `<span class="time">Slip #${sl.id} · ${odds.toFixed(2)}x</span>`;
+      return `
+        <div class="bet-card">
+          <div class="bet-top"><span class="badge ${tier.cls}">${tier.label}</span>${statusBadge}</div>
+          ${renderLegsHtml(sl.legs, isSettled)}
+          <div class="action-row">
+            <button class="btn-act btn-demo" onclick="assignBet(${sl.id}, 'demo', ${sDemo})">🧪 Push Demo (${fmtINR(sDemo)})</button>
+            <button class="btn-act btn-live" onclick="assignBet(${sl.id}, 'live', ${sLive})">💰 Push Live (${fmtINR(sLive)})</button>
+            <button class="btn-act btn-skip" onclick="assignBet(${sl.id}, 'skipped', 0)">Skip</button>
+          </div>
+        </div>`;
+    }).join('');
+  }
+
+  if (skipped.length) {
+    html += `<div style="margin-top:16px;font-size:12px;color:var(--muted);margin-bottom:8px;">Skipped Bets (${skipped.length})</div>`;
+    html += skipped.slice(0, 10).map(sl => `
+      <div class="bet-card" style="opacity:0.7;">
+        <div class="bet-top">
+          <span class="time">Skipped · Slip #${sl.id} (${sl.match_date || ''})</span>
+          <button class="btn-mini" onclick="assignBet(${sl.id}, 'inbox', 0)">↩ Restore to Inbox</button>
+        </div>
+        <div class="league">${(sl.legs||[]).map(l => `${l.Match} (${l.Outcome} @ ${l['Bookie Odds']})`).join(' + ')}</div>
+      </div>`).join('');
+  }
+  return html;
+}
+
+function renderModeTracker(mode, st) {
+  const otherMode = mode === 'live' ? 'demo' : 'live';
+  const otherLabel = mode === 'live' ? '🧪 Move to Demo' : '💰 Move to Live';
+  const otherSt = computeStats(otherMode);
+
+  let body = '';
+  if (subTab === 'active') {
+    if (!st.pending.length) {
+      body = `<div class="empty">No active ${mode.toUpperCase()} bets right now.<br/>Push bets from 📥 Inbox to track them here.</div>`;
+    } else {
+      body = st.pending.map(sl => {
+        const tier = getTier(sl);
+        const odds = Number(sl.combined_odds || 1);
+        return `
+          <div class="bet-card">
+            <div class="bet-top"><span class="badge ${tier.cls}">${tier.label}</span><span class="time">Slip #${sl.id}</span></div>
+            ${renderLegsHtml(sl.legs, false)}
+            <div class="pick-box">
+              <div><div style="font-size:14px;font-weight:700;">Total Odds: ${odds.toFixed(2)}x</div><div class="ret-amt">${sl.match_date || ''}</div></div>
+              <div style="text-align:right;"><div class="stake-amt">${fmtINR(sl._stake)}</div><div class="ret-amt">Return ${fmtINR(sl._stake * odds)}</div></div>
+            </div>
+            <div class="mini-actions">
+              <button class="btn-mini" onclick="editBetStake(${sl.id})">✎ Edit ₹</button>
+              <button class="btn-mini" onclick="assignBet(${sl.id}, '${otherMode}', ${recStakeFor(sl, otherSt)})">${otherLabel}</button>
+              <button class="btn-mini" onclick="assignBet(${sl.id}, 'inbox', 0)">↩ Inbox</button>
+            </div>
+          </div>`;
+      }).join('');
+    }
+  } else if (subTab === 'daily') {
+    if (!st.daily.length) {
+      body = `<div class="empty">No settled ${mode.toUpperCase()} days yet.</div>`;
+    } else {
+      const rows = st.daily.map(d => `
+        <tr>
+          <td><strong>${d.date}</strong></td>
+          <td class="num">${d.won}W-${d.lost}L (${d.wr}%)</td>
+          <td class="num">${fmtINR(d.staked)}</td>
+          <td class="num ${d.net >= 0 ? 'pos' : 'neg'}"><strong>${fmtSigned(d.net)}</strong></td>
+          <td class="num ${Number(d.roi) >= 0 ? 'pos' : 'neg'}">${Number(d.roi) >= 0 ? '+' : ''}${d.roi}%</td>
+        </tr>`).join('');
+      body = `<div class="daily-card"><table><thead><tr><th>Date</th><th class="num">Record</th><th class="num">Staked</th><th class="num">Profit</th><th class="num">ROI</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+    }
+  } else {
+    if (!st.settled.length) {
+      body = `<div class="empty">No settled ${mode.toUpperCase()} bets yet.</div>`;
+    } else {
+      body = st.settled.map(sl => {
+        const won = sl.result === 'Won';
+        return `
+          <div class="bet-card">
+            <div class="bet-top">
+              <span class="badge ${won ? 'b-won' : 'b-lost'}">${won ? '✅ WON' : '❌ LOST'} · #${sl.id}</span>
+              <span class="time">${sl.match_date || ''} · ${Number(sl.combined_odds||1).toFixed(2)}x</span>
+            </div>
+            ${renderLegsHtml(sl.legs, true)}
+            <div class="pick-box">
+              <div class="ret-amt">Stake: ${fmtINR(sl._stake)}</div>
+              <div class="stake-amt ${won ? 'pos' : 'neg'}">${fmtSigned(sl._net)}</div>
+            </div>
+            <div class="mini-actions">
+              <button class="btn-mini" onclick="editBetStake(${sl.id})">✎ Edit ₹</button>
+              <button class="btn-mini" onclick="assignBet(${sl.id}, '${otherMode}', ${sl._stake})">${otherLabel}</button>
+            </div>
+          </div>`;
+      }).join('');
+    }
+  }
+
+  return `
+    <div class="kpi-grid">
+      <div class="kpi">
+        <div class="lbl">${mode === 'live' ? 'Live Bankroll' : 'Demo Bankroll'}</div>
+        <div class="val">${fmtINR(st.equity)}</div>
+        <div class="sub">Free: ${fmtINR(st.freeCash)} | Locked: ${fmtINR(st.locked)}</div>
+      </div>
+      <div class="kpi">
+        <div class="lbl">Net Profit</div>
+        <div class="val ${st.net >= 0 ? 'pos' : 'neg'}">${fmtSigned(st.net)}</div>
+        <div class="sub">ROI: ${st.roi >= 0 ? '+' : ''}${st.roi.toFixed(2)}%</div>
+      </div>
+      <div class="kpi">
+        <div class="lbl">Win Rate</div>
+        <div class="val">${st.wr.toFixed(1)}%</div>
+        <div class="sub">${st.won}W - ${st.lost}L (${st.settledCount} settled)</div>
+      </div>
+      <div class="kpi">
+        <div class="lbl">Recommended Stakes</div>
+        <div class="val">${st.pending.length} Open</div>
+        <div class="sub">P1: ${fmtINR(st.p1)} · P2: ${fmtINR(st.p2)} · P3: ${fmtINR(st.p3)}</div>
+      </div>
+    </div>
+    <div class="sub-tabs">
+      <button class="sub-tab ${subTab === 'active' ? 'active' : ''}" onclick="setSubTab('active')">🎯 Active (${st.pending.length})</button>
+      <button class="sub-tab ${subTab === 'daily' ? 'active' : ''}" onclick="setSubTab('daily')">📅 Day-by-Day</button>
+      <button class="sub-tab ${subTab === 'history' ? 'active' : ''}" onclick="setSubTab('history')">📜 History (${st.settled.length})</button>
+    </div>
+    ${body}`;
+}
+
+function render() {
+  const demoSt = computeStats('demo');
+  const liveSt = computeStats('live');
+  const assigns = getAssignments();
+  const allSlips = getAllSlips();
+  const inboxCount = allSlips.filter(sl => !assigns[String(sl.id)]).length;
+
+  const bIn = document.getElementById('btnInbox');
+  const bDm = document.getElementById('btnDemo');
+  const bLv = document.getElementById('btnLive');
+  bIn.textContent = `📥 Inbox (${inboxCount})`;
+  bDm.textContent = `🧪 Demo (${demoSt.pending.length})`;
+  bLv.textContent = `💰 Live (${liveSt.pending.length})`;
+  bIn.className = 'mode-btn' + (currentView === 'inbox' ? ' active-inbox' : '');
+  bDm.className = 'mode-btn' + (currentView === 'demo' ? ' active-demo' : '');
+  bLv.className = 'mode-btn' + (currentView === 'live' ? ' active-live' : '');
+
+  const botPend = (rawData && rawData.pending) ? rawData.pending.length : 0;
+  const banner = document.getElementById('statusBanner');
+  if (botPend > 0) {
+    banner.className = 'status-banner st-locked';
+    banner.textContent = `⏳ Bot Scan Locked — ${botPend} pending match(es) waiting to finish before next scan.`;
+  } else {
+    banner.className = 'status-banner st-ready';
+    banner.textContent = `✅ Ready for Next Manual Scan — 0 pending matches in DB.`;
+  }
+
+  const mc = document.getElementById('mainContent');
+  if (currentView === 'inbox') mc.innerHTML = renderInbox(demoSt, liveSt);
+  else if (currentView === 'demo') mc.innerHTML = renderModeTracker('demo', demoSt);
+  else mc.innerHTML = renderModeTracker('live', liveSt);
+}
+
+function editStartBankroll() {
+  const cfg = getCfg();
+  const d = prompt('Demo Starting Bankroll (₹):', String(cfg.demoStart));
+  if (d === null) return;
+  const l = prompt('Live Starting Bankroll (₹):', String(cfg.liveStart));
+  if (l === null) return;
+  localStorage.setItem(CFG_KEY, JSON.stringify({
+    demoStart: Math.max(500, Number(d) || 10000),
+    liveStart: Math.max(500, Number(l) || 10000),
+  }));
+  render();
+}
+
+function exportBackup() {
+  const payload = btoa(JSON.stringify({ a: getAssignments(), c: getCfg() }));
+  navigator.clipboard?.writeText(payload);
+  prompt('Copy this Sync Code to move your Demo/Live tracker to another device:', payload);
+}
+
+function importBackup() {
+  const code = prompt('Paste Sync Code from your other device:');
+  if (!code) return;
+  try {
+    const parsed = JSON.parse(atob(code.trim()));
+    if (parsed.a) saveAssignments(parsed.a);
+    if (parsed.c) localStorage.setItem(CFG_KEY, JSON.stringify(parsed.c));
+    render();
+    alert('Restored successfully!');
+  } catch { alert('Invalid sync code.'); }
+}
+
+function decodeBase64Utf8(b64) {
+  const bin = atob(b64.replace(/\s/g, ''));
+  return new TextDecoder('utf-8').decode(Uint8Array.from(bin, c => c.charCodeAt(0)));
+}
+
+async function fetchDashboardInstant() {
+  try {
+    const apiUrl = `https://api.github.com/repos/${GH_USER}/${GH_REPO}/contents/dashboard_data.json?ref=main&t=${Date.now()}`;
+    const r = await fetch(apiUrl, { cache: 'no-store' });
+    if (r.ok) {
+      const meta = await r.json();
+      if (meta && meta.content) return JSON.parse(decodeBase64Utf8(meta.content));
+    }
+  } catch (e) {}
+  try {
+    const r2 = await fetch(`dashboard_data.json?t=${Date.now()}`, { cache: 'no-store' });
+    if (r2.ok) return await r2.json();
+  } catch (e) {}
+  return null;
+}
+
+async function refreshAll() {
+  document.getElementById('updatedAt').textContent = 'Syncing latest scan...';
+  rawData = await fetchDashboardInstant();
+  if (rawData) {
+    document.getElementById('updatedAt').textContent = 'Last Bot Sync: ' + (rawData.updated_at || '-');
+  } else {
+    document.getElementById('updatedAt').textContent = 'Could not load dashboard_data.json';
+  }
+  render();
+}
+
+refreshAll();
 </script>
 </body>
 </html>
