@@ -1,0 +1,17 @@
+{
+  "updated_ts": 1797583907628,
+  "cfg": {
+    "demoStart": 10000,
+    "liveStart": 10000
+  },
+  "assignments": {
+    "1": {
+      "mode": "demo",
+      "stake": 600
+    },
+    "2": {
+      "mode": "demo",
+      "stake": 400
+    }
+  }
+}
