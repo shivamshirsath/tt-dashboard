@@ -18,15 +18,18 @@
   body { background: var(--bg); color: var(--text); padding-bottom: 50px; }
   .wrap { max-width: 720px; margin: 0 auto; padding: 14px; }
 
-  .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+  .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; gap: 8px; }
   .brand h1 { font-size: 18px; font-weight: 700; }
   .brand .sub { font-size: 11px; color: var(--muted); margin-top: 2px; }
-  .btn-refresh { background: var(--card); border: 1px solid var(--card-border); color: var(--text); padding: 8px 12px; border-radius: 10px; font-size: 12px; font-weight: 600; cursor: pointer; }
+  .top-btns { display: flex; gap: 6px; }
+  .btn-top { background: var(--card); border: 1px solid var(--card-border); color: var(--text); padding: 8px 10px; border-radius: 10px; font-size: 12px; font-weight: 600; cursor: pointer; }
+  .btn-sync-on { border-color: rgba(16,185,129,0.5); color: var(--green); }
 
-  /* Top 3 View Switcher: Inbox | Demo | Live */
-  .mode-bar { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; background: var(--card); padding: 5px; border-radius: 12px; border: 1px solid var(--card-border); margin-bottom: 10px; position: sticky; top: 8px; z-index: 20; }
-  .mode-btn { background: transparent; border: none; color: var(--muted); padding: 10px 4px; border-radius: 9px; font-size: 12px; font-weight: 700; cursor: pointer; }
+  /* 4 Main Tabs: Inbox | All History | Demo | Live */
+  .mode-bar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; background: var(--card); padding: 5px; border-radius: 12px; border: 1px solid var(--card-border); margin-bottom: 10px; position: sticky; top: 8px; z-index: 20; }
+  .mode-btn { background: transparent; border: none; color: var(--muted); padding: 9px 2px; border-radius: 9px; font-size: 11px; font-weight: 700; cursor: pointer; }
   .mode-btn.active-inbox { background: var(--blue); color: #fff; }
+  .mode-btn.active-all { background: #8b5cf6; color: #fff; }
   .mode-btn.active-demo { background: var(--amber); color: #0b0f19; }
   .mode-btn.active-live { background: var(--green); color: #0b0f19; }
 
@@ -44,6 +47,12 @@
   .sub-tabs { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; background: var(--card); padding: 4px; border-radius: 10px; border: 1px solid var(--card-border); margin-bottom: 12px; }
   .sub-tab { background: transparent; border: none; color: var(--muted); padding: 8px 4px; border-radius: 8px; font-size: 12px; font-weight: 600; cursor: pointer; }
   .sub-tab.active { background: #1e293b; color: #fff; }
+
+  .filter-row { display: flex; gap: 6px; margin-bottom: 12px; }
+  .f-btn { flex: 1; background: var(--card); border: 1px solid var(--card-border); color: var(--muted); padding: 7px 6px; border-radius: 9px; font-size: 12px; font-weight: 700; cursor: pointer; }
+  .f-btn.f-all { background: var(--blue); color: #fff; border-color: var(--blue); }
+  .f-btn.f-won { background: var(--green-bg); color: var(--green); border-color: rgba(16,185,129,0.45); }
+  .f-btn.f-lost { background: var(--red-bg); color: var(--red); border-color: rgba(244,63,94,0.45); }
 
   .bet-card { background: var(--card); border: 1px solid var(--card-border); border-radius: 14px; padding: 14px; margin-bottom: 10px; }
   .bet-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; gap: 8px; }
@@ -64,7 +73,6 @@
   .stake-amt { font-size: 17px; font-weight: 800; color: var(--green); }
   .ret-amt { font-size: 11px; color: var(--muted); }
 
-  /* Action Buttons on Cards */
   .action-row { display: grid; grid-template-columns: 1fr 1fr auto; gap: 8px; margin-top: 10px; }
   .btn-act { border: none; border-radius: 9px; padding: 10px 8px; font-size: 12px; font-weight: 700; cursor: pointer; }
   .btn-demo { background: var(--amber-bg); color: var(--amber); border: 1px solid rgba(245,158,11,0.35); }
@@ -73,13 +81,14 @@
   .mini-actions { display: flex; gap: 6px; margin-top: 8px; justify-content: flex-end; }
   .btn-mini { background: rgba(255,255,255,0.05); border: 1px solid var(--card-border); color: var(--muted); font-size: 11px; padding: 5px 9px; border-radius: 7px; cursor: pointer; }
 
-  .daily-card { background: var(--card); border: 1px solid var(--card-border); border-radius: 14px; overflow: hidden; }
+  .daily-card { background: var(--card); border: 1px solid var(--card-border); border-radius: 14px; overflow: hidden; margin-bottom: 12px; }
   table { width: 100%; border-collapse: collapse; font-size: 13px; }
   th { text-align: left; font-size: 11px; color: var(--muted); text-transform: uppercase; padding: 10px 12px; border-bottom: 1px solid var(--card-border); }
   td { padding: 11px 12px; border-bottom: 1px solid rgba(255,255,255,0.04); }
   .num { text-align: right; font-variant-numeric: tabular-nums; }
   .empty { text-align: center; padding: 36px 16px; color: var(--muted); font-size: 14px; background: var(--card); border-radius: 14px; border: 1px dashed var(--card-border); }
   .footer-tools { margin-top: 22px; display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+  .toast { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); background: #1e293b; color: #fff; padding: 8px 14px; border-radius: 10px; font-size: 12px; font-weight: 600; border: 1px solid #334155; display: none; z-index: 99; }
 </style>
 </head>
 <body>
@@ -89,43 +98,59 @@
       <h1>🏓 V18 + V19 TT Sniper</h1>
       <div class="sub" id="updatedAt">Loading live data...</div>
     </div>
-    <button class="btn-refresh" onclick="refreshAll()">↻ Refresh</button>
+    <div class="top-btns">
+      <button id="btnCloud" class="btn-top" onclick="setupCloudSync()">☁️ Sync</button>
+      <button class="btn-top" onclick="refreshAll()">↻ Refresh</button>
+    </div>
   </div>
 
   <div class="mode-bar">
-    <button id="btnInbox" class="mode-btn" onclick="setView('inbox')">📥 Inbox (0)</button>
-    <button id="btnDemo" class="mode-btn" onclick="setView('demo')">🧪 Demo (0)</button>
-    <button id="btnLive" class="mode-btn" onclick="setView('live')">💰 Live (0)</button>
+    <button id="btnInbox" class="mode-btn" onclick="setView('inbox')">📥 Inbox</button>
+    <button id="btnAll" class="mode-btn" onclick="setView('all')">📊 All</button>
+    <button id="btnDemo" class="mode-btn" onclick="setView('demo')">🧪 Demo</button>
+    <button id="btnLive" class="mode-btn" onclick="setView('live')">💰 Live</button>
   </div>
 
   <div id="statusBanner" class="status-banner st-ready">Loading...</div>
-
   <div id="mainContent"></div>
 
   <div class="footer-tools">
+    <button class="btn-mini" onclick="setupCloudSync()">☁️ GitHub Cloud Sync Key</button>
     <button class="btn-mini" onclick="editStartBankroll()">⚙️ Edit Starting ₹</button>
-    <button class="btn-mini" onclick="exportBackup()">📋 Copy Sync Code</button>
-    <button class="btn-mini" onclick="importBackup()">📥 Restore Sync Code</button>
+    <button class="btn-mini" onclick="exportBackup()">📋 Copy Backup Code</button>
+    <button class="btn-mini" onclick="importBackup()">📥 Restore Backup Code</button>
   </div>
 </div>
+<div id="toast" class="toast"></div>
 
 <script>
 const GH_USER = 'shivamshirsath';
 const GH_REPO = 'tt-dashboard';
 const STORE_KEY = 'tt_sniper_assignments_v1';
 const CFG_KEY = 'tt_sniper_cfg_v1';
+const TOKEN_KEY = 'tt_dashboard_write_token';
 
-let currentView = localStorage.getItem('tt_view_v2') || 'inbox';
+let currentView = localStorage.getItem('tt_view_v3') || 'all';
 let subTab = 'active';
+let allSubTab = 'history';
+let resultFilter = 'all'; // 'all' | 'won' | 'lost'
 let rawData = null;
 
 const fmtINR = n => (n >= 0 ? '₹' : '-₹') + Math.abs(Math.round(n)).toLocaleString('en-IN');
 const fmtSigned = n => (n >= 0 ? '+₹' : '-₹') + Math.abs(Math.round(n)).toLocaleString('en-IN');
 
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.style.display = 'block';
+  clearTimeout(window._tTimer);
+  window._tTimer = setTimeout(() => { t.style.display = 'none'; }, 2600);
+}
+
 function getAssignments() {
   try { return JSON.parse(localStorage.getItem(STORE_KEY) || '{}'); } catch { return {}; }
 }
-function saveAssignments(obj) {
+function saveAssignmentsLocal(obj) {
   localStorage.setItem(STORE_KEY, JSON.stringify(obj));
 }
 function getCfg() {
@@ -133,6 +158,100 @@ function getCfg() {
     const c = JSON.parse(localStorage.getItem(CFG_KEY) || '{}');
     return { demoStart: Number(c.demoStart) || 10000, liveStart: Number(c.liveStart) || 10000 };
   } catch { return { demoStart: 10000, liveStart: 10000 }; }
+}
+function getCloudToken() {
+  return (localStorage.getItem(TOKEN_KEY) || '').trim();
+}
+
+function encodeBase64Utf8(str) {
+  const bytes = new TextEncoder().encode(str);
+  let bin = '';
+  bytes.forEach(b => bin += String.fromCharCode(b));
+  return btoa(bin);
+}
+function decodeBase64Utf8(b64) {
+  const bin = atob(b64.replace(/\s/g, ''));
+  return new TextDecoder('utf-8').decode(Uint8Array.from(bin, c => c.charCodeAt(0)));
+}
+
+async function fetchRepoJson(filename) {
+  // 1. GitHub API (instant 0-second update)
+  try {
+    const headers = getCloudToken() ? { Authorization: 'Bearer ' + getCloudToken() } : {};
+    const r = await fetch(`https://api.github.com/repos/${GH_USER}/${GH_REPO}/contents/${filename}?ref=main&t=${Date.now()}`, { cache: 'no-store', headers });
+    if (r.ok) {
+      const meta = await r.json();
+      if (meta && meta.content) return JSON.parse(decodeBase64Utf8(meta.content));
+    }
+  } catch (e) {}
+  // 2. Raw GitHub fallback (works even > 1 MB)
+  try {
+    const rRaw = await fetch(`https://raw.githubusercontent.com/${GH_USER}/${GH_REPO}/main/${filename}?t=${Date.now()}`, { cache: 'no-store' });
+    if (rRaw.ok) return await rRaw.json();
+  } catch (e) {}
+  // 3. GitHub Pages fallback
+  try {
+    const r2 = await fetch(`${filename}?t=${Date.now()}`, { cache: 'no-store' });
+    if (r2.ok) return await r2.json();
+  } catch (e) {}
+  return null;
+}
+
+async function pushAssignmentsToGitHub() {
+  const token = getCloudToken();
+  if (!token) return;
+  const url = `https://api.github.com/repos/${GH_USER}/${GH_REPO}/contents/assignments.json`;
+  const headers = {
+    Authorization: 'Bearer ' + token,
+    Accept: 'application/vnd.github+json',
+    'Content-Type': 'application/json',
+  };
+  try {
+    let sha = undefined;
+    const getR = await fetch(url + '?ref=main&t=' + Date.now(), { headers, cache: 'no-store' });
+    if (getR.ok) {
+      const meta = await getR.json();
+      sha = meta.sha;
+    }
+    const bodyObj = {
+      updated_ts: Date.now(),
+      cfg: getCfg(),
+      assignments: getAssignments(),
+    };
+    const putR = await fetch(url, {
+      method: 'PUT',
+      headers,
+      body: JSON.stringify({
+        message: 'Sync Demo/Live assignments',
+        content: encodeBase64Utf8(JSON.stringify(bodyObj, null, 2)),
+        sha,
+        branch: 'main',
+      }),
+    });
+    if (putR.ok) showToast('☁️ Saved to GitHub (All devices synced)');
+    else showToast('⚠️ Cloud Sync failed — check token');
+  } catch (e) {
+    showToast('⚠️ Cloud Sync offline — saved locally');
+  }
+}
+
+async function setupCloudSync() {
+  const existing = getCloudToken();
+  const msg = existing
+    ? 'GitHub Cloud Sync is ON.\nPaste a new Fine-Grained Token for tt-dashboard (or clear text to turn OFF):'
+    : 'Paste your GitHub Fine-Grained Token (scoped ONLY to tt-dashboard -> Contents: Read & Write).\nThis saves your Demo/Live tags to GitHub so clearing Chrome cache NEVER loses data:';
+  const val = prompt(msg, existing);
+  if (val === null) return;
+  const clean = val.trim();
+  if (!clean) {
+    localStorage.removeItem(TOKEN_KEY);
+    showToast('Cloud Sync turned OFF');
+    render();
+    return;
+  }
+  localStorage.setItem(TOKEN_KEY, clean);
+  await pushAssignmentsToGitHub();
+  render();
 }
 
 function getTier(sl) {
@@ -152,6 +271,22 @@ function getAllSlips() {
   return Array.from(map.values()).sort((a, b) => Number(b.id) - Number(a.id));
 }
 
+function buildDailyFromSettled(settledList) {
+  const dailyMap = {};
+  settledList.forEach(sl => {
+    const d = String(sl.match_date || 'Unknown').slice(0, 10);
+    if (!dailyMap[d]) dailyMap[d] = { date: d, won: 0, lost: 0, staked: 0, net: 0 };
+    if (sl.result === 'Won') dailyMap[d].won++; else dailyMap[d].lost++;
+    dailyMap[d].staked += Number(sl._stake ?? sl.stake ?? 0);
+    dailyMap[d].net += Number(sl._net ?? sl.net_profit ?? 0);
+  });
+  return Object.values(dailyMap).sort((a, b) => b.date.localeCompare(a.date)).map(d => ({
+    ...d,
+    wr: (d.won + d.lost) ? ((d.won / (d.won + d.lost)) * 100).toFixed(1) : '0.0',
+    roi: d.staked > 0 ? ((d.net / d.staked) * 100).toFixed(2) : '0.00'
+  }));
+}
+
 function computeStats(mode) {
   const cfg = getCfg();
   const startB = mode === 'live' ? cfg.liveStart : cfg.demoStart;
@@ -159,27 +294,19 @@ function computeStats(mode) {
   const slips = getAllSlips().filter(sl => assigns[String(sl.id)] && assigns[String(sl.id)].mode === mode);
 
   let won = 0, lost = 0, staked = 0, net = 0, locked = 0;
-  const pending = [], settled = [], dailyMap = {};
+  const pending = [], settled = [];
 
   slips.forEach(sl => {
     const a = assigns[String(sl.id)];
     const st = Number(a.stake || sl.stake || 0);
     const odds = Number(sl.combined_odds || 1);
     const item = { ...sl, _stake: st };
-
     if (sl.result === 'Won' || sl.result === 'Lost') {
       const profit = sl.result === 'Won' ? st * (odds - 1) : -st;
       item._net = profit;
-      staked += st;
-      net += profit;
+      staked += st; net += profit;
       if (sl.result === 'Won') won++; else lost++;
       settled.push(item);
-
-      const d = String(sl.match_date || 'Unknown').slice(0, 10);
-      if (!dailyMap[d]) dailyMap[d] = { date: d, won: 0, lost: 0, staked: 0, net: 0 };
-      if (sl.result === 'Won') dailyMap[d].won++; else dailyMap[d].lost++;
-      dailyMap[d].staked += st;
-      dailyMap[d].net += profit;
     } else {
       locked += st;
       pending.push(item);
@@ -188,12 +315,6 @@ function computeStats(mode) {
 
   const equity = Math.max(0, startB + net);
   const freeCash = Math.max(0, equity - locked);
-  const daily = Object.values(dailyMap).sort((a, b) => b.date.localeCompare(a.date)).map(d => ({
-    ...d,
-    wr: (d.won + d.lost) ? ((d.won / (d.won + d.lost)) * 100).toFixed(1) : '0.0',
-    roi: d.staked > 0 ? ((d.net / d.staked) * 100).toFixed(2) : '0.00'
-  }));
-
   return {
     startB, equity, locked, freeCash, won, lost, staked, net,
     settledCount: won + lost,
@@ -202,7 +323,7 @@ function computeStats(mode) {
     p1: Math.max(50, Math.round(equity * 0.02)),
     p2: Math.max(50, Math.round(equity * 0.06)),
     p3: Math.max(50, Math.round(equity * 0.04)),
-    pending, settled, daily
+    pending, settled, daily: buildDailyFromSettled(settled)
   };
 }
 
@@ -212,20 +333,17 @@ function recStakeFor(sl, modeStats) {
   return Math.min(raw, Math.max(50, Math.round(modeStats.freeCash || raw)));
 }
 
-function assignBet(slipId, mode, defaultStake) {
+async function assignBet(slipId, mode, defaultStake) {
   const assigns = getAssignments();
-  if (mode === 'inbox') {
-    delete assigns[String(slipId)];
-  } else if (mode === 'skipped') {
-    assigns[String(slipId)] = { mode: 'skipped', stake: 0 };
-  } else {
-    assigns[String(slipId)] = { mode, stake: Number(defaultStake) };
-  }
-  saveAssignments(assigns);
+  if (mode === 'inbox') delete assigns[String(slipId)];
+  else if (mode === 'skipped') assigns[String(slipId)] = { mode: 'skipped', stake: 0 };
+  else assigns[String(slipId)] = { mode, stake: Number(defaultStake) };
+  saveAssignmentsLocal(assigns);
   render();
+  await pushAssignmentsToGitHub();
 }
 
-function editBetStake(slipId) {
+async function editBetStake(slipId) {
   const assigns = getAssignments();
   const cur = assigns[String(slipId)];
   if (!cur) return;
@@ -234,21 +352,16 @@ function editBetStake(slipId) {
   const num = Number(val);
   if (!isNaN(num) && num > 0) {
     cur.stake = Math.round(num);
-    saveAssignments(assigns);
+    saveAssignmentsLocal(assigns);
     render();
+    await pushAssignmentsToGitHub();
   }
 }
 
-function setView(v) {
-  currentView = v;
-  localStorage.setItem('tt_view_v2', v);
-  render();
-}
-
-function setSubTab(t) {
-  subTab = t;
-  render();
-}
+function setView(v) { currentView = v; localStorage.setItem('tt_view_v3', v); render(); }
+function setSubTab(t) { subTab = t; render(); }
+function setAllSubTab(t) { allSubTab = t; render(); }
+function setResultFilter(f) { resultFilter = f; render(); }
 
 function renderLegsHtml(legs, showResult) {
   return (legs || []).map(lg => `
@@ -258,10 +371,118 @@ function renderLegsHtml(legs, showResult) {
       <div class="leg-pick">
         ${lg.Outcome || '-'} @ ${lg['Bookie Odds'] || '-'}x
         ${showResult
-          ? `· Final: <strong>${lg['Actual Score'] || '-'}</strong> (${lg['Leg Result'] || '-'})`
+          ? `· Score: <strong>${lg['Actual Score'] || '-'}</strong> (${lg['Leg Result'] || '-'})`
           : `<span style="color:var(--muted);font-weight:400;font-size:11px;">(V18: ${lg['V12 %']||'-'}% · V19: ${lg['V13 %']||'-'}% · EV: ${lg['EV %']||'-'}%)</span>`}
       </div>
     </div>`).join('');
+}
+
+function renderDailyTable(daily) {
+  if (!daily || !daily.length) return '<div class="empty">No settled days yet.</div>';
+  const rows = daily.map(d => `
+    <tr>
+      <td><strong>${d.date}</strong></td>
+      <td class="num">${d.won}W-${d.lost}L (${d.wr}%)</td>
+      <td class="num">${fmtINR(d.staked)}</td>
+      <td class="num ${d.net >= 0 ? 'pos' : 'neg'}"><strong>${fmtSigned(d.net)}</strong></td>
+      <td class="num ${Number(d.roi) >= 0 ? 'pos' : 'neg'}">${Number(d.roi) >= 0 ? '+' : ''}${d.roi}%</td>
+    </tr>`).join('');
+  return `<div class="daily-card"><table><thead><tr><th>Date</th><th class="num">Record</th><th class="num">Staked</th><th class="num">Profit</th><th class="num">ROI</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+}
+
+function renderFilterBar(totalCnt, wonCnt, lostCnt) {
+  return `
+    <div class="filter-row">
+      <button class="f-btn ${resultFilter === 'all' ? 'f-all' : ''}" onclick="setResultFilter('all')">All (${totalCnt})</button>
+      <button class="f-btn ${resultFilter === 'won' ? 'f-won' : ''}" onclick="setResultFilter('won')">✅ Won (${wonCnt})</button>
+      <button class="f-btn ${resultFilter === 'lost' ? 'f-lost' : ''}" onclick="setResultFilter('lost')">❌ Lost (${lostCnt})</button>
+    </div>`;
+}
+
+function renderAllHistoryView() {
+  const all = getAllSlips();
+  const pend = all.filter(s => s.result !== 'Won' && s.result !== 'Lost');
+  const settled = all.filter(s => s.result === 'Won' || s.result === 'Lost');
+  const wonCnt = settled.filter(s => s.result === 'Won').length;
+  const lostCnt = settled.length - wonCnt;
+  const staked = settled.reduce((a, s) => a + Number(s.stake || 0), 0);
+  const net = settled.reduce((a, s) => a + Number(s.net_profit || 0), 0);
+  const wr = settled.length ? (wonCnt / settled.length) * 100 : 0;
+  const roi = staked > 0 ? (net / staked) * 100 : 0;
+  const botB = Number((rawData && rawData.bankroll) || 10000);
+  const locked = Number((rawData && rawData.locked_stake) || pend.reduce((a, s) => a + Number(s.stake || 0), 0));
+  const freeCash = Math.max(0, botB - locked);
+
+  let body = '';
+  if (allSubTab === 'active') {
+    if (!pend.length) body = '<div class="empty">No active pending bets in database.</div>';
+    else body = pend.map(sl => {
+      const tier = getTier(sl);
+      const st = Number(sl.stake || 0);
+      const odds = Number(sl.combined_odds || 1);
+      return `
+        <div class="bet-card">
+          <div class="bet-top"><span class="badge ${tier.cls}">${tier.label}</span><span class="time">Slip #${sl.id}</span></div>
+          ${renderLegsHtml(sl.legs, false)}
+          <div class="pick-box">
+            <div><div style="font-size:14px;font-weight:700;">Odds: ${odds.toFixed(2)}x</div><div class="ret-amt">${sl.match_date || ''}</div></div>
+            <div style="text-align:right;"><div class="stake-amt">${fmtINR(st)}</div><div class="ret-amt">Return ${fmtINR(st * odds)}</div></div>
+          </div>
+        </div>`;
+    }).join('');
+  } else if (allSubTab === 'daily') {
+    body = renderDailyTable(buildDailyFromSettled(settled));
+  } else {
+    const filtered = settled.filter(s => resultFilter === 'all' || (resultFilter === 'won' && s.result === 'Won') || (resultFilter === 'lost' && s.result === 'Lost'));
+    body = renderFilterBar(settled.length, wonCnt, lostCnt);
+    if (!filtered.length) body += '<div class="empty">No settled bets match this filter yet.</div>';
+    else body += filtered.map(sl => {
+      const won = sl.result === 'Won';
+      const netVal = Number(sl.net_profit || 0);
+      return `
+        <div class="bet-card">
+          <div class="bet-top">
+            <span class="badge ${won ? 'b-won' : 'b-lost'}">${won ? '✅ WON' : '❌ LOST'} · #${sl.id}</span>
+            <span class="time">${sl.match_date || ''} · ${Number(sl.combined_odds||1).toFixed(2)}x</span>
+          </div>
+          ${renderLegsHtml(sl.legs, true)}
+          <div class="pick-box">
+            <div class="ret-amt">Bot Ref Stake: ${fmtINR(Number(sl.stake || 0))}</div>
+            <div class="stake-amt ${won ? 'pos' : 'neg'}">${fmtSigned(netVal)}</div>
+          </div>
+        </div>`;
+    }).join('');
+  }
+
+  return `
+    <div class="kpi-grid">
+      <div class="kpi">
+        <div class="lbl">Master DB Bankroll</div>
+        <div class="val">${fmtINR(botB)}</div>
+        <div class="sub">Free: ${fmtINR(freeCash)} | Locked: ${fmtINR(locked)}</div>
+      </div>
+      <div class="kpi">
+        <div class="lbl">Total Bot Profit</div>
+        <div class="val ${net >= 0 ? 'pos' : 'neg'}">${fmtSigned(net)}</div>
+        <div class="sub">ROI: ${roi >= 0 ? '+' : ''}${roi.toFixed(2)}%</div>
+      </div>
+      <div class="kpi">
+        <div class="lbl">Total Win Rate</div>
+        <div class="val">${wr.toFixed(1)}%</div>
+        <div class="sub">${wonCnt}W - ${lostCnt}L (${settled.length} settled)</div>
+      </div>
+      <div class="kpi">
+        <div class="lbl">DB Sync Status</div>
+        <div class="val">${pend.length} Open</div>
+        <div class="sub">Always stored on GitHub</div>
+      </div>
+    </div>
+    <div class="sub-tabs">
+      <button class="sub-tab ${allSubTab === 'history' ? 'active' : ''}" onclick="setAllSubTab('history')">📜 Win/Loss (${settled.length})</button>
+      <button class="sub-tab ${allSubTab === 'daily' ? 'active' : ''}" onclick="setAllSubTab('daily')">📅 Day-by-Day</button>
+      <button class="sub-tab ${allSubTab === 'active' ? 'active' : ''}" onclick="setAllSubTab('active')">🎯 Open (${pend.length})</button>
+    </div>
+    ${body}`;
 }
 
 function renderInbox(demoSt, liveSt) {
@@ -272,7 +493,7 @@ function renderInbox(demoSt, liveSt) {
 
   let html = '';
   if (!unassigned.length) {
-    html += `<div class="empty">✅ Inbox is clear!<br/>All scanned bets have been pushed to Demo or Live.<br/><span style="font-size:12px;">Switch to 🧪 Demo or 💰 Live above to track them.</span></div>`;
+    html += `<div class="empty">✅ Inbox is clear!<br/>All scanned bets are organized.<br/><span style="font-size:12px;">Check 📊 All, 🧪 Demo, or 💰 Live above.</span></div>`;
   } else {
     html += unassigned.map(sl => {
       const tier = getTier(sl);
@@ -302,7 +523,7 @@ function renderInbox(demoSt, liveSt) {
       <div class="bet-card" style="opacity:0.7;">
         <div class="bet-top">
           <span class="time">Skipped · Slip #${sl.id} (${sl.match_date || ''})</span>
-          <button class="btn-mini" onclick="assignBet(${sl.id}, 'inbox', 0)">↩ Restore to Inbox</button>
+          <button class="btn-mini" onclick="assignBet(${sl.id}, 'inbox', 0)">↩ Restore</button>
         </div>
         <div class="league">${(sl.legs||[]).map(l => `${l.Match} (${l.Outcome} @ ${l['Bookie Odds']})`).join(' + ')}</div>
       </div>`).join('');
@@ -318,7 +539,7 @@ function renderModeTracker(mode, st) {
   let body = '';
   if (subTab === 'active') {
     if (!st.pending.length) {
-      body = `<div class="empty">No active ${mode.toUpperCase()} bets right now.<br/>Push bets from 📥 Inbox to track them here.</div>`;
+      body = `<div class="empty">No active ${mode.toUpperCase()} bets.<br/>Push bets from 📥 Inbox to track them here.</div>`;
     } else {
       body = st.pending.map(sl => {
         const tier = getTier(sl);
@@ -340,43 +561,30 @@ function renderModeTracker(mode, st) {
       }).join('');
     }
   } else if (subTab === 'daily') {
-    if (!st.daily.length) {
-      body = `<div class="empty">No settled ${mode.toUpperCase()} days yet.</div>`;
-    } else {
-      const rows = st.daily.map(d => `
-        <tr>
-          <td><strong>${d.date}</strong></td>
-          <td class="num">${d.won}W-${d.lost}L (${d.wr}%)</td>
-          <td class="num">${fmtINR(d.staked)}</td>
-          <td class="num ${d.net >= 0 ? 'pos' : 'neg'}"><strong>${fmtSigned(d.net)}</strong></td>
-          <td class="num ${Number(d.roi) >= 0 ? 'pos' : 'neg'}">${Number(d.roi) >= 0 ? '+' : ''}${d.roi}%</td>
-        </tr>`).join('');
-      body = `<div class="daily-card"><table><thead><tr><th>Date</th><th class="num">Record</th><th class="num">Staked</th><th class="num">Profit</th><th class="num">ROI</th></tr></thead><tbody>${rows}</tbody></table></div>`;
-    }
+    body = renderDailyTable(st.daily);
   } else {
-    if (!st.settled.length) {
-      body = `<div class="empty">No settled ${mode.toUpperCase()} bets yet.</div>`;
-    } else {
-      body = st.settled.map(sl => {
-        const won = sl.result === 'Won';
-        return `
-          <div class="bet-card">
-            <div class="bet-top">
-              <span class="badge ${won ? 'b-won' : 'b-lost'}">${won ? '✅ WON' : '❌ LOST'} · #${sl.id}</span>
-              <span class="time">${sl.match_date || ''} · ${Number(sl.combined_odds||1).toFixed(2)}x</span>
-            </div>
-            ${renderLegsHtml(sl.legs, true)}
-            <div class="pick-box">
-              <div class="ret-amt">Stake: ${fmtINR(sl._stake)}</div>
-              <div class="stake-amt ${won ? 'pos' : 'neg'}">${fmtSigned(sl._net)}</div>
-            </div>
-            <div class="mini-actions">
-              <button class="btn-mini" onclick="editBetStake(${sl.id})">✎ Edit ₹</button>
-              <button class="btn-mini" onclick="assignBet(${sl.id}, '${otherMode}', ${sl._stake})">${otherLabel}</button>
-            </div>
-          </div>`;
-      }).join('');
-    }
+    const filtered = st.settled.filter(s => resultFilter === 'all' || (resultFilter === 'won' && s.result === 'Won') || (resultFilter === 'lost' && s.result === 'Lost'));
+    body = renderFilterBar(st.settled.length, st.won, st.lost);
+    if (!filtered.length) body += `<div class="empty">No settled ${mode.toUpperCase()} bets match this filter.</div>`;
+    else body += filtered.map(sl => {
+      const won = sl.result === 'Won';
+      return `
+        <div class="bet-card">
+          <div class="bet-top">
+            <span class="badge ${won ? 'b-won' : 'b-lost'}">${won ? '✅ WON' : '❌ LOST'} · #${sl.id}</span>
+            <span class="time">${sl.match_date || ''} · ${Number(sl.combined_odds||1).toFixed(2)}x</span>
+          </div>
+          ${renderLegsHtml(sl.legs, true)}
+          <div class="pick-box">
+            <div class="ret-amt">Stake: ${fmtINR(sl._stake)}</div>
+            <div class="stake-amt ${won ? 'pos' : 'neg'}">${fmtSigned(sl._net)}</div>
+          </div>
+          <div class="mini-actions">
+            <button class="btn-mini" onclick="editBetStake(${sl.id})">✎ Edit ₹</button>
+            <button class="btn-mini" onclick="assignBet(${sl.id}, '${otherMode}', ${sl._stake})">${otherLabel}</button>
+          </div>
+        </div>`;
+    }).join('');
   }
 
   return `
@@ -397,7 +605,7 @@ function renderModeTracker(mode, st) {
         <div class="sub">${st.won}W - ${st.lost}L (${st.settledCount} settled)</div>
       </div>
       <div class="kpi">
-        <div class="lbl">Recommended Stakes</div>
+        <div class="lbl">Next Stakes</div>
         <div class="val">${st.pending.length} Open</div>
         <div class="sub">P1: ${fmtINR(st.p1)} · P2: ${fmtINR(st.p2)} · P3: ${fmtINR(st.p3)}</div>
       </div>
@@ -405,12 +613,16 @@ function renderModeTracker(mode, st) {
     <div class="sub-tabs">
       <button class="sub-tab ${subTab === 'active' ? 'active' : ''}" onclick="setSubTab('active')">🎯 Active (${st.pending.length})</button>
       <button class="sub-tab ${subTab === 'daily' ? 'active' : ''}" onclick="setSubTab('daily')">📅 Day-by-Day</button>
-      <button class="sub-tab ${subTab === 'history' ? 'active' : ''}" onclick="setSubTab('history')">📜 History (${st.settled.length})</button>
+      <button class="sub-tab ${subTab === 'history' ? 'active' : ''}" onclick="setSubTab('history')">📜 Win/Loss (${st.settled.length})</button>
     </div>
     ${body}`;
 }
 
 function render() {
+  const cloudBtn = document.getElementById('btnCloud');
+  if (getCloudToken()) { cloudBtn.className = 'btn-top btn-sync-on'; cloudBtn.textContent = '☁️ Sync ON'; }
+  else { cloudBtn.className = 'btn-top'; cloudBtn.textContent = '☁️ Sync OFF'; }
+
   const demoSt = computeStats('demo');
   const liveSt = computeStats('live');
   const assigns = getAssignments();
@@ -418,12 +630,15 @@ function render() {
   const inboxCount = allSlips.filter(sl => !assigns[String(sl.id)]).length;
 
   const bIn = document.getElementById('btnInbox');
+  const bAl = document.getElementById('btnAll');
   const bDm = document.getElementById('btnDemo');
   const bLv = document.getElementById('btnLive');
   bIn.textContent = `📥 Inbox (${inboxCount})`;
+  bAl.textContent = `📊 All (${allSlips.length})`;
   bDm.textContent = `🧪 Demo (${demoSt.pending.length})`;
   bLv.textContent = `💰 Live (${liveSt.pending.length})`;
   bIn.className = 'mode-btn' + (currentView === 'inbox' ? ' active-inbox' : '');
+  bAl.className = 'mode-btn' + (currentView === 'all' ? ' active-all' : '');
   bDm.className = 'mode-btn' + (currentView === 'demo' ? ' active-demo' : '');
   bLv.className = 'mode-btn' + (currentView === 'live' ? ' active-live' : '');
 
@@ -431,7 +646,7 @@ function render() {
   const banner = document.getElementById('statusBanner');
   if (botPend > 0) {
     banner.className = 'status-banner st-locked';
-    banner.textContent = `⏳ Bot Scan Locked — ${botPend} pending match(es) waiting to finish before next scan.`;
+    banner.textContent = `⏳ Bot Scan Locked — ${botPend} pending match(es) waiting to settle before next scan.`;
   } else {
     banner.className = 'status-banner st-ready';
     banner.textContent = `✅ Ready for Next Manual Scan — 0 pending matches in DB.`;
@@ -439,11 +654,12 @@ function render() {
 
   const mc = document.getElementById('mainContent');
   if (currentView === 'inbox') mc.innerHTML = renderInbox(demoSt, liveSt);
+  else if (currentView === 'all') mc.innerHTML = renderAllHistoryView();
   else if (currentView === 'demo') mc.innerHTML = renderModeTracker('demo', demoSt);
   else mc.innerHTML = renderModeTracker('live', liveSt);
 }
 
-function editStartBankroll() {
+async function editStartBankroll() {
   const cfg = getCfg();
   const d = prompt('Demo Starting Bankroll (₹):', String(cfg.demoStart));
   if (d === null) return;
@@ -454,55 +670,42 @@ function editStartBankroll() {
     liveStart: Math.max(500, Number(l) || 10000),
   }));
   render();
+  await pushAssignmentsToGitHub();
 }
 
 function exportBackup() {
-  const payload = btoa(JSON.stringify({ a: getAssignments(), c: getCfg() }));
+  const payload = encodeBase64Utf8(JSON.stringify({ a: getAssignments(), c: getCfg() }));
   navigator.clipboard?.writeText(payload);
-  prompt('Copy this Sync Code to move your Demo/Live tracker to another device:', payload);
+  prompt('Copy this Backup Code:', payload);
 }
 
-function importBackup() {
-  const code = prompt('Paste Sync Code from your other device:');
+async function importBackup() {
+  const code = prompt('Paste Backup Code:');
   if (!code) return;
   try {
-    const parsed = JSON.parse(atob(code.trim()));
-    if (parsed.a) saveAssignments(parsed.a);
+    const parsed = JSON.parse(decodeBase64Utf8(code.trim()));
+    if (parsed.a) saveAssignmentsLocal(parsed.a);
     if (parsed.c) localStorage.setItem(CFG_KEY, JSON.stringify(parsed.c));
     render();
-    alert('Restored successfully!');
-  } catch { alert('Invalid sync code.'); }
-}
-
-function decodeBase64Utf8(b64) {
-  const bin = atob(b64.replace(/\s/g, ''));
-  return new TextDecoder('utf-8').decode(Uint8Array.from(bin, c => c.charCodeAt(0)));
-}
-
-async function fetchDashboardInstant() {
-  try {
-    const apiUrl = `https://api.github.com/repos/${GH_USER}/${GH_REPO}/contents/dashboard_data.json?ref=main&t=${Date.now()}`;
-    const r = await fetch(apiUrl, { cache: 'no-store' });
-    if (r.ok) {
-      const meta = await r.json();
-      if (meta && meta.content) return JSON.parse(decodeBase64Utf8(meta.content));
-    }
-  } catch (e) {}
-  try {
-    const r2 = await fetch(`dashboard_data.json?t=${Date.now()}`, { cache: 'no-store' });
-    if (r2.ok) return await r2.json();
-  } catch (e) {}
-  return null;
+    await pushAssignmentsToGitHub();
+    showToast('✅ Restored successfully');
+  } catch { alert('Invalid backup code.'); }
 }
 
 async function refreshAll() {
-  document.getElementById('updatedAt').textContent = 'Syncing latest scan...';
-  rawData = await fetchDashboardInstant();
-  if (rawData) {
-    document.getElementById('updatedAt').textContent = 'Last Bot Sync: ' + (rawData.updated_at || '-');
-  } else {
-    document.getElementById('updatedAt').textContent = 'Could not load dashboard_data.json';
+  document.getElementById('updatedAt').textContent = 'Syncing from GitHub...';
+  const [dash, cloudAssigns] = await Promise.all([
+    fetchRepoJson('dashboard_data.json'),
+    fetchRepoJson('assignments.json'),
+  ]);
+  rawData = dash;
+  if (cloudAssigns && cloudAssigns.assignments) {
+    saveAssignmentsLocal(cloudAssigns.assignments);
+    if (cloudAssigns.cfg) localStorage.setItem(CFG_KEY, JSON.stringify(cloudAssigns.cfg));
   }
+  document.getElementById('updatedAt').textContent = rawData
+    ? 'Last Bot Sync: ' + (rawData.updated_at || '-')
+    : 'Could not load dashboard_data.json';
   render();
 }
 
