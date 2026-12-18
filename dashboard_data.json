@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-18 06:49 PM IST",
-  "bankroll": 10270.0,
-  "locked_stake": 1027.0,
-  "free_cash": 9243.0,
+  "updated_at": "2026-12-18 09:50 PM IST",
+  "bankroll": 9801.96,
+  "locked_stake": 588.0,
+  "free_cash": 9213.96,
   "scan_locked": true,
   "scoreboard": {
     "all": {
-      "total": 4,
-      "pending": 2,
-      "won": 2,
-      "lost": 0,
-      "settled": 2,
-      "wr": 100.0,
-      "avg_o": 1.28,
-      "staked": 1000.0,
-      "net": 270.0,
-      "roi": 27.0
+      "total": 5,
+      "pending": 1,
+      "won": 3,
+      "lost": 1,
+      "settled": 4,
+      "wr": 75.0,
+      "avg_o": 1.2825000000000002,
+      "staked": 2027.0,
+      "net": -198.03999999999996,
+      "roi": -9.770103601381349
     },
     "doubles": {
       "total": 0,
@@ -30,31 +30,72 @@
       "roi": 0.0
     },
     "ultra": {
-      "total": 2,
+      "total": 3,
       "pending": 1,
       "won": 1,
-      "lost": 0,
-      "settled": 1,
-      "wr": 100.0,
-      "avg_o": 1.23,
-      "staked": 600.0,
-      "net": 138.0,
-      "roi": 23.0
+      "lost": 1,
+      "settled": 2,
+      "wr": 50.0,
+      "avg_o": 1.22,
+      "staked": 1216.0,
+      "net": -478.0,
+      "roi": -39.30921052631579
     },
     "sweet": {
       "total": 2,
-      "pending": 1,
-      "won": 1,
+      "pending": 0,
+      "won": 2,
       "lost": 0,
-      "settled": 1,
+      "settled": 2,
       "wr": 100.0,
-      "avg_o": 1.33,
-      "staked": 400.0,
-      "net": 132.0,
-      "roi": 33.0
+      "avg_o": 1.3450000000000002,
+      "staked": 811.0,
+      "net": 279.96000000000004,
+      "roi": 34.52034525277436
     }
   },
   "pending": [
+    {
+      "id": 5,
+      "created_at": "2026-12-18 21:51:57",
+      "match_date": "2026-12-18",
+      "scan_slot": "09:50 PM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Home +2.5 Sets @ 1.21x",
+      "legs": [
+        {
+          "Pick Key": "C1819|155|Set Handicap | Home +2.5 Sets",
+          "Match ID": 155,
+          "Game ID": "780334580",
+          "Start TS": 1797616800,
+          "Match Date": "2026-12-18",
+          "IST Time": "23:30 IST",
+          "League": "Pro League",
+          "Match": "Sergey Chernikov vs Mikhail Chernyavskiy",
+          "Market": "Set Handicap",
+          "Outcome": "Home +2.5 Sets",
+          "Bookie Odds": 1.21,
+          "Fair Odds": 1.148,
+          "V14 %": 87.07,
+          "V13 %": 87.07,
+          "V12 %": 86.06,
+          "V11.5 %": 87.07,
+          "V10 %": 86.06,
+          "EV %": 5.35
+        }
+      ],
+      "combined_odds": 1.21,
+      "stake": 588.0,
+      "v14_prob": 87.07,
+      "v13_prob": 87.07,
+      "v12_prob": 87.07,
+      "v11_prob": 87.07,
+      "v10_prob": 87.07,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    }
+  ],
+  "history": [
     {
       "id": 4,
       "created_at": "2026-12-18 18:52:08",
@@ -80,7 +121,11 @@
           "V12 %": 78.4,
           "V11.5 %": 77.62,
           "V10 %": 78.4,
-          "EV %": 4.88
+          "EV %": 4.88,
+          "Actual Score": "0:3",
+          "Leg Result": "Won",
+          "Result Time": "20:05 IST",
+          "Result ID": "780636122"
         }
       ],
       "combined_odds": 1.36,
@@ -90,9 +135,9 @@
       "v12_prob": 77.62,
       "v11_prob": 77.62,
       "v10_prob": 77.62,
-      "result": "Pending",
-      "payout": 0.0,
-      "net_profit": 0.0
+      "result": "Won",
+      "payout": 558.96,
+      "net_profit": 147.96
     },
     {
       "id": 3,
@@ -119,7 +164,11 @@
           "V12 %": 87.67,
           "V11.5 %": 87.28,
           "V10 %": 87.67,
-          "EV %": 5.61
+          "EV %": 5.61,
+          "Actual Score": "3:0",
+          "Leg Result": "Lost",
+          "Result Time": "19:45 IST",
+          "Result ID": "780629588"
         }
       ],
       "combined_odds": 1.21,
@@ -129,12 +178,10 @@
       "v12_prob": 87.28,
       "v11_prob": 87.28,
       "v10_prob": 87.28,
-      "result": "Pending",
+      "result": "Lost",
       "payout": 0.0,
-      "net_profit": 0.0
-    }
-  ],
-  "history": [
+      "net_profit": -616.0
+    },
     {
       "id": 2,
       "created_at": "2026-12-18 13:37:16",
