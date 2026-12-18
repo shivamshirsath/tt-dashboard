@@ -11,26 +11,38 @@
     --green: #10b981; --green-bg: rgba(16, 185, 129, 0.14);
     --red: #f43f5e; --red-bg: rgba(244, 63, 94, 0.14);
     --amber: #f59e0b; --amber-bg: rgba(245, 158, 11, 0.14);
-    --purple: #a855f7; --purple-bg: rgba(168, 85, 247, 0.16);
+    --purple-bg: rgba(168, 85, 247, 0.16);
     --blue: #3b82f6;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
   body { background: var(--bg); color: var(--text); padding-bottom: 40px; }
   .wrap { max-width: 720px; margin: 0 auto; padding: 14px; }
-  .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+  .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
   .brand h1 { font-size: 18px; font-weight: 700; }
   .brand .sub { font-size: 11px; color: var(--muted); margin-top: 2px; }
   .btn-refresh { background: var(--card); border: 1px solid var(--card-border); color: var(--text); padding: 8px 12px; border-radius: 10px; font-size: 12px; font-weight: 600; cursor: pointer; }
-  .kpi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 16px; }
+
+  .mode-bar { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; background: var(--card); padding: 5px; border-radius: 12px; border: 1px solid var(--card-border); margin-bottom: 10px; }
+  .mode-btn { background: transparent; border: none; color: var(--muted); padding: 9px; border-radius: 9px; font-size: 13px; font-weight: 700; cursor: pointer; }
+  .mode-btn.active-demo { background: var(--amber); color: #0b0f19; }
+  .mode-btn.active-live { background: var(--green); color: #0b0f19; }
+
+  .status-banner { border-radius: 11px; padding: 10px 12px; font-size: 12px; font-weight: 600; margin-bottom: 12px; border: 1px solid var(--card-border); }
+  .st-ready { background: var(--green-bg); color: var(--green); border-color: rgba(16,185,129,0.3); }
+  .st-locked { background: var(--amber-bg); color: var(--amber); border-color: rgba(245,158,11,0.3); }
+
+  .kpi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
   .kpi { background: var(--card); border: 1px solid var(--card-border); border-radius: 14px; padding: 12px 14px; }
   .kpi .lbl { font-size: 11px; color: var(--muted); text-transform: uppercase; }
   .kpi .val { font-size: 20px; font-weight: 700; margin-top: 4px; }
   .kpi .sub { font-size: 11px; color: var(--muted); margin-top: 2px; }
   .pos { color: var(--green); } .neg { color: var(--red); }
+
   .tabs { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; background: var(--card); padding: 5px; border-radius: 12px; border: 1px solid var(--card-border); margin-bottom: 14px; position: sticky; top: 8px; z-index: 10; }
   .tab { background: transparent; border: none; color: var(--muted); padding: 10px 6px; border-radius: 9px; font-size: 13px; font-weight: 600; cursor: pointer; }
   .tab.active { background: var(--blue); color: #fff; }
   .panel { display: none; } .panel.active { display: block; }
+
   .bet-card { background: var(--card); border: 1px solid var(--card-border); border-radius: 14px; padding: 14px; margin-bottom: 10px; }
   .bet-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; gap: 8px; }
   .badge { font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 6px; }
@@ -61,36 +73,43 @@
   <div class="top-bar">
     <div class="brand">
       <h1>🏓 V18 + V19 TT Sniper</h1>
-      <div class="sub" id="updatedAt">Loading latest scan...</div>
+      <div class="sub" id="updatedAt">Loading...</div>
     </div>
     <button class="btn-refresh" onclick="loadData()">↻ Refresh</button>
   </div>
 
+  <div class="mode-bar">
+    <button id="btnDemo" class="mode-btn" onclick="setMode('demo')">🧪 DEMO (₹10k Test)</button>
+    <button id="btnLive" class="mode-btn" onclick="setMode('live')">💰 LIVE (Real Money)</button>
+  </div>
+
+  <div id="statusBanner" class="status-banner st-ready">✅ Ready — No pending bets</div>
+
   <div class="kpi-grid">
     <div class="kpi">
-      <div class="lbl">Live Bankroll</div>
-      <div class="val" id="kpiBankroll">₹—</div>
-      <div class="sub" id="kpiStakes">P1: — | P2: — | P3: —</div>
+      <div class="lbl" id="lblBankroll">Total Bankroll</div>
+      <div class="val" id="kpiBankroll">₹10,000</div>
+      <div class="sub" id="kpiCashSplit">Free: ₹10,000 | Locked: ₹0</div>
     </div>
     <div class="kpi">
       <div class="lbl">Net Profit</div>
-      <div class="val" id="kpiNet">₹—</div>
-      <div class="sub" id="kpiRoi">ROI: —%</div>
+      <div class="val" id="kpiNet">+₹0</div>
+      <div class="sub" id="kpiRoi">ROI: +0.00%</div>
     </div>
     <div class="kpi">
       <div class="lbl">Win Rate</div>
-      <div class="val" id="kpiWr">—%</div>
+      <div class="val" id="kpiWr">0.0%</div>
       <div class="sub" id="kpiRec">0W - 0L</div>
     </div>
     <div class="kpi">
-      <div class="lbl">Active Bets</div>
-      <div class="val" id="kpiPend">0</div>
-      <div class="sub" id="kpiPendStake">In Play: ₹0</div>
+      <div class="lbl">Next Stakes (2/6/4%)</div>
+      <div class="val" id="kpiPend">0 Open</div>
+      <div class="sub" id="kpiStakes">P1: ₹200 · P2: ₹600 · P3: ₹400</div>
     </div>
   </div>
 
   <div class="tabs">
-    <button class="tab active" onclick="switchTab('pending', this)">🎯 Next Bets</button>
+    <button class="tab active" onclick="switchTab('pending', this)">🎯 Active Bets</button>
     <button class="tab" onclick="switchTab('daily', this)">📅 Day-by-Day</button>
     <button class="tab" onclick="switchTab('history', this)">📜 History</button>
   </div>
@@ -101,8 +120,18 @@
 </div>
 
 <script>
+let currentMode = localStorage.getItem('tt_view_mode') || 'demo';
 const fmtINR = n => (n >= 0 ? '₹' : '-₹') + Math.abs(Math.round(n)).toLocaleString('en-IN');
 const fmtSigned = n => (n >= 0 ? '+₹' : '-₹') + Math.abs(Math.round(n)).toLocaleString('en-IN');
+
+function setMode(m) {
+  currentMode = m;
+  localStorage.setItem('tt_view_mode', m);
+  document.getElementById('btnDemo').className = 'mode-btn' + (m === 'demo' ? ' active-demo' : '');
+  document.getElementById('btnLive').className = 'mode-btn' + (m === 'live' ? ' active-live' : '');
+  document.getElementById('lblBankroll').textContent = m === 'live' ? 'Live Bankroll (Real)' : 'Demo Bankroll (Test)';
+  loadData();
+}
 
 function switchTab(id, btn) {
   document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
@@ -114,7 +143,7 @@ function switchTab(id, btn) {
 function renderPending(list) {
   const el = document.getElementById('tab-pending');
   if (!list || !list.length) {
-    el.innerHTML = '<div class="empty">No active bets right now.<br/>Next scan updates automatically.</div>';
+    el.innerHTML = `<div class="empty">No active ${currentMode.toUpperCase()} bets.<br/>All settled — safe to run your next manual scan.</div>`;
     return;
   }
   el.innerHTML = list.map(sl => {
@@ -134,10 +163,7 @@ function renderPending(list) {
       </div>`).join('');
     return `
       <div class="bet-card">
-        <div class="bet-top">
-          <span class="badge ${badgeCls}">${badgeTxt}</span>
-          <span class="time">Slip #${sl.id}</span>
-        </div>
+        <div class="bet-top"><span class="badge ${badgeCls}">${badgeTxt}</span><span class="time">Slip #${sl.id}</span></div>
         ${legsHtml}
         <div class="pick-box">
           <div><div style="font-size:14px;font-weight:700;">Total Odds: ${odds.toFixed(2)}x</div><div class="ret-amt">${sl.match_date || ''}</div></div>
@@ -175,46 +201,72 @@ function renderHistory(hist) {
       </div>`).join('');
     return `
       <div class="bet-card">
-        <div class="bet-top">
-          <span class="badge ${won ? 'b-won' : 'b-lost'}">${won ? '✅ WON' : '❌ LOST'} · #${sl.id}</span>
-          <span class="time">${sl.match_date || ''} · ${Number(sl.combined_odds||1).toFixed(2)}x</span>
-        </div>
+        <div class="bet-top"><span class="badge ${won ? 'b-won' : 'b-lost'}">${won ? '✅ WON' : '❌ LOST'} · #${sl.id}</span><span class="time">${sl.match_date || ''} · ${Number(sl.combined_odds||1).toFixed(2)}x</span></div>
         ${legsHtml}
-        <div class="pick-box">
-          <div class="ret-amt">Stake: ${fmtINR(Number(sl.stake || 0))}</div>
-          <div class="stake-amt ${won ? 'pos' : 'neg'}">${fmtSigned(net)}</div>
-        </div>
+        <div class="pick-box"><div class="ret-amt">Stake: ${fmtINR(Number(sl.stake || 0))}</div><div class="stake-amt ${won ? 'pos' : 'neg'}">${fmtSigned(net)}</div></div>
       </div>`;
   }).join('');
 }
 
+function renderEmptyMode() {
+  document.getElementById('updatedAt').textContent = currentMode === 'live' ? 'Live mode ready at ₹10,000' : 'Waiting for first Demo scan...';
+  const banner = document.getElementById('statusBanner');
+  banner.className = 'status-banner st-ready';
+  banner.textContent = `✅ ${currentMode.toUpperCase()} Ready — 0 pending bets`;
+  document.getElementById('kpiBankroll').textContent = '₹10,000';
+  document.getElementById('kpiCashSplit').textContent = 'Free: ₹10,000 | Locked: ₹0';
+  document.getElementById('kpiNet').textContent = '+₹0';
+  document.getElementById('kpiNet').className = 'val pos';
+  document.getElementById('kpiRoi').textContent = 'ROI: +0.00%';
+  document.getElementById('kpiWr').textContent = '0.0%';
+  document.getElementById('kpiRec').textContent = '0W - 0L (0 settled)';
+  document.getElementById('kpiPend').textContent = '0 Open';
+  document.getElementById('kpiStakes').textContent = 'P1: ₹200 · P2: ₹600 · P3: ₹400';
+  renderPending([]); renderDaily([]); renderHistory([]);
+}
+
 async function loadData() {
+  const file = currentMode === 'live' ? 'live_data.json' : 'demo_data.json';
   try {
-    const res = await fetch('dashboard_data.json?t=' + Date.now());
+    const res = await fetch(file + '?t=' + Date.now());
+    if (!res.ok) { renderEmptyMode(); return; }
     const d = await res.json();
-    document.getElementById('updatedAt').textContent = 'Updated: ' + (d.updated_at || '-');
+    document.getElementById('updatedAt').textContent = `${currentMode.toUpperCase()} Updated: ` + (d.updated_at || '-');
+
     const b = Number(d.bankroll || 10000);
+    const locked = Number(d.locked_stake || 0);
+    const freeCash = Number(d.free_cash ?? Math.max(0, b - locked));
+    const st = d.stakes || { p1: b * 0.02, p2: b * 0.06, p3: b * 0.04 };
     const all = (d.scoreboard && d.scoreboard.all) || {};
     const pend = d.pending || [];
-    const pendStake = pend.reduce((s, x) => s + Number(x.stake || 0), 0);
+
+    const banner = document.getElementById('statusBanner');
+    if (pend.length > 0) {
+      banner.className = 'status-banner st-locked';
+      banner.textContent = `⏳ Scan Locked — ${pend.length} active bet(s) (${fmtINR(locked)} locked). Wait until settled.`;
+    } else {
+      banner.className = 'status-banner st-ready';
+      banner.textContent = `✅ Ready for Next Scan — All bets settled (Free Cash: ${fmtINR(freeCash)})`;
+    }
 
     document.getElementById('kpiBankroll').textContent = fmtINR(b);
-    document.getElementById('kpiStakes').textContent = `P1: ${fmtINR(b*0.02)} | P2: ${fmtINR(b*0.06)} | P3: ${fmtINR(b*0.04)}`;
+    document.getElementById('kpiCashSplit').textContent = `Free: ${fmtINR(freeCash)} | Locked: ${fmtINR(locked)}`;
     const netEl = document.getElementById('kpiNet');
     netEl.textContent = fmtSigned(Number(all.net || 0));
     netEl.className = 'val ' + (Number(all.net || 0) >= 0 ? 'pos' : 'neg');
     document.getElementById('kpiRoi').textContent = `ROI: ${Number(all.roi || 0) >= 0 ? '+' : ''}${Number(all.roi || 0).toFixed(2)}%`;
     document.getElementById('kpiWr').textContent = `${Number(all.wr || 0).toFixed(1)}%`;
     document.getElementById('kpiRec').textContent = `${all.won || 0}W - ${all.lost || 0}L (${all.settled || 0} settled)`;
-    document.getElementById('kpiPend').textContent = pend.length;
-    document.getElementById('kpiPendStake').textContent = `In Play: ${fmtINR(pendStake)}`;
+    document.getElementById('kpiPend').textContent = `${pend.length} Open`;
+    document.getElementById('kpiStakes').textContent = `P1: ${fmtINR(st.p1)} · P2: ${fmtINR(st.p2)} · P3: ${fmtINR(st.p3)}`;
 
     renderPending(pend); renderDaily(d.daily || []); renderHistory(d.history || []);
   } catch (e) {
-    document.getElementById('updatedAt').textContent = 'Waiting for first cloud scan...';
+    renderEmptyMode();
   }
 }
-loadData();
+
+setMode(currentMode);
 </script>
 </body>
 </html>
