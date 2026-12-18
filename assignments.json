@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1797611028075,
+  "updated_ts": 1797626477193,
   "cfg": {
     "demoStart": 10000,
     "liveStart": 10000
@@ -24,6 +24,10 @@
     "5": {
       "mode": "demo",
       "stake": 616
+    },
+    "8": {
+      "mode": "demo",
+      "stake": 367
     }
   }
 }
