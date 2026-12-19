@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-19 08:49 PM IST",
-  "bankroll": 8654.79,
-  "locked_stake": 1200.0,
+  "updated_at": "2026-12-19 09:08 PM IST",
+  "bankroll": 8311.79,
+  "locked_stake": 857.0,
   "free_cash": 7454.79,
   "scan_locked": true,
   "scoreboard": {
     "all": {
       "total": 18,
-      "pending": 3,
+      "pending": 2,
       "won": 10,
-      "lost": 5,
-      "settled": 15,
-      "wr": 66.66666666666666,
-      "avg_o": 1.2720000000000005,
-      "staked": 6651.0,
-      "net": -1345.21,
-      "roi": -20.225680348819726
+      "lost": 6,
+      "settled": 16,
+      "wr": 62.5,
+      "avg_o": 1.2775,
+      "staked": 6994.0,
+      "net": -1688.21,
+      "roi": -24.13797540749214
     },
     "doubles": {
       "total": 1,
@@ -43,15 +43,15 @@
     },
     "sweet": {
       "total": 9,
-      "pending": 2,
+      "pending": 1,
       "won": 5,
-      "lost": 2,
-      "settled": 7,
-      "wr": 71.42857142857143,
-      "avg_o": 1.302857142857143,
-      "staked": 2561.0,
-      "net": -158.44000000000005,
-      "roi": -6.186645841468179
+      "lost": 3,
+      "settled": 8,
+      "wr": 62.5,
+      "avg_o": 1.31,
+      "staked": 2904.0,
+      "net": -501.44000000000005,
+      "roi": -17.267217630853995
     }
   },
   "pending": [
@@ -90,45 +90,6 @@
       "v12_prob": 80.78,
       "v11_prob": 80.78,
       "v10_prob": 80.78,
-      "result": "Pending",
-      "payout": 0.0,
-      "net_profit": 0.0
-    },
-    {
-      "id": 16,
-      "created_at": "2026-12-19 19:51:05",
-      "match_date": "2026-12-19",
-      "scan_slot": "07:48 PM IST",
-      "slip_title": "\ud83d\udd25 P3 Common Sweet-Spot 70%+ Single | Home +1.5 Sets @ 1.36x",
-      "legs": [
-        {
-          "Pick Key": "C1819|423|Set Handicap | Home +1.5 Sets",
-          "Match ID": 423,
-          "Game ID": "780737181",
-          "Start TS": 1797692400,
-          "Match Date": "2026-12-19",
-          "IST Time": "20:30 IST",
-          "League": "Pro League",
-          "Match": "Yuri Khapersky vs Dmitry Narzukov",
-          "Market": "Set Handicap",
-          "Outcome": "Home +1.5 Sets",
-          "Bookie Odds": 1.36,
-          "Fair Odds": 1.273,
-          "V14 %": 78.08,
-          "V13 %": 78.58,
-          "V12 %": 79.44,
-          "V11.5 %": 78.58,
-          "V10 %": 79.44,
-          "EV %": 6.19
-        }
-      ],
-      "combined_odds": 1.36,
-      "stake": 343.0,
-      "v14_prob": 78.08,
-      "v13_prob": 78.58,
-      "v12_prob": 78.58,
-      "v11_prob": 78.58,
-      "v10_prob": 78.58,
       "result": "Pending",
       "payout": 0.0,
       "net_profit": 0.0
@@ -216,6 +177,49 @@
       "result": "Won",
       "payout": 425.32,
       "net_profit": 82.32
+    },
+    {
+      "id": 16,
+      "created_at": "2026-12-19 19:51:05",
+      "match_date": "2026-12-19",
+      "scan_slot": "07:48 PM IST",
+      "slip_title": "\ud83d\udd25 P3 Common Sweet-Spot 70%+ Single | Home +1.5 Sets @ 1.36x",
+      "legs": [
+        {
+          "Pick Key": "C1819|423|Set Handicap | Home +1.5 Sets",
+          "Match ID": 423,
+          "Game ID": "780737181",
+          "Start TS": 1797692400,
+          "Match Date": "2026-12-19",
+          "IST Time": "20:30 IST",
+          "League": "Pro League",
+          "Match": "Yuri Khapersky vs Dmitry Narzukov",
+          "Market": "Set Handicap",
+          "Outcome": "Home +1.5 Sets",
+          "Bookie Odds": 1.36,
+          "Fair Odds": 1.273,
+          "V14 %": 78.08,
+          "V13 %": 78.58,
+          "V12 %": 79.44,
+          "V11.5 %": 78.58,
+          "V10 %": 79.44,
+          "EV %": 6.19,
+          "Actual Score": "0:3",
+          "Leg Result": "Lost",
+          "Result Time": "20:30 IST",
+          "Result ID": "780941999"
+        }
+      ],
+      "combined_odds": 1.36,
+      "stake": 343.0,
+      "v14_prob": 78.08,
+      "v13_prob": 78.58,
+      "v12_prob": 78.58,
+      "v11_prob": 78.58,
+      "v10_prob": 78.58,
+      "result": "Lost",
+      "payout": 0.0,
+      "net_profit": -343.0
     },
     {
       "id": 14,
