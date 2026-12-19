@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-19 03:35 PM IST",
-  "bankroll": 8385.65,
-  "locked_stake": 340.0,
-  "free_cash": 8045.65,
+  "updated_at": "2026-12-19 03:59 PM IST",
+  "bankroll": 8480.85,
+  "locked_stake": 509.0,
+  "free_cash": 7971.85,
   "scan_locked": true,
   "scoreboard": {
     "all": {
-      "total": 13,
+      "total": 14,
       "pending": 1,
-      "won": 7,
+      "won": 8,
       "lost": 5,
-      "settled": 12,
-      "wr": 58.333333333333336,
-      "avg_o": 1.281666666666667,
-      "staked": 5459.0,
-      "net": -1614.35,
-      "roi": -29.572265982780728
+      "settled": 13,
+      "wr": 61.53846153846154,
+      "avg_o": 1.2815384615384617,
+      "staked": 5799.0,
+      "net": -1519.1499999999999,
+      "roi": -26.196758061734783
     },
     "doubles": {
       "total": 1,
@@ -30,8 +30,8 @@
       "roi": 42.00000000000001
     },
     "ultra": {
-      "total": 6,
-      "pending": 0,
+      "total": 7,
+      "pending": 1,
       "won": 3,
       "lost": 3,
       "settled": 6,
@@ -43,18 +43,59 @@
     },
     "sweet": {
       "total": 6,
-      "pending": 1,
-      "won": 3,
+      "pending": 0,
+      "won": 4,
       "lost": 2,
-      "settled": 5,
-      "wr": 60.0,
-      "avg_o": 1.3199999999999998,
-      "staked": 1878.0,
-      "net": -335.96,
-      "roi": -17.889243876464324
+      "settled": 6,
+      "wr": 66.66666666666666,
+      "avg_o": 1.3133333333333335,
+      "staked": 2218.0,
+      "net": -240.76,
+      "roi": -10.85482416591524
     }
   },
   "pending": [
+    {
+      "id": 14,
+      "created_at": "2026-12-19 16:02:35",
+      "match_date": "2026-12-19",
+      "scan_slot": "03:59 PM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Away +2.5 Sets @ 1.18x",
+      "legs": [
+        {
+          "Pick Key": "C1819|387|Set Handicap | Away +2.5 Sets",
+          "Match ID": 387,
+          "Game ID": "780630346",
+          "Start TS": 1797685200,
+          "Match Date": "2026-12-19",
+          "IST Time": "18:30 IST",
+          "League": "Pro League",
+          "Match": "Artem Suntsov vs Oleg Kutuzov",
+          "Market": "Set Handicap",
+          "Outcome": "Away +2.5 Sets",
+          "Bookie Odds": 1.18,
+          "Fair Odds": 1.148,
+          "V14 %": 87.08,
+          "V13 %": 87.08,
+          "V12 %": 87.98,
+          "V11.5 %": 87.08,
+          "V10 %": 87.98,
+          "EV %": 2.75
+        }
+      ],
+      "combined_odds": 1.18,
+      "stake": 509.0,
+      "v14_prob": 87.08,
+      "v13_prob": 87.08,
+      "v12_prob": 87.08,
+      "v11_prob": 87.08,
+      "v10_prob": 87.08,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    }
+  ],
+  "history": [
     {
       "id": 13,
       "created_at": "2026-12-19 12:14:31",
@@ -80,7 +121,11 @@
           "V12 %": 81.91,
           "V11.5 %": 81.55,
           "V10 %": 81.91,
-          "EV %": 3.74
+          "EV %": 3.74,
+          "Actual Score": "3:2",
+          "Leg Result": "Won",
+          "Result Time": "15:00 IST",
+          "Result ID": "780650126"
         }
       ],
       "combined_odds": 1.28,
@@ -90,12 +135,10 @@
       "v12_prob": 81.55,
       "v11_prob": 81.55,
       "v10_prob": 81.55,
-      "result": "Pending",
-      "payout": 0.0,
-      "net_profit": 0.0
-    }
-  ],
-  "history": [
+      "result": "Won",
+      "payout": 435.2,
+      "net_profit": 95.2
+    },
     {
       "id": 12,
       "created_at": "2026-12-19 12:14:30",
