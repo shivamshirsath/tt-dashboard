@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-19 07:48 PM IST",
-  "bankroll": 8572.47,
-  "locked_stake": 1543.0,
-  "free_cash": 7029.47,
+  "updated_at": "2026-12-19 08:49 PM IST",
+  "bankroll": 8654.79,
+  "locked_stake": 1200.0,
+  "free_cash": 7454.79,
   "scan_locked": true,
   "scoreboard": {
     "all": {
       "total": 18,
-      "pending": 4,
-      "won": 9,
+      "pending": 3,
+      "won": 10,
       "lost": 5,
-      "settled": 14,
-      "wr": 64.28571428571429,
-      "avg_o": 1.2742857142857145,
-      "staked": 6308.0,
-      "net": -1427.53,
-      "roi": -22.63046924540266
+      "settled": 15,
+      "wr": 66.66666666666666,
+      "avg_o": 1.2720000000000005,
+      "staked": 6651.0,
+      "net": -1345.21,
+      "roi": -20.225680348819726
     },
     "doubles": {
       "total": 1,
@@ -43,15 +43,15 @@
     },
     "sweet": {
       "total": 9,
-      "pending": 3,
-      "won": 4,
+      "pending": 2,
+      "won": 5,
       "lost": 2,
-      "settled": 6,
-      "wr": 66.66666666666666,
-      "avg_o": 1.3133333333333335,
-      "staked": 2218.0,
-      "net": -240.76,
-      "roi": -10.85482416591524
+      "settled": 7,
+      "wr": 71.42857142857143,
+      "avg_o": 1.302857142857143,
+      "staked": 2561.0,
+      "net": -158.44000000000005,
+      "roi": -6.186645841468179
     }
   },
   "pending": [
@@ -90,45 +90,6 @@
       "v12_prob": 80.78,
       "v11_prob": 80.78,
       "v10_prob": 80.78,
-      "result": "Pending",
-      "payout": 0.0,
-      "net_profit": 0.0
-    },
-    {
-      "id": 17,
-      "created_at": "2026-12-19 19:51:07",
-      "match_date": "2026-12-19",
-      "scan_slot": "07:48 PM IST",
-      "slip_title": "\ud83d\udd25 P3 Common Sweet-Spot 70%+ Single | Away +2.5 Sets @ 1.24x",
-      "legs": [
-        {
-          "Pick Key": "C1819|415|Set Handicap | Away +2.5 Sets",
-          "Match ID": 415,
-          "Game ID": "780759213",
-          "Start TS": 1797691380,
-          "Match Date": "2026-12-19",
-          "IST Time": "20:13 IST",
-          "League": "Setka Cup. Moldova",
-          "Match": "Alexei Rotari vs Dmitriy Gribkov",
-          "Market": "Set Handicap",
-          "Outcome": "Away +2.5 Sets",
-          "Bookie Odds": 1.24,
-          "Fair Odds": 1.184,
-          "V14 %": 83.96,
-          "V13 %": 84.46,
-          "V12 %": 85.14,
-          "V11.5 %": 84.46,
-          "V10 %": 85.14,
-          "EV %": 4.11
-        }
-      ],
-      "combined_odds": 1.24,
-      "stake": 343.0,
-      "v14_prob": 83.96,
-      "v13_prob": 84.46,
-      "v12_prob": 84.46,
-      "v11_prob": 84.46,
-      "v10_prob": 84.46,
       "result": "Pending",
       "payout": 0.0,
       "net_profit": 0.0
@@ -213,6 +174,49 @@
     }
   ],
   "history": [
+    {
+      "id": 17,
+      "created_at": "2026-12-19 19:51:07",
+      "match_date": "2026-12-19",
+      "scan_slot": "07:48 PM IST",
+      "slip_title": "\ud83d\udd25 P3 Common Sweet-Spot 70%+ Single | Away +2.5 Sets @ 1.24x",
+      "legs": [
+        {
+          "Pick Key": "C1819|415|Set Handicap | Away +2.5 Sets",
+          "Match ID": 415,
+          "Game ID": "780759213",
+          "Start TS": 1797691380,
+          "Match Date": "2026-12-19",
+          "IST Time": "20:13 IST",
+          "League": "Setka Cup. Moldova",
+          "Match": "Alexei Rotari vs Dmitriy Gribkov",
+          "Market": "Set Handicap",
+          "Outcome": "Away +2.5 Sets",
+          "Bookie Odds": 1.24,
+          "Fair Odds": 1.184,
+          "V14 %": 83.96,
+          "V13 %": 84.46,
+          "V12 %": 85.14,
+          "V11.5 %": 84.46,
+          "V10 %": 85.14,
+          "EV %": 4.11,
+          "Actual Score": "3:2",
+          "Leg Result": "Won",
+          "Result Time": "20:15 IST",
+          "Result ID": "780940414"
+        }
+      ],
+      "combined_odds": 1.24,
+      "stake": 343.0,
+      "v14_prob": 83.96,
+      "v13_prob": 84.46,
+      "v12_prob": 84.46,
+      "v11_prob": 84.46,
+      "v10_prob": 84.46,
+      "result": "Won",
+      "payout": 425.32,
+      "net_profit": 82.32
+    },
     {
       "id": 14,
       "created_at": "2026-12-19 16:02:35",
