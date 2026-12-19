@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-19 03:59 PM IST",
-  "bankroll": 8480.85,
-  "locked_stake": 509.0,
-  "free_cash": 7971.85,
+  "updated_at": "2026-12-19 07:48 PM IST",
+  "bankroll": 8572.47,
+  "locked_stake": 1543.0,
+  "free_cash": 7029.47,
   "scan_locked": true,
   "scoreboard": {
     "all": {
-      "total": 14,
-      "pending": 1,
-      "won": 8,
+      "total": 18,
+      "pending": 4,
+      "won": 9,
       "lost": 5,
-      "settled": 13,
-      "wr": 61.53846153846154,
-      "avg_o": 1.2815384615384617,
-      "staked": 5799.0,
-      "net": -1519.1499999999999,
-      "roi": -26.196758061734783
+      "settled": 14,
+      "wr": 64.28571428571429,
+      "avg_o": 1.2742857142857145,
+      "staked": 6308.0,
+      "net": -1427.53,
+      "roi": -22.63046924540266
     },
     "doubles": {
       "total": 1,
@@ -30,20 +30,20 @@
       "roi": 42.00000000000001
     },
     "ultra": {
-      "total": 7,
+      "total": 8,
       "pending": 1,
-      "won": 3,
+      "won": 4,
       "lost": 3,
-      "settled": 6,
-      "wr": 50.0,
-      "avg_o": 1.2266666666666668,
-      "staked": 3411.0,
-      "net": -1349.79,
-      "roi": -39.5716798592788
+      "settled": 7,
+      "wr": 57.14285714285714,
+      "avg_o": 1.22,
+      "staked": 3920.0,
+      "net": -1258.17,
+      "roi": -32.09617346938776
     },
     "sweet": {
-      "total": 6,
-      "pending": 0,
+      "total": 9,
+      "pending": 3,
       "won": 4,
       "lost": 2,
       "settled": 6,
@@ -55,6 +55,164 @@
     }
   },
   "pending": [
+    {
+      "id": 18,
+      "created_at": "2026-12-19 19:51:09",
+      "match_date": "2026-12-19",
+      "scan_slot": "07:48 PM IST",
+      "slip_title": "\ud83d\udd25 P3 Common Sweet-Spot 70%+ Single | Away +2.5 Sets @ 1.28x",
+      "legs": [
+        {
+          "Pick Key": "C1819|464|Set Handicap | Away +2.5 Sets",
+          "Match ID": 464,
+          "Game ID": "780879860",
+          "Start TS": 1797699480,
+          "Match Date": "2026-12-19",
+          "IST Time": "22:28 IST",
+          "League": "Setka Cup. Moldova",
+          "Match": "Cristian Bambuleac vs Andrei Calmis",
+          "Market": "Set Handicap",
+          "Outcome": "Away +2.5 Sets",
+          "Bookie Odds": 1.28,
+          "Fair Odds": 1.238,
+          "V14 %": 80.28,
+          "V13 %": 80.78,
+          "V12 %": 83.3,
+          "V11.5 %": 80.78,
+          "V10 %": 83.3,
+          "EV %": 2.76
+        }
+      ],
+      "combined_odds": 1.28,
+      "stake": 343.0,
+      "v14_prob": 80.28,
+      "v13_prob": 80.78,
+      "v12_prob": 80.78,
+      "v11_prob": 80.78,
+      "v10_prob": 80.78,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    },
+    {
+      "id": 17,
+      "created_at": "2026-12-19 19:51:07",
+      "match_date": "2026-12-19",
+      "scan_slot": "07:48 PM IST",
+      "slip_title": "\ud83d\udd25 P3 Common Sweet-Spot 70%+ Single | Away +2.5 Sets @ 1.24x",
+      "legs": [
+        {
+          "Pick Key": "C1819|415|Set Handicap | Away +2.5 Sets",
+          "Match ID": 415,
+          "Game ID": "780759213",
+          "Start TS": 1797691380,
+          "Match Date": "2026-12-19",
+          "IST Time": "20:13 IST",
+          "League": "Setka Cup. Moldova",
+          "Match": "Alexei Rotari vs Dmitriy Gribkov",
+          "Market": "Set Handicap",
+          "Outcome": "Away +2.5 Sets",
+          "Bookie Odds": 1.24,
+          "Fair Odds": 1.184,
+          "V14 %": 83.96,
+          "V13 %": 84.46,
+          "V12 %": 85.14,
+          "V11.5 %": 84.46,
+          "V10 %": 85.14,
+          "EV %": 4.11
+        }
+      ],
+      "combined_odds": 1.24,
+      "stake": 343.0,
+      "v14_prob": 83.96,
+      "v13_prob": 84.46,
+      "v12_prob": 84.46,
+      "v11_prob": 84.46,
+      "v10_prob": 84.46,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    },
+    {
+      "id": 16,
+      "created_at": "2026-12-19 19:51:05",
+      "match_date": "2026-12-19",
+      "scan_slot": "07:48 PM IST",
+      "slip_title": "\ud83d\udd25 P3 Common Sweet-Spot 70%+ Single | Home +1.5 Sets @ 1.36x",
+      "legs": [
+        {
+          "Pick Key": "C1819|423|Set Handicap | Home +1.5 Sets",
+          "Match ID": 423,
+          "Game ID": "780737181",
+          "Start TS": 1797692400,
+          "Match Date": "2026-12-19",
+          "IST Time": "20:30 IST",
+          "League": "Pro League",
+          "Match": "Yuri Khapersky vs Dmitry Narzukov",
+          "Market": "Set Handicap",
+          "Outcome": "Home +1.5 Sets",
+          "Bookie Odds": 1.36,
+          "Fair Odds": 1.273,
+          "V14 %": 78.08,
+          "V13 %": 78.58,
+          "V12 %": 79.44,
+          "V11.5 %": 78.58,
+          "V10 %": 79.44,
+          "EV %": 6.19
+        }
+      ],
+      "combined_odds": 1.36,
+      "stake": 343.0,
+      "v14_prob": 78.08,
+      "v13_prob": 78.58,
+      "v12_prob": 78.58,
+      "v11_prob": 78.58,
+      "v10_prob": 78.58,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    },
+    {
+      "id": 15,
+      "created_at": "2026-12-19 19:51:04",
+      "match_date": "2026-12-19",
+      "scan_slot": "07:48 PM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Away +2.5 Sets @ 1.2x",
+      "legs": [
+        {
+          "Pick Key": "C1819|433|Set Handicap | Away +2.5 Sets",
+          "Match ID": 433,
+          "Game ID": "780745937",
+          "Start TS": 1797693300,
+          "Match Date": "2026-12-19",
+          "IST Time": "20:45 IST",
+          "League": "Pro League",
+          "Match": "Mikhail Andrusenko vs Eduard Golovachev",
+          "Market": "Set Handicap",
+          "Outcome": "Away +2.5 Sets",
+          "Bookie Odds": 1.2,
+          "Fair Odds": 1.155,
+          "V14 %": 86.58,
+          "V13 %": 86.58,
+          "V12 %": 87.19,
+          "V11.5 %": 86.58,
+          "V10 %": 87.19,
+          "EV %": 3.9
+        }
+      ],
+      "combined_odds": 1.2,
+      "stake": 514.0,
+      "v14_prob": 86.58,
+      "v13_prob": 86.58,
+      "v12_prob": 86.58,
+      "v11_prob": 86.58,
+      "v10_prob": 86.58,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    }
+  ],
+  "history": [
     {
       "id": 14,
       "created_at": "2026-12-19 16:02:35",
@@ -80,7 +238,11 @@
           "V12 %": 87.98,
           "V11.5 %": 87.08,
           "V10 %": 87.98,
-          "EV %": 2.75
+          "EV %": 2.75,
+          "Actual Score": "2:3",
+          "Leg Result": "Won",
+          "Result Time": "18:30 IST",
+          "Result ID": "780907351"
         }
       ],
       "combined_odds": 1.18,
@@ -90,12 +252,10 @@
       "v12_prob": 87.08,
       "v11_prob": 87.08,
       "v10_prob": 87.08,
-      "result": "Pending",
-      "payout": 0.0,
-      "net_profit": 0.0
-    }
-  ],
-  "history": [
+      "result": "Won",
+      "payout": 600.62,
+      "net_profit": 91.62
+    },
     {
       "id": 13,
       "created_at": "2026-12-19 12:14:31",
