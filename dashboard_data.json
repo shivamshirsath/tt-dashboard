@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-20 11:30 PM IST",
+  "updated_at": "2026-12-21 12:23 AM IST",
   "bankroll": 9332.0,
-  "locked_stake": 0,
-  "free_cash": 9332.0,
+  "locked_stake": 747.0,
+  "free_cash": 8585.0,
   "scan_locked": false,
   "scoreboard": {
     "all": {
-      "total": 2,
-      "pending": 0,
+      "total": 3,
+      "pending": 1,
       "won": 1,
       "lost": 1,
       "settled": 2,
@@ -30,8 +30,8 @@
       "roi": -100.0
     },
     "ultra": {
-      "total": 1,
-      "pending": 0,
+      "total": 2,
+      "pending": 1,
       "won": 1,
       "lost": 0,
       "settled": 1,
@@ -54,7 +54,47 @@
       "roi": 0.0
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "id": 3,
+      "created_at": "2026-12-21 00:25:36",
+      "match_date": "2026-12-21",
+      "scan_slot": "12:23 AM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Away +2.5 Sets @ 1.18x",
+      "legs": [
+        {
+          "Pick Key": "C1822|257|Set Handicap | Away +2.5 Sets",
+          "Match ID": 257,
+          "Game ID": "780995176",
+          "Start TS": 1797794100,
+          "Match Date": "2026-12-21",
+          "IST Time": "00:45 IST",
+          "League": "Pro League",
+          "Match": "Dmitriy Razinkov vs Mikhail Ignatov",
+          "Market": "Set Handicap",
+          "Outcome": "Away +2.5 Sets",
+          "Bookie Odds": 1.18,
+          "Fair Odds": 1.148,
+          "V14 %": 87.09,
+          "V13 %": 87.09,
+          "V12 %": 88.55,
+          "V11.5 %": 87.09,
+          "V10 %": 88.55,
+          "EV %": 2.77
+        }
+      ],
+      "combined_odds": 1.18,
+      "stake": 747.0,
+      "v14_prob": 87.09,
+      "v13_prob": 87.09,
+      "v12_prob": 87.09,
+      "v11_prob": 87.09,
+      "v10_prob": 87.09,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    }
+  ],
   "history": [
     {
       "id": 2,
