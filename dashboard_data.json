@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-20 04:50 PM IST",
+  "updated_at": "2026-12-20 07:34 PM IST",
   "bankroll": 10144.0,
-  "locked_stake": 0,
-  "free_cash": 10144.0,
+  "locked_stake": 812.0,
+  "free_cash": 9332.0,
   "scan_locked": false,
   "scoreboard": {
     "all": {
-      "total": 1,
-      "pending": 0,
+      "total": 2,
+      "pending": 1,
       "won": 1,
       "lost": 0,
       "settled": 1,
@@ -18,8 +18,8 @@
       "roi": 18.0
     },
     "doubles": {
-      "total": 0,
-      "pending": 0,
+      "total": 1,
+      "pending": 1,
       "won": 0,
       "lost": 0,
       "settled": 0,
@@ -54,7 +54,67 @@
       "roi": 0.0
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "id": 2,
+      "created_at": "2026-12-20 19:37:04",
+      "match_date": "2026-12-20",
+      "scan_slot": "07:34 PM IST",
+      "slip_title": "\ud83d\udee1\ufe0f P1 Common Safe 2-Leg Betslip #1",
+      "legs": [
+        {
+          "Pick Key": "C1822|178|Set Handicap | Away +2.5 Sets",
+          "Match ID": 178,
+          "Game ID": "780888816",
+          "Start TS": 1797786000,
+          "Match Date": "2026-12-20",
+          "IST Time": "22:30 IST",
+          "League": "Pro League. Minsk",
+          "Match": "Kirill Skochelenkov vs Alexey Kulesh",
+          "Market": "Set Handicap",
+          "Outcome": "Away +2.5 Sets",
+          "Bookie Odds": 1.15,
+          "Fair Odds": 1.088,
+          "V14 %": 91.9,
+          "V13 %": 91.9,
+          "V12 %": 90.05,
+          "V11.5 %": 91.9,
+          "V10 %": 90.05,
+          "EV %": 5.69
+        },
+        {
+          "Pick Key": "C1822|121|Set Handicap | Home +2.5 Sets",
+          "Match ID": 121,
+          "Game ID": "780900003",
+          "Start TS": 1797777000,
+          "Match Date": "2026-12-20",
+          "IST Time": "20:00 IST",
+          "League": "Pro League. Minsk",
+          "Match": "Andrey Chernoy vs Andrey Pontus",
+          "Market": "Set Handicap",
+          "Outcome": "Home +2.5 Sets",
+          "Bookie Odds": 1.21,
+          "Fair Odds": 1.12,
+          "V14 %": 89.26,
+          "V13 %": 89.26,
+          "V12 %": 87.59,
+          "V11.5 %": 89.26,
+          "V10 %": 87.59,
+          "EV %": 8.0
+        }
+      ],
+      "combined_odds": 1.39,
+      "stake": 812.0,
+      "v14_prob": 82.0,
+      "v13_prob": 82.0,
+      "v12_prob": 82.0,
+      "v11_prob": 82.0,
+      "v10_prob": 82.0,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    }
+  ],
   "history": [
     {
       "id": 1,
