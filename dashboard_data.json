@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-20 10:59 PM IST",
-  "bankroll": 10144.0,
-  "locked_stake": 812.0,
+  "updated_at": "2026-12-20 11:16 PM IST",
+  "bankroll": 9332.0,
+  "locked_stake": 0,
   "free_cash": 9332.0,
   "scan_locked": false,
   "scoreboard": {
     "all": {
       "total": 2,
-      "pending": 1,
+      "pending": 0,
       "won": 1,
-      "lost": 0,
-      "settled": 1,
-      "wr": 100.0,
-      "avg_o": 1.18,
-      "staked": 800.0,
-      "net": 144.0,
-      "roi": 18.0
+      "lost": 1,
+      "settled": 2,
+      "wr": 50.0,
+      "avg_o": 1.285,
+      "staked": 1612.0,
+      "net": -668.0,
+      "roi": -41.43920595533499
     },
     "doubles": {
       "total": 1,
-      "pending": 1,
+      "pending": 0,
       "won": 0,
-      "lost": 0,
-      "settled": 0,
+      "lost": 1,
+      "settled": 1,
       "wr": 0.0,
-      "avg_o": 0.0,
-      "staked": 0,
-      "net": 0,
-      "roi": 0.0
+      "avg_o": 1.39,
+      "staked": 812.0,
+      "net": -812.0,
+      "roi": -100.0
     },
     "ultra": {
       "total": 1,
@@ -54,7 +54,8 @@
       "roi": 0.0
     }
   },
-  "pending": [
+  "pending": [],
+  "history": [
     {
       "id": 2,
       "created_at": "2026-12-20 19:37:04",
@@ -80,7 +81,11 @@
           "V12 %": 90.05,
           "V11.5 %": 91.9,
           "V10 %": 90.05,
-          "EV %": 5.69
+          "EV %": 5.69,
+          "Actual Score": "3:0",
+          "Leg Result": "Lost",
+          "Result Time": "22:30 IST",
+          "Result ID": "781282291"
         },
         {
           "Pick Key": "C1822|121|Set Handicap | Home +2.5 Sets",
@@ -114,12 +119,10 @@
       "v12_prob": 82.0,
       "v11_prob": 82.0,
       "v10_prob": 82.0,
-      "result": "Pending",
+      "result": "Lost",
       "payout": 0.0,
-      "net_profit": 0.0
-    }
-  ],
-  "history": [
+      "net_profit": -812.0
+    },
     {
       "id": 1,
       "created_at": "2026-12-20 14:59:22",
