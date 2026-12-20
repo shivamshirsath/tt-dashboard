@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-20 10:32 AM IST",
-  "bankroll": 8602.43,
-  "locked_stake": 516.0,
-  "free_cash": 8086.43,
-  "scan_locked": true,
+  "updated_at": "2026-12-20 11:42 AM IST",
+  "bankroll": 8695.31,
+  "locked_stake": 0,
+  "free_cash": 8695.31,
+  "scan_locked": false,
   "scoreboard": {
     "all": {
       "total": 20,
-      "pending": 1,
-      "won": 13,
+      "pending": 0,
+      "won": 14,
       "lost": 6,
-      "settled": 19,
-      "wr": 68.42105263157895,
-      "avg_o": 1.2731578947368423,
-      "staked": 8191.0,
-      "net": -1397.57,
-      "roi": -17.062263459895004
+      "settled": 20,
+      "wr": 70.0,
+      "avg_o": 1.2685,
+      "staked": 8707.0,
+      "net": -1304.6899999999998,
+      "roi": -14.984380383599403
     },
     "doubles": {
       "total": 1,
@@ -31,15 +31,15 @@
     },
     "ultra": {
       "total": 9,
-      "pending": 1,
-      "won": 5,
+      "pending": 0,
+      "won": 6,
       "lost": 3,
-      "settled": 8,
-      "wr": 62.5,
-      "avg_o": 1.2175,
-      "staked": 4434.0,
-      "net": -1155.37,
-      "roi": -26.057059088858814
+      "settled": 9,
+      "wr": 66.66666666666666,
+      "avg_o": 1.2133333333333332,
+      "staked": 4950.0,
+      "net": -1062.49,
+      "roi": -21.464444444444446
     },
     "sweet": {
       "total": 10,
@@ -54,7 +54,8 @@
       "roi": -8.742681906885979
     }
   },
-  "pending": [
+  "pending": [],
+  "history": [
     {
       "id": 20,
       "created_at": "2026-12-20 10:33:53",
@@ -80,7 +81,11 @@
           "V12 %": 89.34,
           "V11.5 %": 89.46,
           "V10 %": 89.34,
-          "EV %": 5.56
+          "EV %": 5.56,
+          "Actual Score": "0:3",
+          "Leg Result": "Won",
+          "Result Time": "11:00 IST",
+          "Result ID": "781126518"
         }
       ],
       "combined_odds": 1.18,
@@ -90,12 +95,10 @@
       "v12_prob": 89.46,
       "v11_prob": 89.46,
       "v10_prob": 89.46,
-      "result": "Pending",
-      "payout": 0.0,
-      "net_profit": 0.0
-    }
-  ],
-  "history": [
+      "result": "Won",
+      "payout": 608.88,
+      "net_profit": 92.88
+    },
     {
       "id": 19,
       "created_at": "2026-12-19 22:57:39",
