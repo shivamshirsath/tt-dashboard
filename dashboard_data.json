@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-20 11:42 AM IST",
+  "updated_at": "2026-12-20 12:07 PM IST",
   "bankroll": 8695.31,
-  "locked_stake": 0,
-  "free_cash": 8695.31,
-  "scan_locked": false,
+  "locked_stake": 1044.0,
+  "free_cash": 7651.31,
+  "scan_locked": true,
   "scoreboard": {
     "all": {
-      "total": 20,
-      "pending": 0,
+      "total": 22,
+      "pending": 2,
       "won": 14,
       "lost": 6,
       "settled": 20,
@@ -30,8 +30,8 @@
       "roi": 42.00000000000001
     },
     "ultra": {
-      "total": 9,
-      "pending": 0,
+      "total": 11,
+      "pending": 2,
       "won": 6,
       "lost": 3,
       "settled": 9,
@@ -54,7 +54,86 @@
       "roi": -8.742681906885979
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "id": 22,
+      "created_at": "2026-12-20 12:09:57",
+      "match_date": "2026-12-20",
+      "scan_slot": "12:07 PM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Away +2.5 Sets @ 1.22x",
+      "legs": [
+        {
+          "Pick Key": "C1819|594|Set Handicap | Away +2.5 Sets",
+          "Match ID": 594,
+          "Game ID": "781004594",
+          "Start TS": 1797757200,
+          "Match Date": "2026-12-20",
+          "IST Time": "14:30 IST",
+          "League": "Pro League",
+          "Match": "Vladimir Selkin vs Taras Kononenko",
+          "Market": "Set Handicap",
+          "Outcome": "Away +2.5 Sets",
+          "Bookie Odds": 1.22,
+          "Fair Odds": 1.17,
+          "V14 %": 85.44,
+          "V13 %": 85.44,
+          "V12 %": 85.32,
+          "V11.5 %": 85.44,
+          "V10 %": 85.32,
+          "EV %": 4.24
+        }
+      ],
+      "combined_odds": 1.22,
+      "stake": 522.0,
+      "v14_prob": 85.44,
+      "v13_prob": 85.44,
+      "v12_prob": 85.44,
+      "v11_prob": 85.44,
+      "v10_prob": 85.44,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    },
+    {
+      "id": 21,
+      "created_at": "2026-12-20 12:09:55",
+      "match_date": "2026-12-20",
+      "scan_slot": "12:07 PM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Away +2.5 Sets @ 1.22x",
+      "legs": [
+        {
+          "Pick Key": "C1819|572|Set Handicap | Away +2.5 Sets",
+          "Match ID": 572,
+          "Game ID": "781002947",
+          "Start TS": 1797750000,
+          "Match Date": "2026-12-20",
+          "IST Time": "12:30 IST",
+          "League": "Pro League",
+          "Match": "Sergey Aksentyev vs Anton Skoblov",
+          "Market": "Set Handicap",
+          "Outcome": "Away +2.5 Sets",
+          "Bookie Odds": 1.22,
+          "Fair Odds": 1.161,
+          "V14 %": 86.13,
+          "V13 %": 86.13,
+          "V12 %": 85.93,
+          "V11.5 %": 86.13,
+          "V10 %": 85.93,
+          "EV %": 5.08
+        }
+      ],
+      "combined_odds": 1.22,
+      "stake": 522.0,
+      "v14_prob": 86.13,
+      "v13_prob": 86.13,
+      "v12_prob": 86.13,
+      "v11_prob": 86.13,
+      "v10_prob": 86.13,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    }
+  ],
   "history": [
     {
       "id": 20,
