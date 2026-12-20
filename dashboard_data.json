@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-21 12:23 AM IST",
-  "bankroll": 9332.0,
-  "locked_stake": 747.0,
-  "free_cash": 8585.0,
+  "updated_at": "2026-12-21 02:47 AM IST",
+  "bankroll": 9466.46,
+  "locked_stake": 757.0,
+  "free_cash": 8709.46,
   "scan_locked": false,
   "scoreboard": {
     "all": {
-      "total": 3,
+      "total": 4,
       "pending": 1,
-      "won": 1,
+      "won": 2,
       "lost": 1,
-      "settled": 2,
-      "wr": 50.0,
-      "avg_o": 1.285,
-      "staked": 1612.0,
-      "net": -668.0,
-      "roi": -41.43920595533499
+      "settled": 3,
+      "wr": 66.66666666666666,
+      "avg_o": 1.25,
+      "staked": 2359.0,
+      "net": -533.54,
+      "roi": -22.61721068249258
     },
     "doubles": {
-      "total": 1,
-      "pending": 0,
+      "total": 2,
+      "pending": 1,
       "won": 0,
       "lost": 1,
       "settled": 1,
@@ -31,15 +31,15 @@
     },
     "ultra": {
       "total": 2,
-      "pending": 1,
-      "won": 1,
+      "pending": 0,
+      "won": 2,
       "lost": 0,
-      "settled": 1,
+      "settled": 2,
       "wr": 100.0,
       "avg_o": 1.18,
-      "staked": 800.0,
-      "net": 144.0,
-      "roi": 18.0
+      "staked": 1547.0,
+      "net": 278.46000000000004,
+      "roi": 18.000000000000004
     },
     "sweet": {
       "total": 0,
@@ -55,6 +55,67 @@
     }
   },
   "pending": [
+    {
+      "id": 4,
+      "created_at": "2026-12-21 02:49:33",
+      "match_date": "2026-12-21",
+      "scan_slot": "02:47 AM IST",
+      "slip_title": "\ud83d\udee1\ufe0f P1 Common Safe 2-Leg Betslip #1",
+      "legs": [
+        {
+          "Pick Key": "C1822|299|Set Handicap | Home +2.5 Sets",
+          "Match ID": 299,
+          "Game ID": "781133120",
+          "Start TS": 1797806700,
+          "Match Date": "2026-12-21",
+          "IST Time": "04:15 IST",
+          "League": "Pro League",
+          "Match": "Aleksandr Gribkov vs Damir Nuriev",
+          "Market": "Set Handicap",
+          "Outcome": "Home +2.5 Sets",
+          "Bookie Odds": 1.21,
+          "Fair Odds": 1.153,
+          "V14 %": 86.7,
+          "V13 %": 86.7,
+          "V12 %": 87.74,
+          "V11.5 %": 86.7,
+          "V10 %": 87.74,
+          "EV %": 4.91
+        },
+        {
+          "Pick Key": "C1822|282|Set Handicap | Away +1.5 Sets",
+          "Match ID": 282,
+          "Game ID": "781138172",
+          "Start TS": 1797803100,
+          "Match Date": "2026-12-21",
+          "IST Time": "03:15 IST",
+          "League": "Pro League",
+          "Match": "Mikhail Nurmukhamedov vs Zalimgeri Abanokov",
+          "Market": "Set Handicap",
+          "Outcome": "Away +1.5 Sets",
+          "Bookie Odds": 1.21,
+          "Fair Odds": 1.154,
+          "V14 %": 86.63,
+          "V13 %": 86.63,
+          "V12 %": 86.22,
+          "V11.5 %": 86.63,
+          "V10 %": 86.22,
+          "EV %": 4.82
+        }
+      ],
+      "combined_odds": 1.46,
+      "stake": 757.0,
+      "v14_prob": 75.1,
+      "v13_prob": 75.1,
+      "v12_prob": 75.1,
+      "v11_prob": 75.1,
+      "v10_prob": 75.1,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    }
+  ],
+  "history": [
     {
       "id": 3,
       "created_at": "2026-12-21 00:25:36",
@@ -80,7 +141,11 @@
           "V12 %": 88.55,
           "V11.5 %": 87.09,
           "V10 %": 88.55,
-          "EV %": 2.77
+          "EV %": 2.77,
+          "Actual Score": "3:1",
+          "Leg Result": "Won",
+          "Result Time": "00:45 IST",
+          "Result ID": "781314561"
         }
       ],
       "combined_odds": 1.18,
@@ -90,12 +155,10 @@
       "v12_prob": 87.09,
       "v11_prob": 87.09,
       "v10_prob": 87.09,
-      "result": "Pending",
-      "payout": 0.0,
-      "net_profit": 0.0
-    }
-  ],
-  "history": [
+      "result": "Won",
+      "payout": 881.46,
+      "net_profit": 134.46
+    },
     {
       "id": 2,
       "created_at": "2026-12-20 19:37:04",
