@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-<title>V18+V19 TT Sniper</title>
+<title>V18+V22 TT Sniper</title>
 <style>
   :root {
     --bg: #0b0f19; --card: #131a2a; --card-border: #1e293b;
@@ -25,7 +25,6 @@
   .btn-top { background: var(--card); border: 1px solid var(--card-border); color: var(--text); padding: 8px 10px; border-radius: 10px; font-size: 12px; font-weight: 600; cursor: pointer; }
   .btn-sync-on { border-color: rgba(16,185,129,0.5); color: var(--green); }
 
-  /* 4 Main Tabs: Inbox | All History | Demo | Live */
   .mode-bar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; background: var(--card); padding: 5px; border-radius: 12px; border: 1px solid var(--card-border); margin-bottom: 10px; position: sticky; top: 8px; z-index: 20; }
   .mode-btn { background: transparent; border: none; color: var(--muted); padding: 9px 2px; border-radius: 9px; font-size: 11px; font-weight: 700; cursor: pointer; }
   .mode-btn.active-inbox { background: var(--blue); color: #fff; }
@@ -35,7 +34,6 @@
 
   .status-banner { border-radius: 11px; padding: 10px 12px; font-size: 12px; font-weight: 600; margin-bottom: 12px; border: 1px solid var(--card-border); }
   .st-ready { background: var(--green-bg); color: var(--green); border-color: rgba(16,185,129,0.3); }
-  .st-locked { background: var(--amber-bg); color: var(--amber); border-color: rgba(245,158,11,0.3); }
 
   .kpi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
   .kpi { background: var(--card); border: 1px solid var(--card-border); border-radius: 14px; padding: 12px 14px; }
@@ -95,7 +93,7 @@
 <div class="wrap">
   <div class="top-bar">
     <div class="brand">
-      <h1>🏓 V18 + V19 TT Sniper</h1>
+      <h1>🏓 V18 + V22 TT Sniper</h1>
       <div class="sub" id="updatedAt">Loading live data...</div>
     </div>
     <div class="top-btns">
@@ -126,14 +124,14 @@
 <script>
 const GH_USER = 'shivamshirsath';
 const GH_REPO = 'tt-dashboard';
-const STORE_KEY = 'tt_sniper_assignments_v1';
-const CFG_KEY = 'tt_sniper_cfg_v1';
+const STORE_KEY = 'tt_sniper_assignments_v22';
+const CFG_KEY = 'tt_sniper_cfg_v22';
 const TOKEN_KEY = 'tt_dashboard_write_token';
 
-let currentView = localStorage.getItem('tt_view_v3') || 'all';
+let currentView = localStorage.getItem('tt_view_v22') || 'all';
 let subTab = 'active';
 let allSubTab = 'history';
-let resultFilter = 'all'; // 'all' | 'won' | 'lost'
+let resultFilter = 'all';
 let rawData = null;
 
 const fmtINR = n => (n >= 0 ? '₹' : '-₹') + Math.abs(Math.round(n)).toLocaleString('en-IN');
@@ -175,7 +173,6 @@ function decodeBase64Utf8(b64) {
 }
 
 async function fetchRepoJson(filename) {
-  // 1. GitHub API (instant 0-second update)
   try {
     const headers = getCloudToken() ? { Authorization: 'Bearer ' + getCloudToken() } : {};
     const r = await fetch(`https://api.github.com/repos/${GH_USER}/${GH_REPO}/contents/${filename}?ref=main&t=${Date.now()}`, { cache: 'no-store', headers });
@@ -184,12 +181,10 @@ async function fetchRepoJson(filename) {
       if (meta && meta.content) return JSON.parse(decodeBase64Utf8(meta.content));
     }
   } catch (e) {}
-  // 2. Raw GitHub fallback (works even > 1 MB)
   try {
     const rRaw = await fetch(`https://raw.githubusercontent.com/${GH_USER}/${GH_REPO}/main/${filename}?t=${Date.now()}`, { cache: 'no-store' });
     if (rRaw.ok) return await rRaw.json();
   } catch (e) {}
-  // 3. GitHub Pages fallback
   try {
     const r2 = await fetch(`${filename}?t=${Date.now()}`, { cache: 'no-store' });
     if (r2.ok) return await r2.json();
@@ -200,7 +195,7 @@ async function fetchRepoJson(filename) {
 async function pushAssignmentsToGitHub() {
   const token = getCloudToken();
   if (!token) return;
-  const url = `https://api.github.com/repos/${GH_USER}/${GH_REPO}/contents/assignments.json`;
+  const url = `https://api.github.com/repos/${GH_USER}/${GH_REPO}/contents/assignments_v22.json`;
   const headers = {
     Authorization: 'Bearer ' + token,
     Accept: 'application/vnd.github+json',
@@ -222,7 +217,7 @@ async function pushAssignmentsToGitHub() {
       method: 'PUT',
       headers,
       body: JSON.stringify({
-        message: 'Sync Demo/Live assignments',
+        message: 'Sync V18+V22 Demo/Live assignments',
         content: encodeBase64Utf8(JSON.stringify(bodyObj, null, 2)),
         sha,
         branch: 'main',
@@ -257,8 +252,8 @@ async function setupCloudSync() {
 function getTier(sl) {
   const legs = sl.legs || [];
   const t = String(sl.slip_title || '').toLowerCase();
-  if (t.includes('2-leg') || legs.length === 2) return { code: 'P1', pct: 0.02, cls: 'b-p1', label: '🛡️ P1 SAFE 2-LEG (2%)' };
-  if (t.includes('ultra-safe')) return { code: 'P2', pct: 0.06, cls: 'b-ultra', label: '🎯 P2 ULTRA-SAFE 85%+ (6%)' };
+  if (t.includes('2-leg') || legs.length === 2) return { code: 'P1', pct: 0.08, cls: 'b-p1', label: '🛡️ P1 SAFE 2-LEG (8%)' };
+  if (t.includes('ultra-safe')) return { code: 'P2', pct: 0.08, cls: 'b-ultra', label: '🎯 P2 ULTRA-SAFE 85%+ (8%)' };
   return { code: 'P3', pct: 0.04, cls: 'b-sweet', label: '🔥 P3 SWEET-SPOT 70%+ (4%)' };
 }
 
@@ -320,8 +315,8 @@ function computeStats(mode) {
     settledCount: won + lost,
     wr: (won + lost) ? (won / (won + lost)) * 100 : 0,
     roi: staked > 0 ? (net / staked) * 100 : 0,
-    p1: Math.max(50, Math.round(equity * 0.02)),
-    p2: Math.max(50, Math.round(equity * 0.06)),
+    p1: Math.max(50, Math.round(equity * 0.08)),
+    p2: Math.max(50, Math.round(equity * 0.08)),
     p3: Math.max(50, Math.round(equity * 0.04)),
     pending, settled, daily: buildDailyFromSettled(settled)
   };
@@ -358,7 +353,7 @@ async function editBetStake(slipId) {
   }
 }
 
-function setView(v) { currentView = v; localStorage.setItem('tt_view_v3', v); render(); }
+function setView(v) { currentView = v; localStorage.setItem('tt_view_v22', v); render(); }
 function setSubTab(t) { subTab = t; render(); }
 function setAllSubTab(t) { allSubTab = t; render(); }
 function setResultFilter(f) { resultFilter = f; render(); }
@@ -372,7 +367,7 @@ function renderLegsHtml(legs, showResult) {
         ${lg.Outcome || '-'} @ ${lg['Bookie Odds'] || '-'}x
         ${showResult
           ? `· Score: <strong>${lg['Actual Score'] || '-'}</strong> (${lg['Leg Result'] || '-'})`
-          : `<span style="color:var(--muted);font-weight:400;font-size:11px;">(V18: ${lg['V12 %']||'-'}% · V19: ${lg['V13 %']||'-'}% · EV: ${lg['EV %']||'-'}%)</span>`}
+          : `<span style="color:var(--muted);font-weight:400;font-size:11px;">(V18: ${lg['V12 %']||'-'}% · V22: ${lg['V13 %']||'-'}% · EV: ${lg['EV %']||'-'}%)</span>`}
       </div>
     </div>`).join('');
 }
@@ -457,7 +452,7 @@ function renderAllHistoryView() {
   return `
     <div class="kpi-grid">
       <div class="kpi">
-        <div class="lbl">Master DB Bankroll</div>
+        <div class="lbl">V18+V22 Bankroll</div>
         <div class="val">${fmtINR(botB)}</div>
         <div class="sub">Free: ${fmtINR(freeCash)} | Locked: ${fmtINR(locked)}</div>
       </div>
@@ -474,7 +469,7 @@ function renderAllHistoryView() {
       <div class="kpi">
         <div class="lbl">DB Sync Status</div>
         <div class="val">${pend.length} Open</div>
-        <div class="sub">Always stored on GitHub</div>
+        <div class="sub">v18_v22_tt_predictions.db</div>
       </div>
     </div>
     <div class="sub-tabs">
@@ -605,9 +600,9 @@ function renderModeTracker(mode, st) {
         <div class="sub">${st.won}W - ${st.lost}L (${st.settledCount} settled)</div>
       </div>
       <div class="kpi">
-        <div class="lbl">Next Stakes</div>
+        <div class="lbl">Next Stakes (8%)</div>
         <div class="val">${st.pending.length} Open</div>
-        <div class="sub">P1: ${fmtINR(st.p1)} · P2: ${fmtINR(st.p2)} · P3: ${fmtINR(st.p3)}</div>
+        <div class="sub">2-Leg: ${fmtINR(st.p1)} · Ultra: ${fmtINR(st.p2)}</div>
       </div>
     </div>
     <div class="sub-tabs">
@@ -644,13 +639,8 @@ function render() {
 
   const botPend = (rawData && rawData.pending) ? rawData.pending.length : 0;
   const banner = document.getElementById('statusBanner');
-  if (botPend > 0) {
-    banner.className = 'status-banner st-locked';
-    banner.textContent = `⏳ Bot Scan Locked — ${botPend} pending match(es) waiting to settle before next scan.`;
-  } else {
-    banner.className = 'status-banner st-ready';
-    banner.textContent = `✅ Ready for Next Manual Scan — 0 pending matches in DB.`;
-  }
+  banner.className = 'status-banner st-ready';
+  banner.textContent = `✅ V18+V22 Ready (Unlocked) — ${botPend} open bet(s) in DB. Run manual scan anytime.`;
 
   const mc = document.getElementById('mainContent');
   if (currentView === 'inbox') mc.innerHTML = renderInbox(demoSt, liveSt);
@@ -696,7 +686,7 @@ async function refreshAll() {
   document.getElementById('updatedAt').textContent = 'Syncing from GitHub...';
   const [dash, cloudAssigns] = await Promise.all([
     fetchRepoJson('dashboard_data.json'),
-    fetchRepoJson('assignments.json'),
+    fetchRepoJson('assignments_v22.json'),
   ]);
   rawData = dash;
   if (cloudAssigns && cloudAssigns.assignments) {
