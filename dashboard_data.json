@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-21 09:41 AM IST",
+  "updated_at": "2026-12-21 10:36 AM IST",
   "bankroll": 9814.68,
-  "locked_stake": 0,
-  "free_cash": 9814.68,
+  "locked_stake": 785.0,
+  "free_cash": 9029.68,
   "scan_locked": false,
   "scoreboard": {
     "all": {
-      "total": 4,
-      "pending": 0,
+      "total": 5,
+      "pending": 1,
       "won": 3,
       "lost": 1,
       "settled": 4,
@@ -30,8 +30,8 @@
       "roi": -29.55895474824729
     },
     "ultra": {
-      "total": 2,
-      "pending": 0,
+      "total": 3,
+      "pending": 1,
       "won": 2,
       "lost": 0,
       "settled": 2,
@@ -54,7 +54,47 @@
       "roi": 0.0
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "id": 5,
+      "created_at": "2026-12-21 10:37:40",
+      "match_date": "2026-12-21",
+      "scan_slot": "10:36 AM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Home +2.5 Sets @ 1.21x",
+      "legs": [
+        {
+          "Pick Key": "C1822|366|Set Handicap | Home +2.5 Sets",
+          "Match ID": 366,
+          "Game ID": "781315479",
+          "Start TS": 1797838500,
+          "Match Date": "2026-12-21",
+          "IST Time": "13:05 IST",
+          "League": "Setka Cup",
+          "Match": "Aleksandr Leonenko vs Oleg Karpenko",
+          "Market": "Set Handicap",
+          "Outcome": "Home +2.5 Sets",
+          "Bookie Odds": 1.21,
+          "Fair Odds": 1.134,
+          "V14 %": 88.17,
+          "V13 %": 88.17,
+          "V12 %": 86.67,
+          "V11.5 %": 88.17,
+          "V10 %": 86.67,
+          "EV %": 6.69
+        }
+      ],
+      "combined_odds": 1.21,
+      "stake": 785.0,
+      "v14_prob": 88.17,
+      "v13_prob": 88.17,
+      "v12_prob": 88.17,
+      "v11_prob": 88.17,
+      "v10_prob": 88.17,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    }
+  ],
   "history": [
     {
       "id": 4,
