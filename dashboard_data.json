@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-21 10:36 AM IST",
-  "bankroll": 9814.68,
-  "locked_stake": 785.0,
-  "free_cash": 9029.68,
+  "updated_at": "2026-12-21 02:39 PM IST",
+  "bankroll": 9979.53,
+  "locked_stake": 0,
+  "free_cash": 9979.53,
   "scan_locked": false,
   "scoreboard": {
     "all": {
       "total": 5,
-      "pending": 1,
-      "won": 3,
+      "pending": 0,
+      "won": 4,
       "lost": 1,
-      "settled": 4,
-      "wr": 75.0,
-      "avg_o": 1.3024999999999998,
-      "staked": 3116.0,
-      "net": -185.31999999999994,
-      "roi": -5.94736842105263
+      "settled": 5,
+      "wr": 80.0,
+      "avg_o": 1.2839999999999998,
+      "staked": 3901.0,
+      "net": -20.469999999999914,
+      "roi": -0.5247372468597774
     },
     "doubles": {
       "total": 2,
@@ -31,15 +31,15 @@
     },
     "ultra": {
       "total": 3,
-      "pending": 1,
-      "won": 2,
+      "pending": 0,
+      "won": 3,
       "lost": 0,
-      "settled": 2,
+      "settled": 3,
       "wr": 100.0,
-      "avg_o": 1.18,
-      "staked": 1547.0,
-      "net": 278.46000000000004,
-      "roi": 18.000000000000004
+      "avg_o": 1.1899999999999997,
+      "staked": 2332.0,
+      "net": 443.31,
+      "roi": 19.009862778730703
     },
     "sweet": {
       "total": 0,
@@ -54,7 +54,8 @@
       "roi": 0.0
     }
   },
-  "pending": [
+  "pending": [],
+  "history": [
     {
       "id": 5,
       "created_at": "2026-12-21 10:37:40",
@@ -80,7 +81,11 @@
           "V12 %": 86.67,
           "V11.5 %": 88.17,
           "V10 %": 86.67,
-          "EV %": 6.69
+          "EV %": 6.69,
+          "Actual Score": "2:3",
+          "Leg Result": "Won",
+          "Result Time": "13:05 IST",
+          "Result ID": "781422609"
         }
       ],
       "combined_odds": 1.21,
@@ -90,12 +95,10 @@
       "v12_prob": 88.17,
       "v11_prob": 88.17,
       "v10_prob": 88.17,
-      "result": "Pending",
-      "payout": 0.0,
-      "net_profit": 0.0
-    }
-  ],
-  "history": [
+      "result": "Won",
+      "payout": 949.85,
+      "net_profit": 164.85
+    },
     {
       "id": 4,
       "created_at": "2026-12-21 02:49:33",
