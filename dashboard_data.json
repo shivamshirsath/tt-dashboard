@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-21 08:38 PM IST",
+  "updated_at": "2026-12-21 09:12 PM IST",
   "bankroll": 10099.23,
-  "locked_stake": 0,
-  "free_cash": 10099.23,
+  "locked_stake": 808.0,
+  "free_cash": 9291.23,
   "scan_locked": false,
   "scoreboard": {
     "all": {
-      "total": 6,
-      "pending": 0,
+      "total": 7,
+      "pending": 1,
       "won": 5,
       "lost": 1,
       "settled": 6,
@@ -30,8 +30,8 @@
       "roi": -29.55895474824729
     },
     "ultra": {
-      "total": 4,
-      "pending": 0,
+      "total": 5,
+      "pending": 1,
       "won": 4,
       "lost": 0,
       "settled": 4,
@@ -54,7 +54,47 @@
       "roi": 0.0
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "id": 7,
+      "created_at": "2026-12-21 21:15:26",
+      "match_date": "2026-12-21",
+      "scan_slot": "09:12 PM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Away +2.5 Sets @ 1.21x",
+      "legs": [
+        {
+          "Pick Key": "C1822|597|Set Handicap | Away +2.5 Sets",
+          "Match ID": 597,
+          "Game ID": "781360536",
+          "Start TS": 1797878400,
+          "Match Date": "2026-12-22",
+          "IST Time": "00:10 IST",
+          "League": "Setka Cup",
+          "Match": "Maxim Mrykh vs Vsevolod Lytvyn",
+          "Market": "Set Handicap",
+          "Outcome": "Away +2.5 Sets",
+          "Bookie Odds": 1.21,
+          "Fair Odds": 1.171,
+          "V14 %": 85.42,
+          "V13 %": 85.42,
+          "V12 %": 86.93,
+          "V11.5 %": 85.42,
+          "V10 %": 86.93,
+          "EV %": 3.36
+        }
+      ],
+      "combined_odds": 1.21,
+      "stake": 808.0,
+      "v14_prob": 85.42,
+      "v13_prob": 85.42,
+      "v12_prob": 85.42,
+      "v11_prob": 85.42,
+      "v10_prob": 85.42,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    }
+  ],
   "history": [
     {
       "id": 6,
