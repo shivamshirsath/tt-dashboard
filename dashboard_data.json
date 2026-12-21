@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-21 03:33 PM IST",
+  "updated_at": "2026-12-21 06:55 PM IST",
   "bankroll": 9979.53,
-  "locked_stake": 0,
-  "free_cash": 9979.53,
+  "locked_stake": 798.0,
+  "free_cash": 9181.53,
   "scan_locked": false,
   "scoreboard": {
     "all": {
-      "total": 5,
-      "pending": 0,
+      "total": 6,
+      "pending": 1,
       "won": 4,
       "lost": 1,
       "settled": 5,
@@ -30,8 +30,8 @@
       "roi": -29.55895474824729
     },
     "ultra": {
-      "total": 3,
-      "pending": 0,
+      "total": 4,
+      "pending": 1,
       "won": 3,
       "lost": 0,
       "settled": 3,
@@ -54,7 +54,47 @@
       "roi": 0.0
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "id": 6,
+      "created_at": "2026-12-21 18:57:52",
+      "match_date": "2026-12-21",
+      "scan_slot": "06:55 PM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Home +2.5 Sets @ 1.15x",
+      "legs": [
+        {
+          "Pick Key": "C1822|488|Set Handicap | Home +2.5 Sets",
+          "Match ID": 488,
+          "Game ID": "781216967",
+          "Start TS": 1797863400,
+          "Match Date": "2026-12-21",
+          "IST Time": "20:00 IST",
+          "League": "Pro League",
+          "Match": "Evgeny Kruchkov vs Vladislav Chahur",
+          "Market": "Set Handicap",
+          "Outcome": "Home +2.5 Sets",
+          "Bookie Odds": 1.15,
+          "Fair Odds": 1.117,
+          "V14 %": 89.49,
+          "V13 %": 89.49,
+          "V12 %": 89.65,
+          "V11.5 %": 89.49,
+          "V10 %": 89.65,
+          "EV %": 2.91
+        }
+      ],
+      "combined_odds": 1.15,
+      "stake": 798.0,
+      "v14_prob": 89.49,
+      "v13_prob": 89.49,
+      "v12_prob": 89.49,
+      "v11_prob": 89.49,
+      "v10_prob": 89.49,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    }
+  ],
   "history": [
     {
       "id": 5,
