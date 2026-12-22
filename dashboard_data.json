@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-22 03:54 PM IST",
-  "bankroll": 10099.23,
-  "locked_stake": 1616.0,
-  "free_cash": 8483.23,
+  "updated_at": "2026-12-22 09:34 PM IST",
+  "bankroll": 10228.51,
+  "locked_stake": 808.0,
+  "free_cash": 9420.51,
   "scan_locked": false,
   "scoreboard": {
     "all": {
       "total": 8,
-      "pending": 2,
-      "won": 5,
+      "pending": 1,
+      "won": 6,
       "lost": 1,
-      "settled": 6,
-      "wr": 83.33333333333334,
-      "avg_o": 1.2616666666666665,
-      "staked": 4699.0,
-      "net": 99.23000000000002,
-      "roi": 2.111725899127474
+      "settled": 7,
+      "wr": 85.71428571428571,
+      "avg_o": 1.2471428571428569,
+      "staked": 5507.0,
+      "net": 228.51000000000022,
+      "roi": 4.149446159433452
     },
     "doubles": {
       "total": 2,
@@ -31,15 +31,15 @@
     },
     "ultra": {
       "total": 6,
-      "pending": 2,
-      "won": 4,
+      "pending": 1,
+      "won": 5,
       "lost": 0,
-      "settled": 4,
+      "settled": 5,
       "wr": 100.0,
-      "avg_o": 1.18,
-      "staked": 3130.0,
-      "net": 563.01,
-      "roi": 17.987539936102237
+      "avg_o": 1.1759999999999997,
+      "staked": 3938.0,
+      "net": 692.2900000000001,
+      "roi": 17.579735906551548
     },
     "sweet": {
       "total": 0,
@@ -55,45 +55,6 @@
     }
   },
   "pending": [
-    {
-      "id": 8,
-      "created_at": "2026-12-22 15:57:17",
-      "match_date": "2026-12-22",
-      "scan_slot": "03:54 PM IST",
-      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Home +2.5 Sets @ 1.16x",
-      "legs": [
-        {
-          "Pick Key": "C1822|864|Set Handicap | Home +2.5 Sets",
-          "Match ID": 864,
-          "Game ID": "781522456",
-          "Start TS": 1797944400,
-          "Match Date": "2026-12-22",
-          "IST Time": "18:30 IST",
-          "League": "Pro League",
-          "Match": "Andrey Yakovlev vs Dmitry Narzukov",
-          "Market": "Set Handicap",
-          "Outcome": "Home +2.5 Sets",
-          "Bookie Odds": 1.16,
-          "Fair Odds": 1.122,
-          "V14 %": 89.11,
-          "V13 %": 89.11,
-          "V12 %": 89.29,
-          "V11.5 %": 89.11,
-          "V10 %": 89.29,
-          "EV %": 3.37
-        }
-      ],
-      "combined_odds": 1.16,
-      "stake": 808.0,
-      "v14_prob": 89.11,
-      "v13_prob": 89.11,
-      "v12_prob": 89.11,
-      "v11_prob": 89.11,
-      "v10_prob": 89.11,
-      "result": "Pending",
-      "payout": 0.0,
-      "net_profit": 0.0
-    },
     {
       "id": 7,
       "created_at": "2026-12-21 21:15:26",
@@ -135,6 +96,49 @@
     }
   ],
   "history": [
+    {
+      "id": 8,
+      "created_at": "2026-12-22 15:57:17",
+      "match_date": "2026-12-22",
+      "scan_slot": "03:54 PM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Home +2.5 Sets @ 1.16x",
+      "legs": [
+        {
+          "Pick Key": "C1822|864|Set Handicap | Home +2.5 Sets",
+          "Match ID": 864,
+          "Game ID": "781522456",
+          "Start TS": 1797944400,
+          "Match Date": "2026-12-22",
+          "IST Time": "18:30 IST",
+          "League": "Pro League",
+          "Match": "Andrey Yakovlev vs Dmitry Narzukov",
+          "Market": "Set Handicap",
+          "Outcome": "Home +2.5 Sets",
+          "Bookie Odds": 1.16,
+          "Fair Odds": 1.122,
+          "V14 %": 89.11,
+          "V13 %": 89.11,
+          "V12 %": 89.29,
+          "V11.5 %": 89.11,
+          "V10 %": 89.29,
+          "EV %": 3.37,
+          "Actual Score": "3:1",
+          "Leg Result": "Won",
+          "Result Time": "18:30 IST",
+          "Result ID": "781714544"
+        }
+      ],
+      "combined_odds": 1.16,
+      "stake": 808.0,
+      "v14_prob": 89.11,
+      "v13_prob": 89.11,
+      "v12_prob": 89.11,
+      "v11_prob": 89.11,
+      "v10_prob": 89.11,
+      "result": "Won",
+      "payout": 937.28,
+      "net_profit": 129.28
+    },
     {
       "id": 6,
       "created_at": "2026-12-21 18:57:52",
