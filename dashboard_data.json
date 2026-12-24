@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-24 12:34 PM IST",
-  "bankroll": 10408.47,
-  "locked_stake": 1641.0,
-  "free_cash": 8767.47,
+  "updated_at": "2026-12-24 08:29 PM IST",
+  "bankroll": 10575.07,
+  "locked_stake": 808.0,
+  "free_cash": 9767.07,
   "scan_locked": false,
   "scoreboard": {
     "all": {
       "total": 10,
-      "pending": 2,
-      "won": 7,
+      "pending": 1,
+      "won": 8,
       "lost": 1,
-      "settled": 8,
-      "wr": 87.5,
-      "avg_o": 1.24375,
-      "staked": 6325.0,
-      "net": 408.47,
-      "roi": 6.45802371541502
+      "settled": 9,
+      "wr": 88.88888888888889,
+      "avg_o": 1.2388888888888887,
+      "staked": 7158.0,
+      "net": 575.0700000000002,
+      "roi": 8.03394803017603
     },
     "doubles": {
       "total": 2,
@@ -31,15 +31,15 @@
     },
     "ultra": {
       "total": 8,
-      "pending": 2,
-      "won": 6,
+      "pending": 1,
+      "won": 7,
       "lost": 0,
-      "settled": 6,
+      "settled": 7,
       "wr": 100.0,
-      "avg_o": 1.1833333333333333,
-      "staked": 4756.0,
-      "net": 872.25,
-      "roi": 18.339991589571067
+      "avg_o": 1.1857142857142857,
+      "staked": 5589.0,
+      "net": 1038.8500000000001,
+      "roi": 18.587403828949725
     },
     "sweet": {
       "total": 0,
@@ -55,45 +55,6 @@
     }
   },
   "pending": [
-    {
-      "id": 10,
-      "created_at": "2026-12-24 12:36:49",
-      "match_date": "2026-12-24",
-      "scan_slot": "12:34 PM IST",
-      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Home +1.5 Sets @ 1.2x",
-      "legs": [
-        {
-          "Pick Key": "C1822|1165|Set Handicap | Home +1.5 Sets",
-          "Match ID": 1165,
-          "Game ID": "781919409",
-          "Start TS": 1798097400,
-          "Match Date": "2026-12-24",
-          "IST Time": "13:00 IST",
-          "League": "Pro League. Minsk",
-          "Match": "Sergei Gus vs Alexander Dekhtyarenko",
-          "Market": "Set Handicap",
-          "Outcome": "Home +1.5 Sets",
-          "Bookie Odds": 1.2,
-          "Fair Odds": 1.138,
-          "V14 %": 87.84,
-          "V13 %": 87.84,
-          "V12 %": 87.21,
-          "V11.5 %": 87.84,
-          "V10 %": 87.21,
-          "EV %": 5.41
-        }
-      ],
-      "combined_odds": 1.2,
-      "stake": 833.0,
-      "v14_prob": 87.84,
-      "v13_prob": 87.84,
-      "v12_prob": 87.84,
-      "v11_prob": 87.84,
-      "v10_prob": 87.84,
-      "result": "Pending",
-      "payout": 0.0,
-      "net_profit": 0.0
-    },
     {
       "id": 7,
       "created_at": "2026-12-21 21:15:26",
@@ -135,6 +96,49 @@
     }
   ],
   "history": [
+    {
+      "id": 10,
+      "created_at": "2026-12-24 12:36:49",
+      "match_date": "2026-12-24",
+      "scan_slot": "12:34 PM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Home +1.5 Sets @ 1.2x",
+      "legs": [
+        {
+          "Pick Key": "C1822|1165|Set Handicap | Home +1.5 Sets",
+          "Match ID": 1165,
+          "Game ID": "781919409",
+          "Start TS": 1798097400,
+          "Match Date": "2026-12-24",
+          "IST Time": "13:00 IST",
+          "League": "Pro League. Minsk",
+          "Match": "Sergei Gus vs Alexander Dekhtyarenko",
+          "Market": "Set Handicap",
+          "Outcome": "Home +1.5 Sets",
+          "Bookie Odds": 1.2,
+          "Fair Odds": 1.138,
+          "V14 %": 87.84,
+          "V13 %": 87.84,
+          "V12 %": 87.21,
+          "V11.5 %": 87.84,
+          "V10 %": 87.21,
+          "EV %": 5.41,
+          "Actual Score": "3:2",
+          "Leg Result": "Won",
+          "Result Time": "13:00 IST",
+          "Result ID": "782151492"
+        }
+      ],
+      "combined_odds": 1.2,
+      "stake": 833.0,
+      "v14_prob": 87.84,
+      "v13_prob": 87.84,
+      "v12_prob": 87.84,
+      "v11_prob": 87.84,
+      "v10_prob": 87.84,
+      "result": "Won",
+      "payout": 999.6,
+      "net_profit": 166.6
+    },
     {
       "id": 9,
       "created_at": "2026-12-23 13:32:06",
