@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-24 08:29 PM IST",
+  "updated_at": "2026-12-25 01:58 AM IST",
   "bankroll": 10575.07,
-  "locked_stake": 808.0,
-  "free_cash": 9767.07,
+  "locked_stake": 1654.0,
+  "free_cash": 8921.07,
   "scan_locked": false,
   "scoreboard": {
     "all": {
-      "total": 10,
-      "pending": 1,
+      "total": 11,
+      "pending": 2,
       "won": 8,
       "lost": 1,
       "settled": 9,
@@ -30,8 +30,8 @@
       "roi": -29.55895474824729
     },
     "ultra": {
-      "total": 8,
-      "pending": 1,
+      "total": 9,
+      "pending": 2,
       "won": 7,
       "lost": 0,
       "settled": 7,
@@ -55,6 +55,45 @@
     }
   },
   "pending": [
+    {
+      "id": 11,
+      "created_at": "2026-12-25 02:01:08",
+      "match_date": "2026-12-25",
+      "scan_slot": "01:58 AM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Away +2.5 Sets @ 1.19x",
+      "legs": [
+        {
+          "Pick Key": "C1822|1291|Set Handicap | Away +2.5 Sets",
+          "Match ID": 1291,
+          "Game ID": "782124969",
+          "Start TS": 1798146900,
+          "Match Date": "2026-12-25",
+          "IST Time": "02:45 IST",
+          "League": "Pro League",
+          "Match": "Dmitry Evlakhin vs Ivan Pandur",
+          "Market": "Set Handicap",
+          "Outcome": "Away +2.5 Sets",
+          "Bookie Odds": 1.19,
+          "Fair Odds": 1.142,
+          "V14 %": 87.55,
+          "V13 %": 87.55,
+          "V12 %": 86.75,
+          "V11.5 %": 87.55,
+          "V10 %": 86.75,
+          "EV %": 4.18
+        }
+      ],
+      "combined_odds": 1.19,
+      "stake": 846.0,
+      "v14_prob": 87.55,
+      "v13_prob": 87.55,
+      "v12_prob": 87.55,
+      "v11_prob": 87.55,
+      "v10_prob": 87.55,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    },
     {
       "id": 7,
       "created_at": "2026-12-21 21:15:26",
