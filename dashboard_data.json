@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-26 01:08 AM IST",
+  "updated_at": "2026-12-26 01:29 AM IST",
   "bankroll": 11134.59,
-  "locked_stake": 2572.0,
-  "free_cash": 8562.59,
+  "locked_stake": 3463.0,
+  "free_cash": 7671.59,
   "scan_locked": false,
   "scoreboard": {
     "all": {
-      "total": 15,
-      "pending": 3,
+      "total": 16,
+      "pending": 4,
       "won": 11,
       "lost": 1,
       "settled": 12,
@@ -30,8 +30,8 @@
       "roi": -29.55895474824729
     },
     "ultra": {
-      "total": 13,
-      "pending": 3,
+      "total": 14,
+      "pending": 4,
       "won": 10,
       "lost": 0,
       "settled": 10,
@@ -55,6 +55,45 @@
     }
   },
   "pending": [
+    {
+      "id": 16,
+      "created_at": "2026-12-26 01:31:46",
+      "match_date": "2026-12-26",
+      "scan_slot": "01:29 AM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Home +2.5 Sets @ 1.21x",
+      "legs": [
+        {
+          "Pick Key": "C1822|1720|Set Handicap | Home +2.5 Sets",
+          "Match ID": 1720,
+          "Game ID": "782385861",
+          "Start TS": 1798238700,
+          "Match Date": "2026-12-26",
+          "IST Time": "04:15 IST",
+          "League": "Pro League",
+          "Match": "Evgeniy Ilyukhin vs Alexey Shershnev",
+          "Market": "Set Handicap",
+          "Outcome": "Home +2.5 Sets",
+          "Bookie Odds": 1.21,
+          "Fair Odds": 1.152,
+          "V14 %": 86.77,
+          "V13 %": 86.77,
+          "V12 %": 87.09,
+          "V11.5 %": 86.77,
+          "V10 %": 87.09,
+          "EV %": 4.99
+        }
+      ],
+      "combined_odds": 1.21,
+      "stake": 891.0,
+      "v14_prob": 86.77,
+      "v13_prob": 86.77,
+      "v12_prob": 86.77,
+      "v11_prob": 86.77,
+      "v10_prob": 86.77,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    },
     {
       "id": 15,
       "created_at": "2026-12-26 01:10:49",
