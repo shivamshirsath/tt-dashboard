@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-25 11:00 PM IST",
+  "updated_at": "2026-12-25 11:37 PM IST",
   "bankroll": 10907.61,
-  "locked_stake": 1681.0,
-  "free_cash": 9226.61,
+  "locked_stake": 2554.0,
+  "free_cash": 8353.61,
   "scan_locked": false,
   "scoreboard": {
     "all": {
-      "total": 13,
-      "pending": 2,
+      "total": 14,
+      "pending": 3,
       "won": 10,
       "lost": 1,
       "settled": 11,
@@ -30,8 +30,8 @@
       "roi": -29.55895474824729
     },
     "ultra": {
-      "total": 11,
-      "pending": 2,
+      "total": 12,
+      "pending": 3,
       "won": 9,
       "lost": 0,
       "settled": 9,
@@ -55,6 +55,45 @@
     }
   },
   "pending": [
+    {
+      "id": 14,
+      "created_at": "2026-12-25 23:40:16",
+      "match_date": "2026-12-25",
+      "scan_slot": "11:37 PM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Away +2.5 Sets @ 1.26x",
+      "legs": [
+        {
+          "Pick Key": "C1822|1671|Set Handicap | Away +2.5 Sets",
+          "Match ID": 1671,
+          "Game ID": "782221133",
+          "Start TS": 1798225200,
+          "Match Date": "2026-12-26",
+          "IST Time": "00:30 IST",
+          "League": "Pro League",
+          "Match": "Egor Markelov vs Mikhail Andrusenko",
+          "Market": "Set Handicap",
+          "Outcome": "Away +2.5 Sets",
+          "Bookie Odds": 1.26,
+          "Fair Odds": 1.138,
+          "V14 %": 87.88,
+          "V13 %": 87.88,
+          "V12 %": 87.78,
+          "V11.5 %": 87.88,
+          "V10 %": 87.78,
+          "EV %": 10.73
+        }
+      ],
+      "combined_odds": 1.26,
+      "stake": 873.0,
+      "v14_prob": 87.88,
+      "v13_prob": 87.88,
+      "v12_prob": 87.88,
+      "v11_prob": 87.88,
+      "v10_prob": 87.88,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    },
     {
       "id": 13,
       "created_at": "2026-12-25 15:37:00",
