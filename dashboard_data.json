@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-26 09:07 AM IST",
+  "updated_at": "2026-12-26 04:13 PM IST",
   "bankroll": 11508.81,
-  "locked_stake": 1681.0,
-  "free_cash": 9827.81,
+  "locked_stake": 2602.0,
+  "free_cash": 8906.81,
   "scan_locked": false,
   "scoreboard": {
     "all": {
-      "total": 16,
-      "pending": 2,
+      "total": 17,
+      "pending": 3,
       "won": 13,
       "lost": 1,
       "settled": 14,
@@ -30,8 +30,8 @@
       "roi": -29.55895474824729
     },
     "ultra": {
-      "total": 14,
-      "pending": 2,
+      "total": 15,
+      "pending": 3,
       "won": 12,
       "lost": 0,
       "settled": 12,
@@ -55,6 +55,45 @@
     }
   },
   "pending": [
+    {
+      "id": 17,
+      "created_at": "2026-12-26 16:16:32",
+      "match_date": "2026-12-26",
+      "scan_slot": "04:13 PM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Home +1.5 Sets @ 1.2x",
+      "legs": [
+        {
+          "Pick Key": "C1822|1821|Set Handicap | Home +1.5 Sets",
+          "Match ID": 1821,
+          "Game ID": "782430129",
+          "Start TS": 1798284600,
+          "Match Date": "2026-12-26",
+          "IST Time": "17:00 IST",
+          "League": "Pro League",
+          "Match": "Egor Rotnov vs Yuri Burmakin",
+          "Market": "Set Handicap",
+          "Outcome": "Home +1.5 Sets",
+          "Bookie Odds": 1.2,
+          "Fair Odds": 1.115,
+          "V14 %": 89.71,
+          "V13 %": 89.71,
+          "V12 %": 88.35,
+          "V11.5 %": 89.71,
+          "V10 %": 88.35,
+          "EV %": 7.65
+        }
+      ],
+      "combined_odds": 1.2,
+      "stake": 921.0,
+      "v14_prob": 89.71,
+      "v13_prob": 89.71,
+      "v12_prob": 89.71,
+      "v11_prob": 89.71,
+      "v10_prob": 89.71,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    },
     {
       "id": 13,
       "created_at": "2026-12-25 15:37:00",
