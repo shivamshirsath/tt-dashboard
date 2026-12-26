@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-26 10:13 PM IST",
-  "bankroll": 11693.01,
-  "locked_stake": 2616.0,
-  "free_cash": 9077.01,
+  "updated_at": "2026-12-26 11:35 PM IST",
+  "bankroll": 11870.66,
+  "locked_stake": 1681.0,
+  "free_cash": 10189.66,
   "scan_locked": false,
   "scoreboard": {
     "all": {
       "total": 18,
-      "pending": 3,
-      "won": 14,
+      "pending": 2,
+      "won": 15,
       "lost": 1,
-      "settled": 15,
-      "wr": 93.33333333333333,
-      "avg_o": 1.2280000000000002,
-      "staked": 12439.0,
-      "net": 1693.0100000000002,
-      "roi": 13.610499236273013
+      "settled": 16,
+      "wr": 93.75,
+      "avg_o": 1.225625,
+      "staked": 13374.0,
+      "net": 1870.6599999999999,
+      "roi": 13.987288769253775
     },
     "doubles": {
       "total": 2,
@@ -31,15 +31,15 @@
     },
     "ultra": {
       "total": 16,
-      "pending": 3,
-      "won": 13,
+      "pending": 2,
+      "won": 14,
       "lost": 0,
-      "settled": 13,
+      "settled": 14,
       "wr": 100.0,
-      "avg_o": 1.1976923076923076,
-      "staked": 10870.0,
-      "net": 2156.79,
-      "roi": 19.841674333026678
+      "avg_o": 1.1971428571428573,
+      "staked": 11805.0,
+      "net": 2334.44,
+      "roi": 19.775010588733586
     },
     "sweet": {
       "total": 0,
@@ -55,45 +55,6 @@
     }
   },
   "pending": [
-    {
-      "id": 18,
-      "created_at": "2026-12-26 22:01:11",
-      "match_date": "2026-12-26",
-      "scan_slot": "09:58 PM IST",
-      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Away +2.5 Sets @ 1.19x",
-      "legs": [
-        {
-          "Pick Key": "C1822|1903|Set Handicap | Away +2.5 Sets",
-          "Match ID": 1903,
-          "Game ID": "782409457",
-          "Start TS": 1798306200,
-          "Match Date": "2026-12-26",
-          "IST Time": "23:00 IST",
-          "League": "Pro League. Minsk",
-          "Match": "Anatoliy Tokarevskiy vs Mikhail Galimov",
-          "Market": "Set Handicap",
-          "Outcome": "Away +2.5 Sets",
-          "Bookie Odds": 1.19,
-          "Fair Odds": 1.159,
-          "V14 %": 86.3,
-          "V13 %": 86.3,
-          "V12 %": 87.07,
-          "V11.5 %": 86.3,
-          "V10 %": 87.07,
-          "EV %": 2.7
-        }
-      ],
-      "combined_odds": 1.19,
-      "stake": 935.0,
-      "v14_prob": 86.3,
-      "v13_prob": 86.3,
-      "v12_prob": 86.3,
-      "v11_prob": 86.3,
-      "v10_prob": 86.3,
-      "result": "Pending",
-      "payout": 0.0,
-      "net_profit": 0.0
-    },
     {
       "id": 13,
       "created_at": "2026-12-25 15:37:00",
@@ -174,6 +135,49 @@
     }
   ],
   "history": [
+    {
+      "id": 18,
+      "created_at": "2026-12-26 22:01:11",
+      "match_date": "2026-12-26",
+      "scan_slot": "09:58 PM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Away +2.5 Sets @ 1.19x",
+      "legs": [
+        {
+          "Pick Key": "C1822|1903|Set Handicap | Away +2.5 Sets",
+          "Match ID": 1903,
+          "Game ID": "782409457",
+          "Start TS": 1798306200,
+          "Match Date": "2026-12-26",
+          "IST Time": "23:00 IST",
+          "League": "Pro League. Minsk",
+          "Match": "Anatoliy Tokarevskiy vs Mikhail Galimov",
+          "Market": "Set Handicap",
+          "Outcome": "Away +2.5 Sets",
+          "Bookie Odds": 1.19,
+          "Fair Odds": 1.159,
+          "V14 %": 86.3,
+          "V13 %": 86.3,
+          "V12 %": 87.07,
+          "V11.5 %": 86.3,
+          "V10 %": 87.07,
+          "EV %": 2.7,
+          "Actual Score": "3:1",
+          "Leg Result": "Won",
+          "Result Time": "23:00 IST",
+          "Result ID": "782699881"
+        }
+      ],
+      "combined_odds": 1.19,
+      "stake": 935.0,
+      "v14_prob": 86.3,
+      "v13_prob": 86.3,
+      "v12_prob": 86.3,
+      "v11_prob": 86.3,
+      "v10_prob": 86.3,
+      "result": "Won",
+      "payout": 1112.65,
+      "net_profit": 177.65
+    },
     {
       "id": 17,
       "created_at": "2026-12-26 16:16:32",
