@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-27 07:15 PM IST",
+  "updated_at": "2026-12-27 08:14 PM IST",
   "bankroll": 12272.96,
-  "locked_stake": 1681.0,
-  "free_cash": 10591.96,
+  "locked_stake": 2663.0,
+  "free_cash": 9609.96,
   "scan_locked": false,
   "scoreboard": {
     "all": {
-      "total": 20,
-      "pending": 2,
+      "total": 21,
+      "pending": 3,
       "won": 17,
       "lost": 1,
       "settled": 18,
@@ -30,8 +30,8 @@
       "roi": -29.55895474824729
     },
     "ultra": {
-      "total": 18,
-      "pending": 2,
+      "total": 19,
+      "pending": 3,
       "won": 16,
       "lost": 0,
       "settled": 16,
@@ -55,6 +55,45 @@
     }
   },
   "pending": [
+    {
+      "id": 21,
+      "created_at": "2026-12-27 20:17:00",
+      "match_date": "2026-12-27",
+      "scan_slot": "08:14 PM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Home +1.5 Sets @ 1.21x",
+      "legs": [
+        {
+          "Pick Key": "C1822|2172|Set Handicap | Home +1.5 Sets",
+          "Match ID": 2172,
+          "Game ID": "782685117",
+          "Start TS": 1798390800,
+          "Match Date": "2026-12-27",
+          "IST Time": "22:30 IST",
+          "League": "Pro League",
+          "Match": "Artem Denisov vs Alexander Monakov",
+          "Market": "Set Handicap",
+          "Outcome": "Home +1.5 Sets",
+          "Bookie Odds": 1.21,
+          "Fair Odds": 1.141,
+          "V14 %": 87.68,
+          "V13 %": 87.68,
+          "V12 %": 86.5,
+          "V11.5 %": 87.68,
+          "V10 %": 86.5,
+          "EV %": 6.09
+        }
+      ],
+      "combined_odds": 1.21,
+      "stake": 982.0,
+      "v14_prob": 87.68,
+      "v13_prob": 87.68,
+      "v12_prob": 87.68,
+      "v11_prob": 87.68,
+      "v10_prob": 87.68,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    },
     {
       "id": 13,
       "created_at": "2026-12-25 15:37:00",
