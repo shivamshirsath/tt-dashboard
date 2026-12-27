@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-27 02:04 AM IST",
-  "bankroll": 11870.66,
-  "locked_stake": 2631.0,
-  "free_cash": 9239.66,
+  "updated_at": "2026-12-27 05:44 AM IST",
+  "bankroll": 12060.66,
+  "locked_stake": 1681.0,
+  "free_cash": 10379.66,
   "scan_locked": false,
   "scoreboard": {
     "all": {
       "total": 19,
-      "pending": 3,
-      "won": 15,
+      "pending": 2,
+      "won": 16,
       "lost": 1,
-      "settled": 16,
-      "wr": 93.75,
-      "avg_o": 1.225625,
-      "staked": 13374.0,
-      "net": 1870.6599999999999,
-      "roi": 13.987288769253775
+      "settled": 17,
+      "wr": 94.11764705882352,
+      "avg_o": 1.2241176470588238,
+      "staked": 14324.0,
+      "net": 2060.66,
+      "roi": 14.386065344875732
     },
     "doubles": {
       "total": 2,
@@ -31,15 +31,15 @@
     },
     "ultra": {
       "total": 17,
-      "pending": 3,
-      "won": 14,
+      "pending": 2,
+      "won": 15,
       "lost": 0,
-      "settled": 14,
+      "settled": 15,
       "wr": 100.0,
-      "avg_o": 1.1971428571428573,
-      "staked": 11805.0,
-      "net": 2334.44,
-      "roi": 19.775010588733586
+      "avg_o": 1.1973333333333334,
+      "staked": 12755.0,
+      "net": 2524.4399999999996,
+      "roi": 19.79176793414347
     },
     "sweet": {
       "total": 0,
@@ -55,45 +55,6 @@
     }
   },
   "pending": [
-    {
-      "id": 19,
-      "created_at": "2026-12-27 00:17:28",
-      "match_date": "2026-12-27",
-      "scan_slot": "12:15 AM IST",
-      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Away +2.5 Sets @ 1.2x",
-      "legs": [
-        {
-          "Pick Key": "C1822|1964|Set Handicap | Away +2.5 Sets",
-          "Match ID": 1964,
-          "Game ID": "782577434",
-          "Start TS": 1798319700,
-          "Match Date": "2026-12-27",
-          "IST Time": "02:45 IST",
-          "League": "Pro League",
-          "Match": "Dmitry Evlakhin vs Alexey Boyko",
-          "Market": "Set Handicap",
-          "Outcome": "Away +2.5 Sets",
-          "Bookie Odds": 1.2,
-          "Fair Odds": 1.17,
-          "V14 %": 85.43,
-          "V13 %": 85.43,
-          "V12 %": 86.62,
-          "V11.5 %": 85.43,
-          "V10 %": 86.62,
-          "EV %": 2.52
-        }
-      ],
-      "combined_odds": 1.2,
-      "stake": 950.0,
-      "v14_prob": 85.43,
-      "v13_prob": 85.43,
-      "v12_prob": 85.43,
-      "v11_prob": 85.43,
-      "v10_prob": 85.43,
-      "result": "Pending",
-      "payout": 0.0,
-      "net_profit": 0.0
-    },
     {
       "id": 13,
       "created_at": "2026-12-25 15:37:00",
@@ -174,6 +135,49 @@
     }
   ],
   "history": [
+    {
+      "id": 19,
+      "created_at": "2026-12-27 00:17:28",
+      "match_date": "2026-12-27",
+      "scan_slot": "12:15 AM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Away +2.5 Sets @ 1.2x",
+      "legs": [
+        {
+          "Pick Key": "C1822|1964|Set Handicap | Away +2.5 Sets",
+          "Match ID": 1964,
+          "Game ID": "782577434",
+          "Start TS": 1798319700,
+          "Match Date": "2026-12-27",
+          "IST Time": "02:45 IST",
+          "League": "Pro League",
+          "Match": "Dmitry Evlakhin vs Alexey Boyko",
+          "Market": "Set Handicap",
+          "Outcome": "Away +2.5 Sets",
+          "Bookie Odds": 1.2,
+          "Fair Odds": 1.17,
+          "V14 %": 85.43,
+          "V13 %": 85.43,
+          "V12 %": 86.62,
+          "V11.5 %": 85.43,
+          "V10 %": 86.62,
+          "EV %": 2.52,
+          "Actual Score": "3:1",
+          "Leg Result": "Won",
+          "Result Time": "02:45 IST",
+          "Result ID": "782742154"
+        }
+      ],
+      "combined_odds": 1.2,
+      "stake": 950.0,
+      "v14_prob": 85.43,
+      "v13_prob": 85.43,
+      "v12_prob": 85.43,
+      "v11_prob": 85.43,
+      "v10_prob": 85.43,
+      "result": "Won",
+      "payout": 1140.0,
+      "net_profit": 190.0
+    },
     {
       "id": 18,
       "created_at": "2026-12-26 22:01:11",
