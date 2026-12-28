@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 01:50 PM IST",
+  "updated_at": "2026-12-28 03:39 PM IST",
   "bankroll": 11481.18,
   "locked_stake": 2599.0,
   "free_cash": 8882.18,
@@ -80,7 +80,11 @@
           "V12 %": 90.14,
           "V11.5 %": 90.42,
           "V10 %": 90.14,
-          "EV %": 8.5
+          "EV %": 8.5,
+          "Actual Score": "2:3",
+          "Leg Result": "Won",
+          "Result Time": "15:00 IST",
+          "Result ID": "782866807"
         },
         {
           "Pick Key": "C1822|2403|Set Handicap | Away +2.5 Sets",
