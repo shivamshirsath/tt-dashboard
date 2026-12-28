@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-28 04:45 PM IST",
+  "updated_at": "2026-12-28 07:20 PM IST",
   "bankroll": 11903.46,
-  "locked_stake": 1681.0,
-  "free_cash": 10222.46,
+  "locked_stake": 2633.0,
+  "free_cash": 9270.46,
   "scan_locked": false,
   "scoreboard": {
     "all": {
-      "total": 23,
-      "pending": 2,
+      "total": 24,
+      "pending": 3,
       "won": 19,
       "lost": 2,
       "settled": 21,
@@ -30,8 +30,8 @@
       "roi": -1.6686771210293525
     },
     "ultra": {
-      "total": 20,
-      "pending": 2,
+      "total": 21,
+      "pending": 3,
       "won": 17,
       "lost": 1,
       "settled": 18,
@@ -55,6 +55,45 @@
     }
   },
   "pending": [
+    {
+      "id": 24,
+      "created_at": "2026-12-28 19:22:35",
+      "match_date": "2026-12-28",
+      "scan_slot": "07:20 PM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Home +1.5 Sets @ 1.25x",
+      "legs": [
+        {
+          "Pick Key": "C1822|2521|Set Handicap | Home +1.5 Sets",
+          "Match ID": 2521,
+          "Game ID": "782868046",
+          "Start TS": 1798470000,
+          "Match Date": "2026-12-28",
+          "IST Time": "20:30 IST",
+          "League": "Pro League. Minsk",
+          "Match": "Danila Lvov vs Evgenii Gilenkov",
+          "Market": "Set Handicap",
+          "Outcome": "Home +1.5 Sets",
+          "Bookie Odds": 1.25,
+          "Fair Odds": 1.142,
+          "V14 %": 87.56,
+          "V13 %": 87.56,
+          "V12 %": 85.07,
+          "V11.5 %": 87.56,
+          "V10 %": 85.07,
+          "EV %": 9.45
+        }
+      ],
+      "combined_odds": 1.25,
+      "stake": 952.0,
+      "v14_prob": 87.56,
+      "v13_prob": 87.56,
+      "v12_prob": 87.56,
+      "v11_prob": 87.56,
+      "v10_prob": 87.56,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    },
     {
       "id": 13,
       "created_at": "2026-12-25 15:37:00",
