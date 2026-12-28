@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-28 11:41 PM IST",
-  "bankroll": 12141.46,
-  "locked_stake": 3604.0,
+  "updated_at": "2026-12-29 02:28 AM IST",
+  "bankroll": 11170.46,
+  "locked_stake": 2633.0,
   "free_cash": 8537.46,
   "scan_locked": false,
   "scoreboard": {
     "all": {
       "total": 26,
-      "pending": 4,
+      "pending": 3,
       "won": 20,
-      "lost": 2,
-      "settled": 22,
-      "wr": 90.9090909090909,
-      "avg_o": 1.237727272727273,
-      "staked": 19139.0,
-      "net": 2141.46,
-      "roi": 11.188985840430535
+      "lost": 3,
+      "settled": 23,
+      "wr": 86.95652173913044,
+      "avg_o": 1.2369565217391305,
+      "staked": 20110.0,
+      "net": 1170.46,
+      "roi": 5.820288413724516
     },
     "doubles": {
       "total": 4,
@@ -31,15 +31,15 @@
     },
     "ultra": {
       "total": 22,
-      "pending": 3,
+      "pending": 2,
       "won": 18,
-      "lost": 1,
-      "settled": 19,
-      "wr": 94.73684210526315,
-      "avg_o": 1.2063157894736842,
-      "staked": 16652.0,
-      "net": 2182.96,
-      "roi": 13.109296180638964
+      "lost": 2,
+      "settled": 20,
+      "wr": 90.0,
+      "avg_o": 1.207,
+      "staked": 17623.0,
+      "net": 1211.96,
+      "roi": 6.8771491800488
     },
     "sweet": {
       "total": 0,
@@ -55,45 +55,6 @@
     }
   },
   "pending": [
-    {
-      "id": 26,
-      "created_at": "2026-12-28 23:44:49",
-      "match_date": "2026-12-28",
-      "scan_slot": "11:41 PM IST",
-      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Away +2.5 Sets @ 1.22x",
-      "legs": [
-        {
-          "Pick Key": "C1822|2602|Set Handicap | Away +2.5 Sets",
-          "Match ID": 2602,
-          "Game ID": "782932528",
-          "Start TS": 1798484400,
-          "Match Date": "2026-12-29",
-          "IST Time": "00:30 IST",
-          "League": "Pro League",
-          "Match": "Andrey Borisov vs Vladimir Vologzhanin",
-          "Market": "Set Handicap",
-          "Outcome": "Away +2.5 Sets",
-          "Bookie Odds": 1.22,
-          "Fair Odds": 1.163,
-          "V14 %": 85.95,
-          "V13 %": 85.95,
-          "V12 %": 85.99,
-          "V11.5 %": 85.95,
-          "V10 %": 85.99,
-          "EV %": 4.86
-        }
-      ],
-      "combined_odds": 1.22,
-      "stake": 971.0,
-      "v14_prob": 85.95,
-      "v13_prob": 85.95,
-      "v12_prob": 85.95,
-      "v11_prob": 85.95,
-      "v10_prob": 85.95,
-      "result": "Pending",
-      "payout": 0.0,
-      "net_profit": 0.0
-    },
     {
       "id": 25,
       "created_at": "2026-12-28 20:09:51",
@@ -237,6 +198,49 @@
     }
   ],
   "history": [
+    {
+      "id": 26,
+      "created_at": "2026-12-28 23:44:49",
+      "match_date": "2026-12-28",
+      "scan_slot": "11:41 PM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Away +2.5 Sets @ 1.22x",
+      "legs": [
+        {
+          "Pick Key": "C1822|2602|Set Handicap | Away +2.5 Sets",
+          "Match ID": 2602,
+          "Game ID": "782932528",
+          "Start TS": 1798484400,
+          "Match Date": "2026-12-29",
+          "IST Time": "00:30 IST",
+          "League": "Pro League",
+          "Match": "Andrey Borisov vs Vladimir Vologzhanin",
+          "Market": "Set Handicap",
+          "Outcome": "Away +2.5 Sets",
+          "Bookie Odds": 1.22,
+          "Fair Odds": 1.163,
+          "V14 %": 85.95,
+          "V13 %": 85.95,
+          "V12 %": 85.99,
+          "V11.5 %": 85.95,
+          "V10 %": 85.99,
+          "EV %": 4.86,
+          "Actual Score": "3:0",
+          "Leg Result": "Lost",
+          "Result Time": "00:30 IST",
+          "Result ID": "783198744"
+        }
+      ],
+      "combined_odds": 1.22,
+      "stake": 971.0,
+      "v14_prob": 85.95,
+      "v13_prob": 85.95,
+      "v12_prob": 85.95,
+      "v11_prob": 85.95,
+      "v10_prob": 85.95,
+      "result": "Lost",
+      "payout": 0.0,
+      "net_profit": -971.0
+    },
     {
       "id": 24,
       "created_at": "2026-12-28 19:22:35",
