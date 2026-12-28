@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-28 07:20 PM IST",
+  "updated_at": "2026-12-28 08:07 PM IST",
   "bankroll": 11903.46,
-  "locked_stake": 2633.0,
-  "free_cash": 9270.46,
+  "locked_stake": 3585.0,
+  "free_cash": 8318.46,
   "scan_locked": false,
   "scoreboard": {
     "all": {
-      "total": 24,
-      "pending": 3,
+      "total": 25,
+      "pending": 4,
       "won": 19,
       "lost": 2,
       "settled": 21,
@@ -18,8 +18,8 @@
       "roi": 10.466047176554682
     },
     "doubles": {
-      "total": 3,
-      "pending": 0,
+      "total": 4,
+      "pending": 1,
       "won": 2,
       "lost": 1,
       "settled": 3,
@@ -55,6 +55,65 @@
     }
   },
   "pending": [
+    {
+      "id": 25,
+      "created_at": "2026-12-28 20:09:51",
+      "match_date": "2026-12-28",
+      "scan_slot": "08:07 PM IST",
+      "slip_title": "\ud83d\udee1\ufe0f P1 Common Safe 2-Leg Betslip #1",
+      "legs": [
+        {
+          "Pick Key": "C1822|2573|Set Handicap | Home +2.5 Sets",
+          "Match ID": 2573,
+          "Game ID": "782907268",
+          "Start TS": 1798478100,
+          "Match Date": "2026-12-28",
+          "IST Time": "22:45 IST",
+          "League": "Pro League",
+          "Match": "Ivan Afanasyev vs Dmitriy Razinkov",
+          "Market": "Set Handicap",
+          "Outcome": "Home +2.5 Sets",
+          "Bookie Odds": 1.16,
+          "Fair Odds": 1.106,
+          "V14 %": 90.39,
+          "V13 %": 90.39,
+          "V12 %": 90.02,
+          "V11.5 %": 90.39,
+          "V10 %": 90.02,
+          "EV %": 4.85
+        },
+        {
+          "Pick Key": "C1822|2574|Set Handicap | Home +1.5 Sets",
+          "Match ID": 2574,
+          "Game ID": "782923892",
+          "Start TS": 1798478100,
+          "Match Date": "2026-12-28",
+          "IST Time": "22:45 IST",
+          "League": "Pro League",
+          "Match": "Alexander Rakhmatov vs Roman Homenko",
+          "Market": "Set Handicap",
+          "Outcome": "Home +1.5 Sets",
+          "Bookie Odds": 1.2,
+          "Fair Odds": 1.164,
+          "V14 %": 85.93,
+          "V13 %": 85.93,
+          "V12 %": 86.19,
+          "V11.5 %": 85.93,
+          "V10 %": 86.19,
+          "EV %": 3.12
+        }
+      ],
+      "combined_odds": 1.39,
+      "stake": 952.0,
+      "v14_prob": 77.7,
+      "v13_prob": 77.7,
+      "v12_prob": 77.7,
+      "v11_prob": 77.7,
+      "v10_prob": 77.7,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    },
     {
       "id": 24,
       "created_at": "2026-12-28 19:22:35",
