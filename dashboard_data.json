@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-29 06:36 PM IST",
-  "bankroll": 11537.0,
-  "locked_stake": 3556.0,
-  "free_cash": 7981.0,
+  "updated_at": "2026-12-29 07:17 PM IST",
+  "bankroll": 11721.6,
+  "locked_stake": 2633.0,
+  "free_cash": 9088.6,
   "scan_locked": false,
   "scoreboard": {
     "all": {
       "total": 29,
-      "pending": 4,
-      "won": 22,
+      "pending": 3,
+      "won": 23,
       "lost": 3,
-      "settled": 25,
-      "wr": 88.0,
-      "avg_o": 1.2344,
-      "staked": 21898.0,
-      "net": 1537.0,
-      "roi": 7.018905836149419
+      "settled": 26,
+      "wr": 88.46153846153845,
+      "avg_o": 1.2330769230769232,
+      "staked": 22821.0,
+      "net": 1721.6000000000004,
+      "roi": 7.543928837474258
     },
     "doubles": {
       "total": 4,
@@ -31,15 +31,15 @@
     },
     "ultra": {
       "total": 25,
-      "pending": 3,
-      "won": 20,
+      "pending": 2,
+      "won": 21,
       "lost": 2,
-      "settled": 22,
-      "wr": 90.9090909090909,
-      "avg_o": 1.2068181818181818,
-      "staked": 19411.0,
-      "net": 1578.5000000000005,
-      "roi": 8.131987017670395
+      "settled": 23,
+      "wr": 91.30434782608695,
+      "avg_o": 1.2065217391304346,
+      "staked": 20334.0,
+      "net": 1763.1000000000008,
+      "roi": 8.67069932133373
     },
     "sweet": {
       "total": 0,
@@ -55,45 +55,6 @@
     }
   },
   "pending": [
-    {
-      "id": 29,
-      "created_at": "2026-12-29 16:03:16",
-      "match_date": "2026-12-29",
-      "scan_slot": "04:01 PM IST",
-      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Away +2.5 Sets @ 1.2x",
-      "legs": [
-        {
-          "Pick Key": "C1822|2841|Set Handicap | Away +2.5 Sets",
-          "Match ID": 2841,
-          "Game ID": "783175636",
-          "Start TS": 1798550100,
-          "Match Date": "2026-12-29",
-          "IST Time": "18:45 IST",
-          "League": "Pro League",
-          "Match": "Victor Kalachev vs Vasily Rudenko",
-          "Market": "Set Handicap",
-          "Outcome": "Away +2.5 Sets",
-          "Bookie Odds": 1.2,
-          "Fair Odds": 1.168,
-          "V14 %": 85.6,
-          "V13 %": 85.6,
-          "V12 %": 86.37,
-          "V11.5 %": 85.6,
-          "V10 %": 86.37,
-          "EV %": 2.72
-        }
-      ],
-      "combined_odds": 1.2,
-      "stake": 923.0,
-      "v14_prob": 85.6,
-      "v13_prob": 85.6,
-      "v12_prob": 85.6,
-      "v11_prob": 85.6,
-      "v10_prob": 85.6,
-      "result": "Pending",
-      "payout": 0.0,
-      "net_profit": 0.0
-    },
     {
       "id": 25,
       "created_at": "2026-12-28 20:09:51",
@@ -237,6 +198,49 @@
     }
   ],
   "history": [
+    {
+      "id": 29,
+      "created_at": "2026-12-29 16:03:16",
+      "match_date": "2026-12-29",
+      "scan_slot": "04:01 PM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Away +2.5 Sets @ 1.2x",
+      "legs": [
+        {
+          "Pick Key": "C1822|2841|Set Handicap | Away +2.5 Sets",
+          "Match ID": 2841,
+          "Game ID": "783175636",
+          "Start TS": 1798550100,
+          "Match Date": "2026-12-29",
+          "IST Time": "18:45 IST",
+          "League": "Pro League",
+          "Match": "Victor Kalachev vs Vasily Rudenko",
+          "Market": "Set Handicap",
+          "Outcome": "Away +2.5 Sets",
+          "Bookie Odds": 1.2,
+          "Fair Odds": 1.168,
+          "V14 %": 85.6,
+          "V13 %": 85.6,
+          "V12 %": 86.37,
+          "V11.5 %": 85.6,
+          "V10 %": 86.37,
+          "EV %": 2.72,
+          "Actual Score": "1:3",
+          "Leg Result": "Won",
+          "Result Time": "18:45 IST",
+          "Result ID": "783368013"
+        }
+      ],
+      "combined_odds": 1.2,
+      "stake": 923.0,
+      "v14_prob": 85.6,
+      "v13_prob": 85.6,
+      "v12_prob": 85.6,
+      "v11_prob": 85.6,
+      "v10_prob": 85.6,
+      "result": "Won",
+      "payout": 1107.6,
+      "net_profit": 184.6
+    },
     {
       "id": 28,
       "created_at": "2026-12-29 10:01:30",
