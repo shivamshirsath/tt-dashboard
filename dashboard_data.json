@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-29 08:53 AM IST",
+  "updated_at": "2026-12-29 09:59 AM IST",
   "bankroll": 11170.46,
-  "locked_stake": 3527.0,
-  "free_cash": 7643.46,
+  "locked_stake": 4421.0,
+  "free_cash": 6749.46,
   "scan_locked": false,
   "scoreboard": {
     "all": {
-      "total": 27,
-      "pending": 4,
+      "total": 28,
+      "pending": 5,
       "won": 20,
       "lost": 3,
       "settled": 23,
@@ -30,8 +30,8 @@
       "roi": -1.6686771210293525
     },
     "ultra": {
-      "total": 23,
-      "pending": 3,
+      "total": 24,
+      "pending": 4,
       "won": 18,
       "lost": 2,
       "settled": 20,
@@ -55,6 +55,45 @@
     }
   },
   "pending": [
+    {
+      "id": 28,
+      "created_at": "2026-12-29 10:01:30",
+      "match_date": "2026-12-29",
+      "scan_slot": "09:59 AM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Away +2.5 Sets @ 1.23x",
+      "legs": [
+        {
+          "Pick Key": "C1822|2709|Set Handicap | Away +2.5 Sets",
+          "Match ID": 2709,
+          "Game ID": "783207238",
+          "Start TS": 1798525800,
+          "Match Date": "2026-12-29",
+          "IST Time": "12:00 IST",
+          "League": "Russia. League DV",
+          "Match": "Valery Vasiliev vs Anatoly Bazhenov",
+          "Market": "Set Handicap",
+          "Outcome": "Away +2.5 Sets",
+          "Bookie Odds": 1.23,
+          "Fair Odds": 1.153,
+          "V14 %": 86.77,
+          "V13 %": 86.77,
+          "V12 %": 87.37,
+          "V11.5 %": 86.77,
+          "V10 %": 87.37,
+          "EV %": 6.73
+        }
+      ],
+      "combined_odds": 1.23,
+      "stake": 894.0,
+      "v14_prob": 86.77,
+      "v13_prob": 86.77,
+      "v12_prob": 86.77,
+      "v11_prob": 86.77,
+      "v10_prob": 86.77,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    },
     {
       "id": 27,
       "created_at": "2026-12-29 08:55:27",
