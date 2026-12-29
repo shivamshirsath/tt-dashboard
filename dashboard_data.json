@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-29 08:03 AM IST",
+  "updated_at": "2026-12-29 08:53 AM IST",
   "bankroll": 11170.46,
-  "locked_stake": 2633.0,
-  "free_cash": 8537.46,
+  "locked_stake": 3527.0,
+  "free_cash": 7643.46,
   "scan_locked": false,
   "scoreboard": {
     "all": {
-      "total": 26,
-      "pending": 3,
+      "total": 27,
+      "pending": 4,
       "won": 20,
       "lost": 3,
       "settled": 23,
@@ -30,8 +30,8 @@
       "roi": -1.6686771210293525
     },
     "ultra": {
-      "total": 22,
-      "pending": 2,
+      "total": 23,
+      "pending": 3,
       "won": 18,
       "lost": 2,
       "settled": 20,
@@ -55,6 +55,45 @@
     }
   },
   "pending": [
+    {
+      "id": 27,
+      "created_at": "2026-12-29 08:55:27",
+      "match_date": "2026-12-29",
+      "scan_slot": "08:53 AM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Away +2.5 Sets @ 1.18x",
+      "legs": [
+        {
+          "Pick Key": "C1822|2696|Set Handicap | Away +2.5 Sets",
+          "Match ID": 2696,
+          "Game ID": "783179727",
+          "Start TS": 1798524000,
+          "Match Date": "2026-12-29",
+          "IST Time": "11:30 IST",
+          "League": "Pro League",
+          "Match": "Evgeny Voronkov vs Oleg Manuylov",
+          "Market": "Set Handicap",
+          "Outcome": "Away +2.5 Sets",
+          "Bookie Odds": 1.18,
+          "Fair Odds": 1.114,
+          "V14 %": 89.8,
+          "V13 %": 89.8,
+          "V12 %": 89.7,
+          "V11.5 %": 89.8,
+          "V10 %": 89.7,
+          "EV %": 5.96
+        }
+      ],
+      "combined_odds": 1.18,
+      "stake": 894.0,
+      "v14_prob": 89.8,
+      "v13_prob": 89.8,
+      "v12_prob": 89.8,
+      "v11_prob": 89.8,
+      "v10_prob": 89.8,
+      "result": "Pending",
+      "payout": 0.0,
+      "net_profit": 0.0
+    },
     {
       "id": 25,
       "created_at": "2026-12-28 20:09:51",
