@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-29 08:09 PM IST",
-  "bankroll": 11721.6,
-  "locked_stake": 3571.0,
-  "free_cash": 8150.6,
+  "updated_at": "2026-12-29 09:25 PM IST",
+  "bankroll": 11927.96,
+  "locked_stake": 2633.0,
+  "free_cash": 9294.96,
   "scan_locked": false,
   "scoreboard": {
     "all": {
       "total": 30,
-      "pending": 4,
-      "won": 23,
+      "pending": 3,
+      "won": 24,
       "lost": 3,
-      "settled": 26,
-      "wr": 88.46153846153845,
-      "avg_o": 1.2330769230769232,
-      "staked": 22821.0,
-      "net": 1721.6000000000004,
-      "roi": 7.543928837474258
+      "settled": 27,
+      "wr": 88.88888888888889,
+      "avg_o": 1.2325925925925927,
+      "staked": 23759.0,
+      "net": 1927.96,
+      "roi": 8.11465129003746
     },
     "doubles": {
       "total": 4,
@@ -31,15 +31,15 @@
     },
     "ultra": {
       "total": 26,
-      "pending": 3,
-      "won": 21,
+      "pending": 2,
+      "won": 22,
       "lost": 2,
-      "settled": 23,
-      "wr": 91.30434782608695,
-      "avg_o": 1.2065217391304346,
-      "staked": 20334.0,
-      "net": 1763.1000000000008,
-      "roi": 8.67069932133373
+      "settled": 24,
+      "wr": 91.66666666666666,
+      "avg_o": 1.2070833333333333,
+      "staked": 21272.0,
+      "net": 1969.4600000000005,
+      "roi": 9.258461827754799
     },
     "sweet": {
       "total": 0,
@@ -55,45 +55,6 @@
     }
   },
   "pending": [
-    {
-      "id": 30,
-      "created_at": "2026-12-29 20:12:48",
-      "match_date": "2026-12-29",
-      "scan_slot": "08:09 PM IST",
-      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Away +2.5 Sets @ 1.22x",
-      "legs": [
-        {
-          "Pick Key": "C1822|2926|Set Handicap | Away +2.5 Sets",
-          "Match ID": 2926,
-          "Game ID": "783201480",
-          "Start TS": 1798556400,
-          "Match Date": "2026-12-29",
-          "IST Time": "20:30 IST",
-          "League": "Pro League",
-          "Match": "Nikita Bespalov vs Zalimgeri Abanokov",
-          "Market": "Set Handicap",
-          "Outcome": "Away +2.5 Sets",
-          "Bookie Odds": 1.22,
-          "Fair Odds": 1.155,
-          "V14 %": 86.61,
-          "V13 %": 86.61,
-          "V12 %": 86.71,
-          "V11.5 %": 86.61,
-          "V10 %": 86.71,
-          "EV %": 5.66
-        }
-      ],
-      "combined_odds": 1.22,
-      "stake": 938.0,
-      "v14_prob": 86.61,
-      "v13_prob": 86.61,
-      "v12_prob": 86.61,
-      "v11_prob": 86.61,
-      "v10_prob": 86.61,
-      "result": "Pending",
-      "payout": 0.0,
-      "net_profit": 0.0
-    },
     {
       "id": 25,
       "created_at": "2026-12-28 20:09:51",
@@ -237,6 +198,49 @@
     }
   ],
   "history": [
+    {
+      "id": 30,
+      "created_at": "2026-12-29 20:12:48",
+      "match_date": "2026-12-29",
+      "scan_slot": "08:09 PM IST",
+      "slip_title": "\ud83c\udfaf P2 Common Ultra-Safe 85%+ Single | Away +2.5 Sets @ 1.22x",
+      "legs": [
+        {
+          "Pick Key": "C1822|2926|Set Handicap | Away +2.5 Sets",
+          "Match ID": 2926,
+          "Game ID": "783201480",
+          "Start TS": 1798556400,
+          "Match Date": "2026-12-29",
+          "IST Time": "20:30 IST",
+          "League": "Pro League",
+          "Match": "Nikita Bespalov vs Zalimgeri Abanokov",
+          "Market": "Set Handicap",
+          "Outcome": "Away +2.5 Sets",
+          "Bookie Odds": 1.22,
+          "Fair Odds": 1.155,
+          "V14 %": 86.61,
+          "V13 %": 86.61,
+          "V12 %": 86.71,
+          "V11.5 %": 86.61,
+          "V10 %": 86.71,
+          "EV %": 5.66,
+          "Actual Score": "3:1",
+          "Leg Result": "Won",
+          "Result Time": "20:30 IST",
+          "Result ID": "783385251"
+        }
+      ],
+      "combined_odds": 1.22,
+      "stake": 938.0,
+      "v14_prob": 86.61,
+      "v13_prob": 86.61,
+      "v12_prob": 86.61,
+      "v11_prob": 86.61,
+      "v10_prob": 86.61,
+      "result": "Won",
+      "payout": 1144.36,
+      "net_profit": 206.36
+    },
     {
       "id": 29,
       "created_at": "2026-12-29 16:03:16",
